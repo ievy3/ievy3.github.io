@@ -324,9 +324,11 @@
   {
     "slug": "bakemonogatari-portable",
     "title": "바케모노가타리 포터블",
+    "platform": "PSP",
+    "genre": "어드벤처",
+    "subgenre": "노벨",
     "image": "/assets/images/bakemonogatari-portable/title-screen.webp",
     "imageAlt": "바케모노가타리 포터블 PSP 타이틀 화면",
-    "platform": "PSP",
     "type": "한국어 패치",
     "releasePrefix": "bakemono-",
     "description": "니시오 이신의 소설 『바케모노가타리』를 바탕으로 한 PSP 어드벤처 게임",
@@ -340,11 +342,12 @@
       "어드벤처"
     ],
     "releaseRepository": "ievy3/ievy3.github.io",
-    "genre": "어드벤처",
-    "subgenre": "노벨",
-    "stage": 3,
-    "updated": "2026-10-10",
-    "verification": []
+    "stage": 5,
+    "updated": "2026-11-29",
+    "verification": [
+      "PPSSPP",
+      "PSP 실기"
+    ]
   },
   {
     "slug": "shadow-of-memories",
@@ -1162,23 +1165,61 @@
   },
   {
     "slug": "solfege-sweet-harmony",
-    "title": "솔페주 ~Sweet harmony~",
-    "status": "planned",
-    "image": "/assets/images/solfege-sweet-harmony/official-cover.webp",
-    "imageAlt": "ソルフェージュ ~Sweet harmony~ 일본판 PSP 패키지",
+    "title": "솔페쥬 ~Sweet harmony~",
     "platform": "PSP",
     "genre": "어드벤처",
-    "subgenre": "음악"
+    "subgenre": "음악",
+    "image": "/assets/images/solfege-sweet-harmony/official-cover.webp",
+    "imageAlt": "ソルフェージュ ~Sweet harmony~ 일본판 PSP 패키지",
+    "type": "한국어 패치",
+    "releasePrefix": "solfege-",
+    "description": "어드벤처와 연주 파트로 이뤄진 음악 어드벤처",
+    "keywords": [
+      "솔페쥬",
+      "솔페주",
+      "solfege",
+      "sweet harmony",
+      "ソルフェージュ",
+      "겅호",
+      "psp",
+      "음악",
+      "어드벤처"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 5,
+    "updated": "2026-11-29",
+    "verification": [
+      "PPSSPP"
+    ]
   },
   {
     "slug": "soul-eater-battle-resonance",
-    "title": "소울 이터 배틀 레조넌스",
-    "status": "planned",
-    "image": "/assets/images/soul-eater-battle-resonance/official-cover.webp",
-    "imageAlt": "ソウルイーター バトルレゾナンス 일본판 PSP 패키지",
+    "title": "소울 이터: 배틀 레조넌스",
     "platform": "PSP",
     "genre": "액션",
-    "subgenre": "격투"
+    "subgenre": "격투",
+    "image": "/assets/images/soul-eater-battle-resonance/official-cover.webp",
+    "imageAlt": "ソウルイーター バトルレゾナンス 일본판 PSP 패키지",
+    "type": "한국어 패치",
+    "releasePrefix": "souleater-",
+    "description": "「소울 이터」 원작의 2.5D 대전 격투",
+    "keywords": [
+      "소울 이터",
+      "소울이터",
+      "soul eater",
+      "battle resonance",
+      "ソウルイーター",
+      "반다이남코",
+      "psp",
+      "격투"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 5,
+    "updated": "2026-11-29",
+    "verification": [
+      "PPSSPP",
+      "PSP 실기"
+    ]
   },
   {
     "slug": "guru-logi-champ",
@@ -1241,51 +1282,140 @@
   {
     "slug": "seitokai-no-ichizon-lv2-portable",
     "title": "학생회의 일존 Lv.2 포터블",
-    "status": "planned",
-    "image": "/assets/images/seitokai-no-ichizon-lv2-portable/official-cover.webp",
-    "imageAlt": "生徒会の一存 Lv.2 PORTABLE 일본판 PSP 패키지",
     "platform": "PSP",
     "genre": "어드벤처",
-    "subgenre": "코미디"
+    "subgenre": "코미디",
+    "image": "/assets/images/seitokai-no-ichizon-lv2-portable/official-cover.webp",
+    "imageAlt": "生徒会の一存 Lv.2 PORTABLE 일본판 PSP 패키지",
+    "type": "한국어 패치",
+    "releasePrefix": "ichizon-",
+    "description": "학생회 임원들의 회의 수다를 그린 코미디 어드벤처",
+    "keywords": [
+      "학생회의 일존",
+      "학생회의일존",
+      "생도회의 일존",
+      "seitokai no ichizon",
+      "生徒会の一存",
+      "가도카와",
+      "psp",
+      "어드벤처"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 5,
+    "updated": "2026-11-29",
+    "verification": [
+      "PPSSPP"
+    ]
   },
   {
     "slug": "kenka-banchou-4",
     "title": "싸움대장 4 ~일년전쟁~",
-    "status": "planned",
-    "image": "/assets/images/kenka-banchou-4/official-cover.webp",
-    "imageAlt": "喧嘩番長4 ~一年戦争~ 일본판 PSP 패키지",
     "platform": "PSP",
     "genre": "액션",
-    "subgenre": "격투"
+    "subgenre": "격투",
+    "image": "/assets/images/kenka-banchou-4/official-cover.webp",
+    "imageAlt": "喧嘩番長4 ~一年戦争~ 일본판 PSP 패키지",
+    "type": "한국어 패치",
+    "releasePrefix": "kenka4-",
+    "description": "1년 안에 최강의 번장을 노리는 액션 어드벤처",
+    "keywords": [
+      "싸움대장 4",
+      "싸움대장",
+      "켄카반쵸",
+      "kenka banchou 4",
+      "喧嘩番長4",
+      "스파이크",
+      "psp",
+      "액션"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 4,
+    "updated": "2026-11-29",
+    "verification": [
+      "PPSSPP"
+    ]
   },
   {
     "slug": "kenka-banchou-5",
     "title": "싸움대장 5 ~사나이의 법칙~",
-    "status": "planned",
-    "image": "/assets/images/kenka-banchou-5/official-cover.webp",
-    "imageAlt": "喧嘩番長5 ~漢の法則~ 일본판 PSP 패키지",
     "platform": "PSP",
     "genre": "액션",
-    "subgenre": "격투"
+    "subgenre": "격투",
+    "image": "/assets/images/kenka-banchou-5/official-cover.webp",
+    "imageAlt": "喧嘩番長5 ~漢の法則~ 일본판 PSP 패키지",
+    "type": "한국어 패치",
+    "releasePrefix": "kenka5-",
+    "description": "싸움으로 이름을 날리는 「싸움대장」 시리즈의 액션 어드벤처",
+    "keywords": [
+      "싸움대장 5",
+      "싸움대장",
+      "켄카반쵸",
+      "kenka banchou 5",
+      "喧嘩番長5",
+      "스파이크",
+      "psp",
+      "액션"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 4,
+    "updated": "2026-11-29",
+    "verification": [
+      "PPSSPP"
+    ]
   },
   {
     "slug": "hack-link",
     "title": ".hack//Link",
-    "status": "planned",
-    "image": "/assets/images/hack-link/official-cover.webp",
-    "imageAlt": ".hack//Link 일본판 PSP 패키지",
     "platform": "PSP",
     "genre": "RPG",
-    "subgenre": "액션"
+    "subgenre": "액션",
+    "image": "/assets/images/hack-link/official-cover.webp",
+    "imageAlt": ".hack//Link 일본판 PSP 패키지",
+    "type": "한국어 패치",
+    "releasePrefix": "hacklink-",
+    "description": "「.hack」 시리즈의 액션 RPG",
+    "keywords": [
+      ".hack//link",
+      "닷핵 링크",
+      "닷핵",
+      "hack link",
+      "ドットハック",
+      "반다이남코",
+      "psp",
+      "rpg"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 4,
+    "updated": "2026-11-29",
+    "verification": [
+      "PPSSPP"
+    ]
   },
   {
     "slug": "macross-ace-frontier",
     "title": "마크로스 에이스 프론티어",
-    "status": "planned",
-    "image": "/assets/images/macross-ace-frontier/official-cover.webp",
-    "imageAlt": "マクロス エースフロンティア 일본판 PSP 패키지",
     "platform": "PSP",
     "genre": "액션",
-    "subgenre": "메카"
+    "subgenre": "메카",
+    "image": "/assets/images/macross-ace-frontier/official-cover.webp",
+    "imageAlt": "マクロス エースフロンティア 일본판 PSP 패키지",
+    "type": "한국어 패치",
+    "releasePrefix": "macrossaf-",
+    "description": "「마크로스」 시리즈의 3D 비행 슈팅",
+    "keywords": [
+      "마크로스 에이스 프론티어",
+      "마크로스",
+      "macross ace frontier",
+      "マクロス",
+      "반다이남코",
+      "psp",
+      "메카"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 5,
+    "updated": "2026-11-29",
+    "verification": [
+      "PPSSPP"
+    ]
   }
 ]
