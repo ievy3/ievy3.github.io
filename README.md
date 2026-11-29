@@ -17,10 +17,11 @@
 ## Projects
 
 <!-- BEGIN projects (scripts/build-site-files.mjs가 projects.generated.json으로 자동 갱신합니다) -->
-현재 공개 허브에서 관리하는 프로젝트는 **39개**입니다(공개 37 · 작업 중 2). 버전은 공개된 최신 배포본 기준입니다.
+현재 공개 허브에서 관리하는 프로젝트는 **40개**입니다(공개 38 · 작업 중 2). 버전은 공개된 최신 배포본 기준입니다.
 
 ### 공개
 
+- [12RIVEN -the Ψcliminal of integral-](https://ievy3.github.io/projects/12riven/) (PSP) — **v1.0.0** · 베타 공개
 - [라이트 판타지](https://ievy3.github.io/projects/light-fantasy/) (SFC) — **v0.9.1** · 베타 공개
 - [언체인 블레이즈 렉스](https://ievy3.github.io/projects/unchained-blades-rexx/) (PSP) — **v1.0.0** · 베타 공개
 - [무쌍 오로치 2 스페셜](https://ievy3.github.io/projects/musou-orochi2-special/) (PSP) — **v0.9.1** · 베타 공개
@@ -67,7 +68,6 @@
 ### 작업 예정
 
 - .hack//Link (PSP)
-- 12Riven -the Psi-clminal of Integral- (PSP)
 - 구루 로지 챔프 (GBA)
 - 라이트 판타지 II (SFC)
 - 마크로스 에이스 프론티어 (PSP)

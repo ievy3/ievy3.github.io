@@ -21,18 +21,6 @@ const fallbackProjects = [
     "updated": ""
   },
   {
-    "title": "12Riven -the Psi-clminal of Integral-",
-    "slug": "12riven",
-    "image": "/assets/images/12riven/official-cover.webp",
-    "imageAlt": "12Riven -the Psi-clminal of Integral- 일본판 PSP 패키지",
-    "platform": "PSP",
-    "genre": "어드벤처",
-    "subgenre": "서스펜스",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
     "title": "구루 로지 챔프",
     "slug": "guru-logi-champ",
     "image": "/assets/images/guru-logi-champ/official-cover.webp",
@@ -188,6 +176,48 @@ const fallbackProjects = [
     "updated": ""
   },
   {
+    "title": "12RIVEN -the Ψcliminal of integral-",
+    "href": "/projects/12riven/",
+    "image": "/assets/images/12riven/2026-11-29-title.webp",
+    "imageAlt": "12RIVEN 타이틀 화면",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "어드벤처",
+    "subgenre": "서스펜스",
+    "type": "한국어 패치",
+    "status": "public",
+    "statusLabel": "베타 공개",
+    "stage": 6,
+    "version": "v1.0.0",
+    "updated": "2026-11-29",
+    "download": "https://github.com/ievy3/ievy3.github.io/releases/download/12riven-v1.0.0/Noctil_Patchworks_Offline_12RIVEN_KO_v1.0.0.zip",
+    "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/12riven-v1.0.0",
+    "releasePublishedAt": "2026-11-29T02:44:53Z",
+    "totalDownloads": 0,
+    "description": "사이버프론트의 SF 서스펜스 어드벤처",
+    "keywords": [
+      "12riven",
+      "12리븐",
+      "트웰브 리븐",
+      "the psi-climinal of integral",
+      "integral",
+      "인피니티",
+      "kid",
+      "cyberfront",
+      "psp",
+      "어드벤처"
+    ],
+    "verification": [
+      "PPSSPP",
+      "PSP 실기"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "마무리와 v1.0.0 첫 공개",
+      "href": "/projects/12riven/updates/2026-11-29.html"
+    }
+  },
+  {
     "title": "라이트 판타지",
     "href": "/projects/light-fantasy/",
     "image": "/assets/images/light-fantasy/2026-11-28-title-card.webp",
@@ -205,7 +235,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/lightfantasy-v0.9.1/Noctil_Patchworks_Offline_Light_Fantasy_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/lightfantasy-v0.9.1",
     "releasePublishedAt": "2026-11-28T09:37:41Z",
-    "totalDownloads": 200,
+    "totalDownloads": 201,
     "description": "빛의 탑과 어둠의 탑을 오가는 톤킨하우스의 판타지 RPG",
     "keywords": [
       "라이트 판타지",
