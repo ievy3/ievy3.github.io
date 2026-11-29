@@ -9,18 +9,6 @@ let showAllProjects = false;
 // BEGIN fallback projects
 const fallbackProjects = [
   {
-    "title": ".hack//Link",
-    "slug": "hack-link",
-    "image": "/assets/images/hack-link/official-cover.webp",
-    "imageAlt": ".hack//Link 일본판 PSP 패키지",
-    "platform": "PSP",
-    "genre": "RPG",
-    "subgenre": "액션",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
     "title": "구루 로지 챔프",
     "slug": "guru-logi-champ",
     "image": "/assets/images/guru-logi-champ/official-cover.webp",
@@ -39,18 +27,6 @@ const fallbackProjects = [
     "platform": "SFC",
     "genre": "RPG",
     "subgenre": "판타지",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
-    "title": "마크로스 에이스 프론티어",
-    "slug": "macross-ace-frontier",
-    "image": "/assets/images/macross-ace-frontier/official-cover.webp",
-    "imageAlt": "マクロス エースフロンティア 일본판 PSP 패키지",
-    "platform": "PSP",
-    "genre": "액션",
-    "subgenre": "메카",
     "status": "planned",
     "statusLabel": "작업 예정",
     "updated": ""
@@ -75,54 +51,6 @@ const fallbackProjects = [
     "platform": "GBA",
     "genre": "RPG",
     "subgenre": "판타지",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
-    "title": "소울 이터 배틀 레조넌스",
-    "slug": "soul-eater-battle-resonance",
-    "image": "/assets/images/soul-eater-battle-resonance/official-cover.webp",
-    "imageAlt": "ソウルイーター バトルレゾナンス 일본판 PSP 패키지",
-    "platform": "PSP",
-    "genre": "액션",
-    "subgenre": "격투",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
-    "title": "솔페주 ~Sweet harmony~",
-    "slug": "solfege-sweet-harmony",
-    "image": "/assets/images/solfege-sweet-harmony/official-cover.webp",
-    "imageAlt": "ソルフェージュ ~Sweet harmony~ 일본판 PSP 패키지",
-    "platform": "PSP",
-    "genre": "어드벤처",
-    "subgenre": "음악",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
-    "title": "싸움대장 4 ~일년전쟁~",
-    "slug": "kenka-banchou-4",
-    "image": "/assets/images/kenka-banchou-4/official-cover.webp",
-    "imageAlt": "喧嘩番長4 ~一年戦争~ 일본판 PSP 패키지",
-    "platform": "PSP",
-    "genre": "액션",
-    "subgenre": "격투",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
-    "title": "싸움대장 5 ~사나이의 법칙~",
-    "slug": "kenka-banchou-5",
-    "image": "/assets/images/kenka-banchou-5/official-cover.webp",
-    "imageAlt": "喧嘩番長5 ~漢の法則~ 일본판 PSP 패키지",
-    "platform": "PSP",
-    "genre": "액션",
-    "subgenre": "격투",
     "status": "planned",
     "statusLabel": "작업 예정",
     "updated": ""
@@ -164,18 +92,6 @@ const fallbackProjects = [
     "updated": ""
   },
   {
-    "title": "학생회의 일존 Lv.2 포터블",
-    "slug": "seitokai-no-ichizon-lv2-portable",
-    "image": "/assets/images/seitokai-no-ichizon-lv2-portable/official-cover.webp",
-    "imageAlt": "生徒会の一存 Lv.2 PORTABLE 일본판 PSP 패키지",
-    "platform": "PSP",
-    "genre": "어드벤처",
-    "subgenre": "코미디",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
     "title": "12RIVEN -the Ψcliminal of integral-",
     "href": "/projects/12riven/",
     "image": "/assets/images/12riven/2026-11-29-title.webp",
@@ -193,7 +109,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/12riven-v1.0.0/Noctil_Patchworks_Offline_12RIVEN_KO_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/12riven-v1.0.0",
     "releasePublishedAt": "2026-11-29T02:44:53Z",
-    "totalDownloads": 0,
+    "totalDownloads": 8,
     "description": "사이버프론트의 SF 서스펜스 어드벤처",
     "keywords": [
       "12riven",
@@ -218,6 +134,295 @@ const fallbackProjects = [
     }
   },
   {
+    "title": ".hack//Link",
+    "href": "/projects/hack-link/",
+    "image": "/assets/images/hack-link/official-cover.webp",
+    "imageAlt": ".hack//Link 일본판 PSP 패키지",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "RPG",
+    "subgenre": "액션",
+    "type": "한국어 패치",
+    "status": "development",
+    "statusLabel": "작업 중",
+    "stage": 4,
+    "version": "첫 공개 전",
+    "updated": "2026-11-29",
+    "totalDownloads": 0,
+    "description": "「.hack」 시리즈의 액션 RPG",
+    "keywords": [
+      ".hack//link",
+      "닷핵 링크",
+      "닷핵",
+      "hack link",
+      "ドットハック",
+      "반다이남코",
+      "psp",
+      "rpg"
+    ],
+    "verification": [
+      "PPSSPP"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "필살기 그림과 화면 결함 수정",
+      "href": "/projects/hack-link/updates/2026-11-29.html"
+    }
+  },
+  {
+    "title": "마크로스 에이스 프론티어",
+    "href": "/projects/macross-ace-frontier/",
+    "image": "/assets/images/macross-ace-frontier/official-cover.webp",
+    "imageAlt": "マクロス エースフロンティア 일본판 PSP 패키지",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "액션",
+    "subgenre": "메카",
+    "type": "한국어 패치",
+    "status": "development",
+    "statusLabel": "작업 중",
+    "stage": 5,
+    "version": "첫 공개 전",
+    "updated": "2026-11-29",
+    "totalDownloads": 0,
+    "description": "「마크로스」 시리즈의 3D 비행 슈팅",
+    "keywords": [
+      "마크로스 에이스 프론티어",
+      "마크로스",
+      "macross ace frontier",
+      "マクロス",
+      "반다이남코",
+      "psp",
+      "메카"
+    ],
+    "verification": [
+      "PPSSPP"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "화면 결함 수정과 배포 전 검사",
+      "href": "/projects/macross-ace-frontier/updates/2026-11-29.html"
+    }
+  },
+  {
+    "title": "바케모노가타리 포터블",
+    "href": "/projects/bakemonogatari-portable/",
+    "image": "/assets/images/bakemonogatari-portable/title-screen.webp",
+    "imageAlt": "바케모노가타리 포터블 PSP 타이틀 화면",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "어드벤처",
+    "subgenre": "노벨",
+    "type": "한국어 패치",
+    "status": "development",
+    "statusLabel": "작업 중",
+    "stage": 5,
+    "version": "첫 공개 전",
+    "updated": "2026-11-29",
+    "totalDownloads": 0,
+    "description": "니시오 이신의 소설 『바케모노가타리』를 바탕으로 한 PSP 어드벤처 게임",
+    "keywords": [
+      "바케모노가타리",
+      "괴물이야기",
+      "bakemonogatari",
+      "化物語",
+      "monogatari",
+      "모노가타리",
+      "어드벤처"
+    ],
+    "verification": [
+      "PPSSPP",
+      "PSP 실기"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "실기 결함 수정판(rc10)",
+      "href": "/projects/bakemonogatari-portable/updates/2026-11-29.html"
+    }
+  },
+  {
+    "title": "소울 이터: 배틀 레조넌스",
+    "href": "/projects/soul-eater-battle-resonance/",
+    "image": "/assets/images/soul-eater-battle-resonance/official-cover.webp",
+    "imageAlt": "ソウルイーター バトルレゾナンス 일본판 PSP 패키지",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "액션",
+    "subgenre": "격투",
+    "type": "한국어 패치",
+    "status": "development",
+    "statusLabel": "작업 중",
+    "stage": 5,
+    "version": "첫 공개 전",
+    "updated": "2026-11-29",
+    "totalDownloads": 0,
+    "description": "「소울 이터」 원작의 2.5D 대전 격투",
+    "keywords": [
+      "소울 이터",
+      "소울이터",
+      "soul eater",
+      "battle resonance",
+      "ソウルイーター",
+      "반다이남코",
+      "psp",
+      "격투"
+    ],
+    "verification": [
+      "PPSSPP",
+      "PSP 실기"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "실기 확인과 배포 후보",
+      "href": "/projects/soul-eater-battle-resonance/updates/2026-11-29.html"
+    }
+  },
+  {
+    "title": "솔페쥬 ~Sweet harmony~",
+    "href": "/projects/solfege-sweet-harmony/",
+    "image": "/assets/images/solfege-sweet-harmony/official-cover.webp",
+    "imageAlt": "ソルフェージュ ~Sweet harmony~ 일본판 PSP 패키지",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "어드벤처",
+    "subgenre": "음악",
+    "type": "한국어 패치",
+    "status": "development",
+    "statusLabel": "작업 중",
+    "stage": 5,
+    "version": "첫 공개 전",
+    "updated": "2026-11-29",
+    "totalDownloads": 0,
+    "description": "어드벤처와 연주 파트로 이뤄진 음악 어드벤처",
+    "keywords": [
+      "솔페쥬",
+      "솔페주",
+      "solfege",
+      "sweet harmony",
+      "ソルフェージュ",
+      "겅호",
+      "psp",
+      "음악",
+      "어드벤처"
+    ],
+    "verification": [
+      "PPSSPP"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "스태프 롤과 Free Play 화면",
+      "href": "/projects/solfege-sweet-harmony/updates/2026-11-29.html"
+    }
+  },
+  {
+    "title": "싸움대장 4 ~일년전쟁~",
+    "href": "/projects/kenka-banchou-4/",
+    "image": "/assets/images/kenka-banchou-4/official-cover.webp",
+    "imageAlt": "喧嘩番長4 ~一年戦争~ 일본판 PSP 패키지",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "액션",
+    "subgenre": "격투",
+    "type": "한국어 패치",
+    "status": "development",
+    "statusLabel": "작업 중",
+    "stage": 4,
+    "version": "첫 공개 전",
+    "updated": "2026-11-29",
+    "totalDownloads": 0,
+    "description": "1년 안에 최강의 번장을 노리는 액션 어드벤처",
+    "keywords": [
+      "싸움대장 4",
+      "싸움대장",
+      "켄카반쵸",
+      "kenka banchou 4",
+      "喧嘩番長4",
+      "스파이크",
+      "psp",
+      "액션"
+    ],
+    "verification": [
+      "PPSSPP"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "지도 창 수정과 그림 삽입",
+      "href": "/projects/kenka-banchou-4/updates/2026-11-29.html"
+    }
+  },
+  {
+    "title": "싸움대장 5 ~사나이의 법칙~",
+    "href": "/projects/kenka-banchou-5/",
+    "image": "/assets/images/kenka-banchou-5/official-cover.webp",
+    "imageAlt": "喧嘩番長5 ~漢の法則~ 일본판 PSP 패키지",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "액션",
+    "subgenre": "격투",
+    "type": "한국어 패치",
+    "status": "development",
+    "statusLabel": "작업 중",
+    "stage": 4,
+    "version": "첫 공개 전",
+    "updated": "2026-11-29",
+    "totalDownloads": 0,
+    "description": "싸움으로 이름을 날리는 「싸움대장」 시리즈의 액션 어드벤처",
+    "keywords": [
+      "싸움대장 5",
+      "싸움대장",
+      "켄카반쵸",
+      "kenka banchou 5",
+      "喧嘩番長5",
+      "스파이크",
+      "psp",
+      "액션"
+    ],
+    "verification": [
+      "PPSSPP"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "문장 부호 마무리와 실행 파일 번역",
+      "href": "/projects/kenka-banchou-5/updates/2026-11-29.html"
+    }
+  },
+  {
+    "title": "학생회의 일존 Lv.2 포터블",
+    "href": "/projects/seitokai-no-ichizon-lv2-portable/",
+    "image": "/assets/images/seitokai-no-ichizon-lv2-portable/official-cover.webp",
+    "imageAlt": "生徒会の一存 Lv.2 PORTABLE 일본판 PSP 패키지",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "어드벤처",
+    "subgenre": "코미디",
+    "type": "한국어 패치",
+    "status": "development",
+    "statusLabel": "작업 중",
+    "stage": 5,
+    "version": "첫 공개 전",
+    "updated": "2026-11-29",
+    "totalDownloads": 0,
+    "description": "학생회 임원들의 회의 수다를 그린 코미디 어드벤처",
+    "keywords": [
+      "학생회의 일존",
+      "학생회의일존",
+      "생도회의 일존",
+      "seitokai no ichizon",
+      "生徒会の一存",
+      "가도카와",
+      "psp",
+      "어드벤처"
+    ],
+    "verification": [
+      "PPSSPP"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "잘림 수정과 배포 빌드",
+      "href": "/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-29.html"
+    }
+  },
+  {
     "title": "라이트 판타지",
     "href": "/projects/light-fantasy/",
     "image": "/assets/images/light-fantasy/2026-11-28-title-card.webp",
@@ -235,7 +440,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/lightfantasy-v0.9.1/Noctil_Patchworks_Offline_Light_Fantasy_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/lightfantasy-v0.9.1",
     "releasePublishedAt": "2026-11-28T09:37:41Z",
-    "totalDownloads": 201,
+    "totalDownloads": 205,
     "description": "빛의 탑과 어둠의 탑을 오가는 톤킨하우스의 판타지 RPG",
     "keywords": [
       "라이트 판타지",
@@ -275,7 +480,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/unchained-v1.0.0/Noctil_Patchworks_Offline_UnchainBladesReXX_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/unchained-v1.0.0",
     "releasePublishedAt": "2026-11-25T13:51:11Z",
-    "totalDownloads": 258,
+    "totalDownloads": 259,
     "description": "몬스터를 동료로 삼는 언체인 시스템의 1인칭 던전 RPG",
     "keywords": [
       "언체인 블레이즈",
@@ -357,7 +562,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/code18-v1.0.0/Noctil_Patchworks_Offline_code18_ko_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/code18-v1.0.0",
     "releasePublishedAt": "2026-11-21T08:10:46Z",
-    "totalDownloads": 256,
+    "totalDownloads": 257,
     "description": "류세이 학원을 무대로 한 PSP용 SF 비주얼 노벨",
     "keywords": [
       "코드18",
@@ -560,7 +765,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/viorate-v1.0.1/Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/viorate-v1.0.1",
     "releasePublishedAt": "2026-11-16T15:25:03Z",
-    "totalDownloads": 560,
+    "totalDownloads": 561,
     "description": "연금술사 비오라트가 채집·조합·전투로 모험하는 PSP용 아틀리에 시리즈 RPG",
     "keywords": [
       "비오라트의 아틀리에",
@@ -603,7 +808,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/judie-v1.0.0/Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/judie-v1.0.0",
     "releasePublishedAt": "2026-11-15T12:11:37Z",
-    "totalDownloads": 379,
+    "totalDownloads": 380,
     "description": "연금술사 유디트의 채집·조합·전투 모험을 그린 PSP용 아틀리에 시리즈 RPG",
     "keywords": [
       "유디의 아틀리에",
@@ -725,7 +930,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/macrosstf-v0.9.1/Noctil_Patchworks_Offline_Macross_Triangle_Frontier_KOR_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/macrosstf-v0.9.1",
     "releasePublishedAt": "2026-11-16T13:12:42Z",
-    "totalDownloads": 650,
+    "totalDownloads": 651,
     "description": "TV 애니메이션 『마크로스 F』를 바탕으로 한 PSP 메카 액션 게임",
     "keywords": [
       "마크로스",
@@ -767,7 +972,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/conception-v0.9.0/Noctil_Patchworks_Offline_Conception_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/conception-v0.9.0",
     "releasePublishedAt": "2026-11-07T13:14:29Z",
-    "totalDownloads": 434,
+    "totalDownloads": 435,
     "description": "「별의 자식」을 낳을 수 있는 소녀들과 던전을 탐험하는 PSP 롤플레잉 게임",
     "keywords": [
       "컨셉션",
@@ -807,7 +1012,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shininghearts-v0.9.2/Noctil_Patchworks_Offline_Shining_Hearts_v0.9.2.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shininghearts-v0.9.2",
     "releasePublishedAt": "2026-11-23T13:35:38Z",
-    "totalDownloads": 1120,
+    "totalDownloads": 1121,
     "description": "섬의 빵집을 무대로 한 세가 『샤이닝』 시리즈의 PSP 롤플레잉 게임",
     "keywords": [
       "샤이닝 하츠",
@@ -886,7 +1091,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningark-v0.9.0/Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shiningark-v0.9.0",
     "releasePublishedAt": "2026-11-01T05:39:03Z",
-    "totalDownloads": 785,
+    "totalDownloads": 786,
     "description": "세가 『샤이닝』 시리즈의 PSP 롤플레잉 게임",
     "keywords": [
       "샤이닝 아크",
@@ -925,7 +1130,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningblade-v0.9.0/Noctil_Patchworks_Offline_ShiningBlade_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shiningblade-v0.9.0",
     "releasePublishedAt": "2026-10-30T13:50:59Z",
-    "totalDownloads": 608,
+    "totalDownloads": 609,
     "description": "세가 『샤이닝』 시리즈의 PSP 시뮬레이션 RPG",
     "keywords": [
       "샤이닝 블레이드",
@@ -1052,7 +1257,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/mua-v0.9.0/Noctil_Patchworks_Offline_MUA_KO_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/mua-v0.9.0",
     "releasePublishedAt": "2026-10-25T03:47:32Z",
-    "totalDownloads": 404,
+    "totalDownloads": 405,
     "description": "마블의 영웅들로 팀을 짜 우주적 위협에 맞서는 액션 RPG",
     "keywords": [
       "마블 얼티밋 얼라이언스",
@@ -1093,7 +1298,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/spk-v0.9.0/Noctil_Patchworks_Offline_Sakurasou_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/spk-v0.9.0",
     "releasePublishedAt": "2026-10-18T15:08:35Z",
-    "totalDownloads": 338,
+    "totalDownloads": 339,
     "description": "가모시다 하지메의 라이트 노벨이 원작인 PSP 학원 러브코미디 어드벤처",
     "keywords": [
       "사쿠라장의 애완 그녀",
@@ -1213,7 +1418,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/som-v0.9.1/Noctil_Patchworks_Offline_SoM_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/som-v0.9.1",
     "releasePublishedAt": "2026-10-14T11:50:48Z",
-    "totalDownloads": 754,
+    "totalDownloads": 755,
     "description": "살해당한 주인공이 시간을 거슬러 자신의 죽음을 막으려 하는 시간 여행 어드벤처",
     "keywords": [
       "섀도우 오브 메모리즈",
@@ -1251,7 +1456,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/dura-v0.9.0/Noctil_Patchworks_Offline_Durarara_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/dura-v0.9.0",
     "releasePublishedAt": "2026-10-12T15:30:13Z",
-    "totalDownloads": 525,
+    "totalDownloads": 526,
     "description": "이케부쿠로로 전학 온 주인공의 시점에서 펼쳐지는 『듀라라라!!』 PSP 어드벤처 게임",
     "keywords": [
       "듀라라라",
@@ -1292,7 +1497,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/never7-v0.9.0/Noctil_Patchworks_Offline_Never7_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/never7-v0.9.0",
     "releasePublishedAt": "2026-10-11T00:19:13Z",
-    "totalDownloads": 650,
+    "totalDownloads": 651,
     "description": "섬에서 보내는 합숙의 날들과 반복되는 시간의 수수께끼를 그린 인피니티 시리즈 첫 작품",
     "keywords": [
       "네버7",
@@ -1351,39 +1556,6 @@ const fallbackProjects = [
     }
   },
   {
-    "title": "바케모노가타리 포터블",
-    "href": "/projects/bakemonogatari-portable/",
-    "image": "/assets/images/bakemonogatari-portable/title-screen.webp",
-    "imageAlt": "바케모노가타리 포터블 PSP 타이틀 화면",
-    "imageFit": "cover",
-    "platform": "PSP",
-    "genre": "어드벤처",
-    "subgenre": "노벨",
-    "type": "한국어 패치",
-    "status": "development",
-    "statusLabel": "작업 중",
-    "stage": 3,
-    "version": "첫 공개 전",
-    "updated": "2026-10-10",
-    "totalDownloads": 0,
-    "description": "니시오 이신의 소설 『바케모노가타리』를 바탕으로 한 PSP 어드벤처 게임",
-    "keywords": [
-      "바케모노가타리",
-      "괴물이야기",
-      "bakemonogatari",
-      "化物語",
-      "monogatari",
-      "모노가타리",
-      "어드벤처"
-    ],
-    "verification": [],
-    "latestWorklog": {
-      "date": "2026-10-10",
-      "title": "첫 장 문체 확정과 본격 번역 시작",
-      "href": "/projects/bakemonogatari-portable/updates/2026-10-10.html"
-    }
-  },
-  {
     "title": "탐정 진구지 사부로: 재와 다이아몬드",
     "href": "/projects/jinguji-ashes-and-diamonds/",
     "image": "/assets/images/jinguji-ashes-and-diamonds/2026-10-05-title.webp",
@@ -1401,7 +1573,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/JingujiAD-v0.9.0/TJS_HaiToDiamond_Korean_Patcher_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/JingujiAD-v0.9.0",
     "releasePublishedAt": "2026-10-09T03:02:35Z",
-    "totalDownloads": 992,
+    "totalDownloads": 993,
     "description": "가부키초를 무대로 여러 의뢰와 인물의 이해관계가 교차하는 하드보일드 추리 어드벤처",
     "keywords": [
       "탐정 진구지 사부로",
@@ -1441,7 +1613,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/oreimo2-v1.0.0/OreImoDisc2KrPatcher.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/oreimo2-v1.0.0",
     "releasePublishedAt": "2026-10-09T01:10:57Z",
-    "totalDownloads": 716,
+    "totalDownloads": 717,
     "description": "전작의 이야기를 이어가는 PSP용 연애 어드벤처 게임",
     "keywords": [
       "내 여동생이 이렇게 귀여울 리가 없어",

@@ -17,7 +17,7 @@
 ## Projects
 
 <!-- BEGIN projects (scripts/build-site-files.mjs가 projects.generated.json으로 자동 갱신합니다) -->
-현재 공개 허브에서 관리하는 프로젝트는 **40개**입니다(공개 38 · 작업 중 2). 버전은 공개된 최신 배포본 기준입니다.
+현재 공개 허브에서 관리하는 프로젝트는 **47개**입니다(공개 38 · 작업 중 9). 버전은 공개된 최신 배포본 기준입니다.
 
 ### 공개
 
@@ -62,25 +62,25 @@
 
 ### 작업 중
 
+- [마크로스 에이스 프론티어](https://ievy3.github.io/projects/macross-ace-frontier/) (PSP) — 작업 중 · 5단계 실행 검수
+- [바케모노가타리 포터블](https://ievy3.github.io/projects/bakemonogatari-portable/) (PSP) — 작업 중 · 5단계 실행 검수
+- [소울 이터: 배틀 레조넌스](https://ievy3.github.io/projects/soul-eater-battle-resonance/) (PSP) — 작업 중 · 5단계 실행 검수
+- [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/projects/solfege-sweet-harmony/) (PSP) — 작업 중 · 5단계 실행 검수
+- [학생회의 일존 Lv.2 포터블](https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/) (PSP) — 작업 중 · 5단계 실행 검수
 - [컨셉션 II: 일곱 별의 인도와 마수의 미궁](https://ievy3.github.io/projects/conception-2/) (PS Vita) — 작업 중 · 5단계 실행 검수
-- [바케모노가타리 포터블](https://ievy3.github.io/projects/bakemonogatari-portable/) (PSP) — 작업 중 · 3단계 대사 번역
+- [.hack//Link](https://ievy3.github.io/projects/hack-link/) (PSP) — 작업 중 · 4단계 화면 한글화
+- [싸움대장 4 ~일년전쟁~](https://ievy3.github.io/projects/kenka-banchou-4/) (PSP) — 작업 중 · 4단계 화면 한글화
+- [싸움대장 5 ~사나이의 법칙~](https://ievy3.github.io/projects/kenka-banchou-5/) (PSP) — 작업 중 · 4단계 화면 한글화
 
 ### 작업 예정
 
-- .hack//Link (PSP)
 - 구루 로지 챔프 (GBA)
 - 라이트 판타지 II (SFC)
-- 마크로스 에이스 프론티어 (PSP)
 - 사무라이 에볼루션 앵국 가이스트 (GBA)
 - 산사라 나가 1·2 (GBA)
-- 소울 이터 배틀 레조넌스 (PSP)
-- 솔페주 ~Sweet harmony~ (PSP)
-- 싸움대장 4 ~일년전쟁~ (PSP)
-- 싸움대장 5 ~사나이의 법칙~ (PSP)
 - 일상 (우주인) (PSP)
 - 카드 마스터: 림살리아의 봉인 (SFC)
 - 하트커넥트: 예지랜덤 (PSP)
-- 학생회의 일존 Lv.2 포터블 (PSP)
 <!-- END projects -->
 
 최신 다운로드 링크와 패치 이력, 적용 안내, 작업 기록은 각 프로젝트 페이지에서 확인할 수 있습니다.
