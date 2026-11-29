@@ -32,18 +32,6 @@ const fallbackProjects = [
     "updated": ""
   },
   {
-    "title": "사무라이 에볼루션 앵국 가이스트",
-    "slug": "samurai-evolution-oukoku-geist",
-    "image": "/assets/images/samurai-evolution-oukoku-geist/official-cover.webp",
-    "imageAlt": "サムライエボリューション 桜国ガイスト 일본판 GBA 패키지",
-    "platform": "GBA",
-    "genre": "RPG",
-    "subgenre": "판타지",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
     "title": "산사라 나가 1·2",
     "slug": "sansara-naga-1-2",
     "image": "/assets/images/sansara-naga-1-2/official-cover.webp",
@@ -92,6 +80,46 @@ const fallbackProjects = [
     "updated": ""
   },
   {
+    "title": "사무라이 에볼루션 앵국 가이스트",
+    "href": "/projects/samurai-evolution-oukoku-geist/",
+    "image": "/assets/images/samurai-evolution-oukoku-geist/2026-11-29-title-ko.webp",
+    "imageAlt": "사무라이 에볼루션 앵국 가이스트 한글 타이틀 화면",
+    "imageFit": "cover",
+    "platform": "GBA",
+    "genre": "RPG",
+    "subgenre": "판타지",
+    "type": "한국어 패치",
+    "status": "public",
+    "statusLabel": "베타 공개",
+    "stage": 6,
+    "version": "v1.0.2",
+    "updated": "2026-11-29",
+    "download": "https://github.com/ievy3/ievy3.github.io/releases/download/samuraievo-v1.0.0/SamuraiEvolutionOukokuGeist_KrPatcher_v1.0.2.zip",
+    "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/samuraievo-v1.0.0",
+    "releasePublishedAt": "2026-11-29T05:27:52Z",
+    "totalDownloads": 1,
+    "description": "「엑스」를 무기 삼아 앵국을 모험하는 에닉스의 GBA RPG",
+    "keywords": [
+      "사무라이 에볼루션",
+      "앵국 가이스트",
+      "samurai evolution",
+      "oukoku geist",
+      "サムライエボリューション",
+      "桜国ガイスト",
+      "에닉스",
+      "gba",
+      "rpg"
+    ],
+    "verification": [
+      "mGBA"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "배포 마무리와 v1.0.2 공개",
+      "href": "/projects/samurai-evolution-oukoku-geist/updates/2026-11-29.html"
+    }
+  },
+  {
     "title": "12RIVEN -the Ψcliminal of integral-",
     "href": "/projects/12riven/",
     "image": "/assets/images/12riven/2026-11-29-title.webp",
@@ -109,7 +137,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/12riven-v1.0.0/Noctil_Patchworks_Offline_12RIVEN_KO_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/12riven-v1.0.0",
     "releasePublishedAt": "2026-11-29T02:44:53Z",
-    "totalDownloads": 48,
+    "totalDownloads": 58,
     "description": "사이버프론트의 SF 서스펜스 어드벤처",
     "keywords": [
       "12riven",
@@ -440,7 +468,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/lightfantasy-v0.9.1/Noctil_Patchworks_Offline_Light_Fantasy_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/lightfantasy-v0.9.1",
     "releasePublishedAt": "2026-11-28T09:37:41Z",
-    "totalDownloads": 209,
+    "totalDownloads": 210,
     "description": "빛의 탑과 어둠의 탑을 오가는 톤킨하우스의 판타지 RPG",
     "keywords": [
       "라이트 판타지",
@@ -480,7 +508,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/unchained-v1.0.0/Noctil_Patchworks_Offline_UnchainBladesReXX_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/unchained-v1.0.0",
     "releasePublishedAt": "2026-11-25T13:51:11Z",
-    "totalDownloads": 259,
+    "totalDownloads": 260,
     "description": "몬스터를 동료로 삼는 언체인 시스템의 1인칭 던전 RPG",
     "keywords": [
       "언체인 블레이즈",
@@ -645,7 +673,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/fzero-v1.0.0/FZeroClimax_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/fzero-v1.0.0",
     "releasePublishedAt": "2026-11-18T07:55:36Z",
-    "totalDownloads": 447,
+    "totalDownloads": 448,
     "description": "애니메이션 「F-ZERO 팔콘 전설」 이야기를 레이스로 따라가는 GBA용 SF 레이싱",
     "keywords": [
       "f-zero",
