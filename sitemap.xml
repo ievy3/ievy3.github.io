@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ievy3.github.io/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ievy3.github.io/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ievy3.github.io/guestbook/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://ievy3.github.io/guide/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/12riven/</loc><lastmod>2026-11-29</lastmod></url>
@@ -35,6 +35,22 @@
   <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-10-09.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-10-10.html</loc><lastmod>2026-10-10</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-10-12.html</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-10-13.html</loc><lastmod>2026-10-13</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-10-15.html</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-10-17.html</loc><lastmod>2026-10-17</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-10-18.html</loc><lastmod>2026-10-18</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-10-22.html</loc><lastmod>2026-10-22</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-10-23.html</loc><lastmod>2026-10-23</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-10-24.html</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-10-25.html</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-17.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-18.html</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-19.html</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-26.html</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-27.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-28.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-29.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/bomberman-jetters/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/bomberman-jetters/updates/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/bomberman-jetters/updates/2026-11-11.html</loc><lastmod>2026-11-11</lastmod></url>
@@ -123,6 +139,13 @@
   <url><loc>https://ievy3.github.io/projects/gungnir/updates/2026-09-19.html</loc><lastmod>2026-09-19</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/gungnir/updates/2026-09-20.html</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/gungnir/updates/2026-09-22.html</loc><lastmod>2026-09-22</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/hack-link/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/hack-link/updates/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/hack-link/updates/2026-11-25.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/hack-link/updates/2026-11-26.html</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/hack-link/updates/2026-11-27.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/hack-link/updates/2026-11-28.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/hack-link/updates/2026-11-29.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/hexyz-force/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/hexyz-force/releases/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/hexyz-force/releases/v0.9.0-beta.1/</loc><lastmod>2026-11-17</lastmod></url>
@@ -138,6 +161,20 @@
   <url><loc>https://ievy3.github.io/projects/jinguji-ashes-and-diamonds/updates/2026-10-03.html</loc><lastmod>2026-10-03</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/jinguji-ashes-and-diamonds/updates/2026-10-04.html</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/jinguji-ashes-and-diamonds/updates/2026-10-05.html</loc><lastmod>2026-10-05</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-4/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-4/updates/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-4/updates/2026-11-25.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-4/updates/2026-11-26.html</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-4/updates/2026-11-27.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-4/updates/2026-11-28.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-4/updates/2026-11-29.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-5/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-5/updates/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-5/updates/2026-11-25.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-5/updates/2026-11-26.html</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-5/updates/2026-11-27.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-5/updates/2026-11-28.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/kenka-banchou-5/updates/2026-11-29.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/klonoa-heroes/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/klonoa-heroes/updates/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/klonoa-heroes/updates/2026-10-10.html</loc><lastmod>2026-10-10</lastmod></url>
@@ -149,6 +186,13 @@
   <url><loc>https://ievy3.github.io/projects/light-fantasy/updates/2026-11-23.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/light-fantasy/updates/2026-11-25.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/light-fantasy/updates/2026-11-28.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/macross-ace-frontier/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/macross-ace-frontier/updates/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/macross-ace-frontier/updates/2026-11-25.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/macross-ace-frontier/updates/2026-11-26.html</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/macross-ace-frontier/updates/2026-11-27.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/macross-ace-frontier/updates/2026-11-28.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/macross-ace-frontier/updates/2026-11-29.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/macross-triangle-frontier/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/macross-triangle-frontier/updates/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/macross-triangle-frontier/updates/2026-10-18.html</loc><lastmod>2026-10-18</lastmod></url>
@@ -216,6 +260,13 @@
   <url><loc>https://ievy3.github.io/projects/sakurasou-no-pet-na-kanojo/updates/2026-10-15.html</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/sakurasou-no-pet-na-kanojo/updates/2026-10-17.html</loc><lastmod>2026-10-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/sakurasou-no-pet-na-kanojo/updates/2026-10-18.html</loc><lastmod>2026-10-18</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-25.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-26.html</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-27.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-28.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-29.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/shadow-of-memories/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/shadow-of-memories/updates/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/shadow-of-memories/updates/2026-10-03.html</loc><lastmod>2026-10-03</lastmod></url>
@@ -256,6 +307,23 @@
   <url><loc>https://ievy3.github.io/projects/sol-trigger/updates/2026-09-29.html</loc><lastmod>2026-09-29</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/sol-trigger/updates/2026-09-30.html</loc><lastmod>2026-09-30</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/sol-trigger/updates/2026-10-01.html</loc><lastmod>2026-10-01</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/solfege-sweet-harmony/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-21.html</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-22.html</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-23.html</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-26.html</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-27.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-28.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-29.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/soul-eater-battle-resonance/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/</loc></url>
+  <url><loc>https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/2026-11-21.html</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/2026-11-22.html</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/2026-11-23.html</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/2026-11-24.html</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/2026-11-28.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/2026-11-29.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/summon-night-5/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/summon-night-5/updates/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://ievy3.github.io/projects/summon-night-5/updates/2026-09-19.html</loc><lastmod>2026-09-19</lastmod></url>
