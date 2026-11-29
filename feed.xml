@@ -56,6 +56,14 @@
     <summary>화면 확인에서 나온 결함을 고치고 배포 전 기계 검사를 통과했습니다.</summary>
   </entry>
   <entry>
+    <title>[사무라이 에볼루션 앵국 가이스트] 배포 마무리와 v1.0.2 공개</title>
+    <link href="https://ievy3.github.io/projects/samurai-evolution-oukoku-geist/updates/2026-11-29.html"/>
+    <id>https://ievy3.github.io/projects/samurai-evolution-oukoku-geist/updates/2026-11-29.html</id>
+    <updated>2026-11-29T00:00:00+09:00</updated>
+    <category term="사무라이 에볼루션 앵국 가이스트"/>
+    <summary>최종 롬을 확인하고 v1.0.2를 프리릴리즈로 공개했습니다.</summary>
+  </entry>
+  <entry>
     <title>[학생회의 일존 Lv.2 포터블] 잘림 수정과 배포 빌드</title>
     <link href="https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-29.html"/>
     <id>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-29.html</id>
@@ -312,19 +320,11 @@
     <summary>게임 데이터를 넘겨받아 한글 표시 기반을 만들고 그림을 분류했습니다.</summary>
   </entry>
   <entry>
-    <title>[학생회의 일존 Lv.2 포터블] 작업 시작</title>
-    <link href="https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-25.html"/>
-    <id>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-25.html</id>
+    <title>[사무라이 에볼루션 앵국 가이스트] 전투 시작 그림과 1.0.2 꾸러미</title>
+    <link href="https://ievy3.github.io/projects/samurai-evolution-oukoku-geist/updates/2026-11-25.html"/>
+    <id>https://ievy3.github.io/projects/samurai-evolution-oukoku-geist/updates/2026-11-25.html</id>
     <updated>2026-11-25T00:00:00+09:00</updated>
-    <category term="학생회의 일존 Lv.2 포터블"/>
-    <summary>게임 데이터를 넘겨받아 한글 표시 기반과 정본을 만들었습니다.</summary>
-  </entry>
-  <entry>
-    <title>[언체인 블레이즈 렉스] v1.0.0 첫 공개</title>
-    <link href="https://ievy3.github.io/projects/unchained-blades-rexx/updates/2026-11-25.html"/>
-    <id>https://ievy3.github.io/projects/unchained-blades-rexx/updates/2026-11-25.html</id>
-    <updated>2026-11-25T00:00:00+09:00</updated>
-    <category term="언체인 블레이즈 렉스"/>
-    <summary>패치 적용 시험을 통과한 1.0.0 배포 꾸러미를 프리릴리즈로 공개했습니다.</summary>
+    <category term="사무라이 에볼루션 앵국 가이스트"/>
+    <summary>길어진 대사를 화면으로 확인하고, 전투 시작 그림을 바꿔 1.0.2 꾸러미를 만들었습니다.</summary>
   </entry>
 </feed>
