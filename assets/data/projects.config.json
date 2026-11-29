@@ -1146,12 +1146,31 @@
   {
     "slug": "samurai-evolution-oukoku-geist",
     "title": "사무라이 에볼루션 앵국 가이스트",
-    "status": "planned",
-    "image": "/assets/images/samurai-evolution-oukoku-geist/official-cover.webp",
-    "imageAlt": "サムライエボリューション 桜国ガイスト 일본판 GBA 패키지",
     "platform": "GBA",
     "genre": "RPG",
-    "subgenre": "판타지"
+    "subgenre": "판타지",
+    "image": "/assets/images/samurai-evolution-oukoku-geist/2026-11-29-title-ko.webp",
+    "imageAlt": "사무라이 에볼루션 앵국 가이스트 한글 타이틀 화면",
+    "type": "한국어 패치",
+    "releasePrefix": "samuraievo-",
+    "description": "「엑스」를 무기 삼아 앵국을 모험하는 에닉스의 GBA RPG",
+    "keywords": [
+      "사무라이 에볼루션",
+      "앵국 가이스트",
+      "samurai evolution",
+      "oukoku geist",
+      "サムライエボリューション",
+      "桜国ガイスト",
+      "에닉스",
+      "gba",
+      "rpg"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 6,
+    "updated": "2026-11-29",
+    "verification": [
+      "mGBA"
+    ]
   },
   {
     "slug": "sansara-naga-1-2",
