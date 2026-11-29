@@ -5,8 +5,24 @@
   <link href="https://ievy3.github.io/feed.xml" rel="self"/>
   <link href="https://ievy3.github.io/"/>
   <id>https://ievy3.github.io/</id>
-  <updated>2026-11-28T00:00:00+09:00</updated>
+  <updated>2026-11-29T00:00:00+09:00</updated>
   <author><name>Noctil</name></author>
+  <entry>
+    <title>[12RIVEN -the Ψcliminal of integral-] 마무리와 배포 꾸러미</title>
+    <link href="https://ievy3.github.io/projects/12riven/updates/2026-11-29.html"/>
+    <id>https://ievy3.github.io/projects/12riven/updates/2026-11-29.html</id>
+    <updated>2026-11-29T00:00:00+09:00</updated>
+    <category term="12RIVEN -the Ψcliminal of integral-"/>
+    <summary>화면 확인과 감사를 마치고 v1.0.0 배포 꾸러미를 만들었습니다.</summary>
+  </entry>
+  <entry>
+    <title>[12RIVEN -the Ψcliminal of integral-] 배포 전 점검</title>
+    <link href="https://ievy3.github.io/projects/12riven/updates/2026-11-28.html"/>
+    <id>https://ievy3.github.io/projects/12riven/updates/2026-11-28.html</id>
+    <updated>2026-11-28T00:00:00+09:00</updated>
+    <category term="12RIVEN -the Ψcliminal of integral-"/>
+    <summary>실기에서 다시 보인 일본어 화자 이름을 모두 복원하고 배포 전 점검을 했습니다.</summary>
+  </entry>
   <entry>
     <title>[라이트 판타지] 2차 검수와 v0.9.1 첫 공개</title>
     <link href="https://ievy3.github.io/projects/light-fantasy/updates/2026-11-28.html"/>
@@ -30,6 +46,22 @@
     <updated>2026-11-25T00:00:00+09:00</updated>
     <category term="언체인 블레이즈 렉스"/>
     <summary>패치 적용 시험을 통과한 1.0.0 배포 꾸러미를 프리릴리즈로 공개했습니다.</summary>
+  </entry>
+  <entry>
+    <title>[12RIVEN -the Ψcliminal of integral-] 외부 전체 검수본 반영</title>
+    <link href="https://ievy3.github.io/projects/12riven/updates/2026-11-24.html"/>
+    <id>https://ievy3.github.io/projects/12riven/updates/2026-11-24.html</id>
+    <updated>2026-11-24T00:00:00+09:00</updated>
+    <category term="12RIVEN -the Ψcliminal of integral-"/>
+    <summary>번역 전체를 다시 검수받은 결과를 반영했습니다.</summary>
+  </entry>
+  <entry>
+    <title>[12RIVEN -the Ψcliminal of integral-] 선택지·메뉴 글자 어긋남 수정</title>
+    <link href="https://ievy3.github.io/projects/12riven/updates/2026-11-23.html"/>
+    <id>https://ievy3.github.io/projects/12riven/updates/2026-11-23.html</id>
+    <updated>2026-11-23T00:00:00+09:00</updated>
+    <category term="12RIVEN -the Ψcliminal of integral-"/>
+    <summary>선택지 창과 메뉴에서 영문·숫자 뒤 글자가 한 칸 어긋나던 문제를 고쳤습니다.</summary>
   </entry>
   <entry>
     <title>[라이트 판타지] 번역 검수 반영</title>
@@ -64,6 +96,14 @@
     <summary>첫 빵 배달에서 대화가 끊기고 밖으로 나가던 문제의 원인을 찾아 고치고, 같은 유형의 문제 두 곳을 더 고쳐 수정판 v0.9.2를 내놓았습니다.</summary>
   </entry>
   <entry>
+    <title>[12RIVEN -the Ψcliminal of integral-] 선택지·라디오 자막·글꼴</title>
+    <link href="https://ievy3.github.io/projects/12riven/updates/2026-11-22.html"/>
+    <id>https://ievy3.github.io/projects/12riven/updates/2026-11-22.html</id>
+    <updated>2026-11-22T00:00:00+09:00</updated>
+    <category term="12RIVEN -the Ψcliminal of integral-"/>
+    <summary>실기 시험에서 나온 선택지 깨짐을 고치고, 첫 장면 라디오 음성에 자막을 넣었습니다.</summary>
+  </entry>
+  <entry>
     <title>[라이트 판타지] 분석부터 첫 완성판까지</title>
     <link href="https://ievy3.github.io/projects/light-fantasy/updates/2026-11-22.html"/>
     <id>https://ievy3.github.io/projects/light-fantasy/updates/2026-11-22.html</id>
@@ -86,6 +126,14 @@
     <updated>2026-11-22T00:00:00+09:00</updated>
     <category term="언체인 블레이즈 렉스"/>
     <summary>배포 후보로 설치 데이터 유무를 나눠 시험하고, 재점검을 거쳐 통과했습니다.</summary>
+  </entry>
+  <entry>
+    <title>[12RIVEN -the Ψcliminal of integral-] 화면 확인과 이름표</title>
+    <link href="https://ievy3.github.io/projects/12riven/updates/2026-11-21.html"/>
+    <id>https://ievy3.github.io/projects/12riven/updates/2026-11-21.html</id>
+    <updated>2026-11-21T00:00:00+09:00</updated>
+    <category term="12RIVEN -the Ψcliminal of integral-"/>
+    <summary>첫 장면 멈춤을 고치고, 대화 기록에 남아 있던 일본어 이름표를 한글로 바꿨습니다.</summary>
   </entry>
   <entry>
     <title>[코드:18] 실기 확인과 1.0.0 공개</title>
@@ -136,6 +184,14 @@
     <summary>4-b 그림 새 판을 합치고 점검을 통과해 첫 꾸러미를 만들었습니다(공개는 하지 않았습니다).</summary>
   </entry>
   <entry>
+    <title>[12RIVEN -the Ψcliminal of integral-] 정본과 번역·그림</title>
+    <link href="https://ievy3.github.io/projects/12riven/updates/2026-11-19.html"/>
+    <id>https://ievy3.github.io/projects/12riven/updates/2026-11-19.html</id>
+    <updated>2026-11-19T00:00:00+09:00</updated>
+    <category term="12RIVEN -the Ψcliminal of integral-"/>
+    <summary>용어·말투 정본을 확정하고 번역을 받아 넣은 뒤 그림 13장을 넣었습니다.</summary>
+  </entry>
+  <entry>
     <title>[코드:18] 대사 창 · 영상 · 글꼴 결정</title>
     <link href="https://ievy3.github.io/projects/code-18/updates/2026-11-19.html"/>
     <id>https://ievy3.github.io/projects/code-18/updates/2026-11-19.html</id>
@@ -166,6 +222,14 @@
     <updated>2026-11-19T00:00:00+09:00</updated>
     <category term="언체인 블레이즈 렉스"/>
     <summary>실기 시험 보고를 반영하고, 던전 이름판과 영상 자막, 한글 세이브 제목을 넣었습니다.</summary>
+  </entry>
+  <entry>
+    <title>[12RIVEN -the Ψcliminal of integral-] 한글 표시 기반</title>
+    <link href="https://ievy3.github.io/projects/12riven/updates/2026-11-18.html"/>
+    <id>https://ievy3.github.io/projects/12riven/updates/2026-11-18.html</id>
+    <updated>2026-11-18T00:00:00+09:00</updated>
+    <category term="12RIVEN -the Ψcliminal of integral-"/>
+    <summary>게임 데이터를 받아 한글 대사와 메뉴가 나오게 했습니다.</summary>
   </entry>
   <entry>
     <title>[코드:18] 자동 플레이와 원본 대조</title>
@@ -262,69 +326,5 @@
     <updated>2026-11-17T00:00:00+09:00</updated>
     <category term="언체인 블레이즈 렉스"/>
     <summary>대사·UI·그림 문구 검수를 모두 반영하고 시험 빌드 7차를 만들었습니다.</summary>
-  </entry>
-  <entry>
-    <title>[코드:18] 번역 반입과 배포 후보</title>
-    <link href="https://ievy3.github.io/projects/code-18/updates/2026-11-16.html"/>
-    <id>https://ievy3.github.io/projects/code-18/updates/2026-11-16.html</id>
-    <updated>2026-11-16T00:00:00+09:00</updated>
-    <category term="코드:18"/>
-    <summary>번역을 받아 합쳐 빌드하고, 그림을 정리해 배포 후보를 만들었습니다.</summary>
-  </entry>
-  <entry>
-    <title>[컨셉션 II: 일곱 별의 인도와 마수의 미궁] 일본어판 빌드와 첫 빌드 점검 통과</title>
-    <link href="https://ievy3.github.io/projects/conception-2/updates/2026-11-16.html"/>
-    <id>https://ievy3.github.io/projects/conception-2/updates/2026-11-16.html</id>
-    <updated>2026-11-16T00:00:00+09:00</updated>
-    <category term="컨셉션 II: 일곱 별의 인도와 마수의 미궁"/>
-    <summary>말투를 정리하고 빌드를 거듭해, 일본어판 첫 빌드 점검을 통과했습니다.</summary>
-  </entry>
-  <entry>
-    <title>[듀나미스 15] 대사 전체 검수와 개선 빌드</title>
-    <link href="https://ievy3.github.io/projects/dunamis15/updates/2026-11-16.html"/>
-    <id>https://ievy3.github.io/projects/dunamis15/updates/2026-11-16.html</id>
-    <updated>2026-11-16T00:00:00+09:00</updated>
-    <category term="듀나미스 15"/>
-    <summary>대사 전체를 검수해 2,476행을 고치고, TIPS 탭과 영상 방향을 정했습니다.</summary>
-  </entry>
-  <entry>
-    <title>[마크로스 트라이앵글 프론티어] 실기 미션 멈춤 수정과 v0.9.1</title>
-    <link href="https://ievy3.github.io/projects/macross-triangle-frontier/updates/2026-11-16.html"/>
-    <id>https://ievy3.github.io/projects/macross-triangle-frontier/updates/2026-11-16.html</id>
-    <updated>2026-11-16T00:00:00+09:00</updated>
-    <category term="마크로스 트라이앵글 프론티어"/>
-    <summary>실기 PSP에서 미션을 시작하면 멈추던 문제의 원인을 찾아 고치고, 수정판 v0.9.1을 내놓았습니다.</summary>
-  </entry>
-  <entry>
-    <title>[미래일기 -13번째 일기 소유자- Re:write] 표시 기반 · 범위 · 정본 · 번역 묶음</title>
-    <link href="https://ievy3.github.io/projects/mirai-nikki-13th-rewrite/updates/2026-11-16.html"/>
-    <id>https://ievy3.github.io/projects/mirai-nikki-13th-rewrite/updates/2026-11-16.html</id>
-    <updated>2026-11-16T00:00:00+09:00</updated>
-    <category term="미래일기 -13번째 일기 소유자- Re:write"/>
-    <summary>한글 표시와 삽입 경로를 만들고, 범위와 정본을 확정해 번역 묶음 118개를 냈습니다.</summary>
-  </entry>
-  <entry>
-    <title>[언체인 블레이즈 렉스] 시험 플레이와 타이틀 로고 · 영상</title>
-    <link href="https://ievy3.github.io/projects/unchained-blades-rexx/updates/2026-11-16.html"/>
-    <id>https://ievy3.github.io/projects/unchained-blades-rexx/updates/2026-11-16.html</id>
-    <updated>2026-11-16T00:00:00+09:00</updated>
-    <category term="언체인 블레이즈 렉스"/>
-    <summary>직접 시험 플레이에서 나온 문제를 고치고, 타이틀 로고와 영상 장 제목을 한글로 바꿨습니다.</summary>
-  </entry>
-  <entry>
-    <title>[비오라트의 아틀리에] 배포 점검과 v1.0.0 꾸러미</title>
-    <link href="https://ievy3.github.io/projects/atelier-viorate/updates/2026-11-15.html"/>
-    <id>https://ievy3.github.io/projects/atelier-viorate/updates/2026-11-15.html</id>
-    <updated>2026-11-15T00:00:00+09:00</updated>
-    <category term="비오라트의 아틀리에"/>
-    <summary>수정 빌드와 배포 점검을 통과하고 v1.0.0 배포 꾸러미를 만들었습니다.</summary>
-  </entry>
-  <entry>
-    <title>[코드:18] 표시 기반 마무리와 정본 확정</title>
-    <link href="https://ievy3.github.io/projects/code-18/updates/2026-11-15.html"/>
-    <id>https://ievy3.github.io/projects/code-18/updates/2026-11-15.html</id>
-    <updated>2026-11-15T00:00:00+09:00</updated>
-    <category term="코드:18"/>
-    <summary>백로그·선택지 줄 폭을 맞추고, 정본을 확정해 번역 묶음을 내보냈습니다.</summary>
   </entry>
 </feed>

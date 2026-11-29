@@ -1111,13 +1111,34 @@
   },
   {
     "slug": "12riven",
-    "title": "12Riven -the Psi-clminal of Integral-",
-    "status": "planned",
-    "image": "/assets/images/12riven/official-cover.webp",
-    "imageAlt": "12Riven -the Psi-clminal of Integral- 일본판 PSP 패키지",
+    "title": "12RIVEN -the Ψcliminal of integral-",
     "platform": "PSP",
     "genre": "어드벤처",
-    "subgenre": "서스펜스"
+    "subgenre": "서스펜스",
+    "image": "/assets/images/12riven/2026-11-29-title.webp",
+    "imageAlt": "12RIVEN 타이틀 화면",
+    "type": "한국어 패치",
+    "releasePrefix": "12riven-",
+    "description": "사이버프론트의 SF 서스펜스 어드벤처",
+    "keywords": [
+      "12riven",
+      "12리븐",
+      "트웰브 리븐",
+      "the psi-climinal of integral",
+      "integral",
+      "인피니티",
+      "kid",
+      "cyberfront",
+      "psp",
+      "어드벤처"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 5,
+    "updated": "2026-11-29",
+    "verification": [
+      "PPSSPP",
+      "PSP 실기"
+    ]
   },
   {
     "slug": "samurai-evolution-oukoku-geist",
