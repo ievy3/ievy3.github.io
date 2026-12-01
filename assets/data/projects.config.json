@@ -1242,12 +1242,30 @@
   },
   {
     "slug": "guru-logi-champ",
-    "title": "구루 로지 챔프",
-    "status": "planned",
-    "image": "/assets/images/guru-logi-champ/official-cover.webp",
-    "imageAlt": "ぐるロジチャンプ 일본판 GBA 패키지",
+    "title": "구루 로직 챔프",
     "platform": "GBA",
-    "genre": "퍼즐"
+    "genre": "퍼즐",
+    "image": "/assets/images/guru-logi-champ/2026-12-01-title-ko.webp",
+    "imageAlt": "구루 로직 챔프 한글 타이틀 화면",
+    "type": "한국어 패치",
+    "releasePrefix": "gurulogic-",
+    "description": "오리 대포로 색 블록을 쏘아 그림을 맞추는 컴파일의 퍼즐 게임",
+    "keywords": [
+      "구루 로직 챔프",
+      "구루 로지 챔프",
+      "guru logic champ",
+      "guru logi champ",
+      "ぐるロジチャンプ",
+      "컴파일",
+      "gba",
+      "퍼즐"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 6,
+    "updated": "2026-12-01",
+    "verification": [
+      "mGBA"
+    ]
   },
   {
     "slug": "light-fantasy",
