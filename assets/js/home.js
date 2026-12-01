@@ -9,17 +9,6 @@ let showAllProjects = false;
 // BEGIN fallback projects
 const fallbackProjects = [
   {
-    "title": "구루 로지 챔프",
-    "slug": "guru-logi-champ",
-    "image": "/assets/images/guru-logi-champ/official-cover.webp",
-    "imageAlt": "ぐるロジチャンプ 일본판 GBA 패키지",
-    "platform": "GBA",
-    "genre": "퍼즐",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
     "title": "라이트 판타지 II",
     "slug": "light-fantasy-2",
     "image": "/assets/images/light-fantasy-2/official-cover.webp",
@@ -78,6 +67,44 @@ const fallbackProjects = [
     "status": "planned",
     "statusLabel": "작업 예정",
     "updated": ""
+  },
+  {
+    "title": "구루 로직 챔프",
+    "href": "/projects/guru-logi-champ/",
+    "image": "/assets/images/guru-logi-champ/2026-12-01-title-ko.webp",
+    "imageAlt": "구루 로직 챔프 한글 타이틀 화면",
+    "imageFit": "cover",
+    "platform": "GBA",
+    "genre": "퍼즐",
+    "type": "한국어 패치",
+    "status": "public",
+    "statusLabel": "베타 공개",
+    "stage": 6,
+    "version": "v1.0.0",
+    "updated": "2026-12-01",
+    "download": "https://github.com/ievy3/ievy3.github.io/releases/download/gurulogic-v1.0.0/GuruLogicChamp_KrPatcher_v1.0.0.zip",
+    "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/gurulogic-v1.0.0",
+    "releasePublishedAt": "2026-12-01T00:48:32Z",
+    "totalDownloads": 0,
+    "description": "오리 대포로 색 블록을 쏘아 그림을 맞추는 컴파일의 퍼즐 게임",
+    "keywords": [
+      "구루 로직 챔프",
+      "구루 로지 챔프",
+      "guru logic champ",
+      "guru logi champ",
+      "ぐるロジチャンプ",
+      "컴파일",
+      "gba",
+      "퍼즐"
+    ],
+    "verification": [
+      "mGBA"
+    ],
+    "latestWorklog": {
+      "date": "2026-12-01",
+      "title": "그림 전수 검사와 v1.0.0 첫 공개",
+      "href": "/projects/guru-logi-champ/updates/2026-12-01.html"
+    }
   },
   {
     "title": "사무라이 에볼루션 앵국 가이스트",
