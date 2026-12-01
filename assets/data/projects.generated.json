@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:38:25.719Z",
+  "generatedAt": "2026-12-01T08:31:25.843Z",
   "projects": [
     {
       "title": "라이트 판타지 II",
@@ -81,13 +81,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/bakemono-v1.0.0/Noctil_Patchworks_Offline_Bakemonogatari_Portable_KO_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Bakemonogatari_Portable_KO_v1.0.0.zip",
-      "downloadCount": 0,
+      "downloadCount": 51,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/bakemono-v1.0.0",
       "releaseName": "[PSP] 化物語 ポータブル(바케모노가타리 포터블) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-01T05:28:12Z",
       "updated": "2026-12-01",
       "publicBuilds": 1,
-      "totalDownloads": 0,
+      "totalDownloads": 51,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -99,7 +99,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/bakemono-v1.0.0/Noctil_Patchworks_Offline_Bakemonogatari_Portable_KO_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Bakemonogatari_Portable_KO_v1.0.0.zip",
-          "downloadCount": 0
+          "downloadCount": 51
         }
       ],
       "description": "니시오 이신의 소설 『바케모노가타리』를 바탕으로 한 PSP 어드벤처 게임",
@@ -141,13 +141,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/gurulogic-v1.0.0/GuruLogicChamp_KrPatcher_v1.0.0.zip",
       "downloadAsset": "GuruLogicChamp_KrPatcher_v1.0.0.zip",
-      "downloadCount": 66,
+      "downloadCount": 86,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/gurulogic-v1.0.0",
       "releaseName": "[GBA] 구루 로직 챔프 (ぐるロジチャンプ) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-01T00:48:32Z",
       "updated": "2026-12-01",
       "publicBuilds": 1,
-      "totalDownloads": 66,
+      "totalDownloads": 86,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -159,7 +159,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/gurulogic-v1.0.0/GuruLogicChamp_KrPatcher_v1.0.0.zip",
           "downloadAsset": "GuruLogicChamp_KrPatcher_v1.0.0.zip",
-          "downloadCount": 66
+          "downloadCount": 86
         }
       ],
       "description": "오리 대포로 색 블록을 쏘아 그림을 맞추는 컴파일의 퍼즐 게임",
@@ -247,13 +247,13 @@
       "version": "v1.0.2",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/samuraievo-v1.0.0/SamuraiEvolutionOukokuGeist_KrPatcher_v1.0.2.zip",
       "downloadAsset": "SamuraiEvolutionOukokuGeist_KrPatcher_v1.0.2.zip",
-      "downloadCount": 227,
+      "downloadCount": 228,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/samuraievo-v1.0.0",
       "releaseName": "[gba] 사무라이 에볼루션: 앵국 가이스트 (サムライエボリューション 桜国ガイスト) / 한글 패치 v1.0.2",
       "releasePublishedAt": "2026-11-29T05:27:52Z",
       "updated": "2026-11-29",
       "publicBuilds": 1,
-      "totalDownloads": 227,
+      "totalDownloads": 228,
       "releaseHistory": [
         {
           "version": "v1.0.2",
@@ -265,7 +265,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/samuraievo-v1.0.0/SamuraiEvolutionOukokuGeist_KrPatcher_v1.0.2.zip",
           "downloadAsset": "SamuraiEvolutionOukokuGeist_KrPatcher_v1.0.2.zip",
-          "downloadCount": 227
+          "downloadCount": 228
         }
       ],
       "description": "「엑스」를 무기 삼아 앵국을 모험하는 에닉스의 GBA RPG",
@@ -310,13 +310,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/12riven-v1.0.0/Noctil_Patchworks_Offline_12RIVEN_KO_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_12RIVEN_KO_v1.0.0.zip",
-      "downloadCount": 185,
+      "downloadCount": 186,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/12riven-v1.0.0",
       "releaseName": "[PSP] 12RIVEN -the Ψcliminal of integral 한글패치 v1.0.0",
       "releasePublishedAt": "2026-11-29T02:44:53Z",
       "updated": "2026-11-29",
       "publicBuilds": 1,
-      "totalDownloads": 185,
+      "totalDownloads": 186,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -328,7 +328,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/12riven-v1.0.0/Noctil_Patchworks_Offline_12RIVEN_KO_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_12RIVEN_KO_v1.0.0.zip",
-          "downloadCount": 185
+          "downloadCount": 186
         }
       ],
       "description": "사이버프론트의 SF 서스펜스 어드벤처",
@@ -634,13 +634,13 @@
       "version": "v0.9.1",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/lightfantasy-v0.9.1/Noctil_Patchworks_Offline_Light_Fantasy_v0.9.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Light_Fantasy_v0.9.1.zip",
-      "downloadCount": 284,
+      "downloadCount": 287,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/lightfantasy-v0.9.1",
       "releaseName": "[SFC] 라이트 판타지 (Light Fantasy) 한글 패치 v0.9.1",
       "releasePublishedAt": "2026-11-28T09:37:41Z",
       "updated": "2026-11-28",
       "publicBuilds": 1,
-      "totalDownloads": 284,
+      "totalDownloads": 287,
       "releaseHistory": [
         {
           "version": "v0.9.1",
@@ -652,7 +652,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/lightfantasy-v0.9.1/Noctil_Patchworks_Offline_Light_Fantasy_v0.9.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Light_Fantasy_v0.9.1.zip",
-          "downloadCount": 284
+          "downloadCount": 287
         }
       ],
       "description": "빛의 탑과 어둠의 탑을 오가는 톤킨하우스의 판타지 RPG",
@@ -697,13 +697,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/unchained-v1.0.0/Noctil_Patchworks_Offline_UnchainBladesReXX_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_UnchainBladesReXX_v1.0.0.zip",
-      "downloadCount": 281,
+      "downloadCount": 282,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/unchained-v1.0.0",
       "releaseName": "[PSP] 언체인 블레이즈 렉스 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-11-25T13:51:11Z",
       "updated": "2026-11-25",
       "publicBuilds": 1,
-      "totalDownloads": 281,
+      "totalDownloads": 282,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -715,7 +715,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/unchained-v1.0.0/Noctil_Patchworks_Offline_UnchainBladesReXX_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_UnchainBladesReXX_v1.0.0.zip",
-          "downloadCount": 281
+          "downloadCount": 282
         }
       ],
       "description": "몬스터를 동료로 삼는 언체인 시스템의 1인칭 던전 RPG",
@@ -825,13 +825,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/code18-v1.0.0/Noctil_Patchworks_Offline_code18_ko_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_code18_ko_v1.0.0.zip",
-      "downloadCount": 264,
+      "downloadCount": 265,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/code18-v1.0.0",
       "releaseName": "[PSP] 코드 18 (code_18) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-11-21T08:10:46Z",
       "updated": "2026-11-21",
       "publicBuilds": 1,
-      "totalDownloads": 264,
+      "totalDownloads": 265,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -843,7 +843,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/code18-v1.0.0/Noctil_Patchworks_Offline_code18_ko_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_code18_ko_v1.0.0.zip",
-          "downloadCount": 264
+          "downloadCount": 265
         }
       ],
       "description": "류세이 학원을 무대로 한 PSP용 SF 비주얼 노벨",
@@ -1127,13 +1127,13 @@
       "version": "v1.0.1",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/viorate-v1.0.1/Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
-      "downloadCount": 339,
+      "downloadCount": 340,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/viorate-v1.0.1",
       "releaseName": "[PSP] 비오라트의 아틀리에 ～그람나트의 연금술사 2～ 한글 패치 v1.0.1",
       "releasePublishedAt": "2026-11-16T15:25:03Z",
       "updated": "2026-11-17",
       "publicBuilds": 2,
-      "totalDownloads": 566,
+      "totalDownloads": 567,
       "releaseHistory": [
         {
           "version": "v1.0.1",
@@ -1145,7 +1145,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/viorate-v1.0.1/Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
-          "downloadCount": 339
+          "downloadCount": 340
         },
         {
           "version": "v1.0.0",
@@ -1685,13 +1685,13 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningark-v0.9.0/Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
-      "downloadCount": 791,
+      "downloadCount": 793,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shiningark-v0.9.0",
       "releaseName": "[PSP] 샤이닝 아크 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-11-01T05:39:03Z",
       "updated": "2026-11-01",
       "publicBuilds": 1,
-      "totalDownloads": 791,
+      "totalDownloads": 793,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -1703,7 +1703,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningark-v0.9.0/Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
-          "downloadCount": 791
+          "downloadCount": 793
         }
       ],
       "description": "세가 『샤이닝』 시리즈의 PSP 롤플레잉 게임",
@@ -1747,13 +1747,13 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningblade-v0.9.0/Noctil_Patchworks_Offline_ShiningBlade_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_ShiningBlade_v0.9.0.zip",
-      "downloadCount": 615,
+      "downloadCount": 616,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shiningblade-v0.9.0",
       "releaseName": "[PSP] 샤이닝 블레이드 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-30T13:50:59Z",
       "updated": "2026-10-30",
       "publicBuilds": 1,
-      "totalDownloads": 615,
+      "totalDownloads": 616,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -1765,7 +1765,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningblade-v0.9.0/Noctil_Patchworks_Offline_ShiningBlade_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_ShiningBlade_v0.9.0.zip",
-          "downloadCount": 615
+          "downloadCount": 616
         }
       ],
       "description": "세가 『샤이닝』 시리즈의 PSP 시뮬레이션 RPG",
@@ -1878,13 +1878,13 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/gtasc-v0.9.0/Noctil_Patchworks_Offline_GTA-SC_ko_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_GTA-SC_ko_v0.9.0.zip",
-      "downloadCount": 209,
+      "downloadCount": 211,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/gtasc-v0.9.0",
       "releaseName": "[PSP] GTA: 신다코 크로니클 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-25T09:49:09Z",
       "updated": "2026-10-25",
       "publicBuilds": 1,
-      "totalDownloads": 209,
+      "totalDownloads": 211,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -1896,7 +1896,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/gtasc-v0.9.0/Noctil_Patchworks_Offline_GTA-SC_ko_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_GTA-SC_ko_v0.9.0.zip",
-          "downloadCount": 209
+          "downloadCount": 211
         }
       ],
       "description": "GTA 리버티 시티 스토리즈를 바탕으로 1998년 리버티 시티의 마피아 전쟁을 그린 팬 제작 토털 컨버전 모드",
@@ -2145,13 +2145,13 @@
       "version": "v0.9.1",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/orochi2-v0.9.1/Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
-      "downloadCount": 240,
+      "downloadCount": 241,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/orochi2-v0.9.1",
       "releaseName": "[PSP] 무쌍 오로치 2 스페셜 한글 패치 v0.9.1",
       "releasePublishedAt": "2026-11-23T13:20:59Z",
       "updated": "2026-11-23",
       "publicBuilds": 2,
-      "totalDownloads": 965,
+      "totalDownloads": 966,
       "releaseHistory": [
         {
           "version": "v0.9.1",
@@ -2163,7 +2163,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/orochi2-v0.9.1/Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
-          "downloadCount": 240
+          "downloadCount": 241
         },
         {
           "version": "v0.9.0",
@@ -2220,13 +2220,13 @@
       "version": "v0.9.1",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/som-v0.9.1/Noctil_Patchworks_Offline_SoM_v0.9.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_SoM_v0.9.1.zip",
-      "downloadCount": 367,
+      "downloadCount": 368,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/som-v0.9.1",
       "releaseName": "[PSP] 섀도우 오브 메모리즈 (SHADOW OF MEMORIES) 한글 패치 v0.9.1",
       "releasePublishedAt": "2026-10-14T11:50:48Z",
       "updated": "2026-10-14",
       "publicBuilds": 2,
-      "totalDownloads": 758,
+      "totalDownloads": 759,
       "releaseHistory": [
         {
           "version": "v0.9.1",
@@ -2238,7 +2238,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/som-v0.9.1/Noctil_Patchworks_Offline_SoM_v0.9.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_SoM_v0.9.1.zip",
-          "downloadCount": 367
+          "downloadCount": 368
         },
         {
           "version": "v0.9.0",
@@ -2357,13 +2357,13 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/never7-v0.9.0/Noctil_Patchworks_Offline_Never7_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Never7_v0.9.0.zip",
-      "downloadCount": 655,
+      "downloadCount": 657,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/never7-v0.9.0",
       "releaseName": "[PSP] Never7 -the end of infinity- 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-11T00:19:13Z",
       "updated": "2026-10-11",
       "publicBuilds": 1,
-      "totalDownloads": 655,
+      "totalDownloads": 657,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -2375,7 +2375,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/never7-v0.9.0/Noctil_Patchworks_Offline_Never7_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Never7_v0.9.0.zip",
-          "downloadCount": 655
+          "downloadCount": 657
         }
       ],
       "description": "섬에서 보내는 합숙의 날들과 반복되는 시간의 수수께끼를 그린 인피니티 시리즈 첫 작품",
@@ -2479,13 +2479,13 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/JingujiAD-v0.9.0/TJS_HaiToDiamond_Korean_Patcher_v0.9.0.zip",
       "downloadAsset": "TJS_HaiToDiamond_Korean_Patcher_v0.9.0.zip",
-      "downloadCount": 1001,
+      "downloadCount": 1004,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/JingujiAD-v0.9.0",
       "releaseName": "[PSP] 탐정 진구지 사부로: 재와 다이아몬드 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-09T03:02:35Z",
       "updated": "2026-10-09",
       "publicBuilds": 1,
-      "totalDownloads": 1001,
+      "totalDownloads": 1004,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -2497,7 +2497,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/JingujiAD-v0.9.0/TJS_HaiToDiamond_Korean_Patcher_v0.9.0.zip",
           "downloadAsset": "TJS_HaiToDiamond_Korean_Patcher_v0.9.0.zip",
-          "downloadCount": 1001
+          "downloadCount": 1004
         }
       ],
       "description": "가부키초를 무대로 여러 의뢰와 인물의 이해관계가 교차하는 하드보일드 추리 어드벤처",
@@ -2542,13 +2542,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/oreimo2-v1.0.0/OreImoDisc2KrPatcher.zip",
       "downloadAsset": "OreImoDisc2KrPatcher.zip",
-      "downloadCount": 724,
+      "downloadCount": 727,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/oreimo2-v1.0.0",
       "releaseName": "[PSP] 내 여동생이 이렇게 귀여울 리가 없어 포터블이 계속될 리가 없어 Disc 2 한글 패치",
       "releasePublishedAt": "2026-10-09T01:10:57Z",
       "updated": "2026-10-09",
       "publicBuilds": 1,
-      "totalDownloads": 724,
+      "totalDownloads": 727,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -2560,7 +2560,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/oreimo2-v1.0.0/OreImoDisc2KrPatcher.zip",
           "downloadAsset": "OreImoDisc2KrPatcher.zip",
-          "downloadCount": 724
+          "downloadCount": 727
         }
       ],
       "description": "전작의 이야기를 이어가는 PSP용 연애 어드벤처 게임",
@@ -2604,13 +2604,13 @@
       "version": "v0.9.0-rc7",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/sakiA-v0.9.0/Saki_Achiga_Korean_Patch_v0.9.0-rc7.zip",
       "downloadAsset": "Saki_Achiga_Korean_Patch_v0.9.0-rc7.zip",
-      "downloadCount": 296,
+      "downloadCount": 297,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/sakiA-v0.9.0",
       "releaseName": "[PSP] 사키 아치가편 포터블 한글 패치 v0.9.0-rc7",
       "releasePublishedAt": "2026-10-09T00:16:57Z",
       "updated": "2026-10-09",
       "publicBuilds": 1,
-      "totalDownloads": 296,
+      "totalDownloads": 297,
       "releaseHistory": [
         {
           "version": "v0.9.0-rc7",
@@ -2622,7 +2622,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/sakiA-v0.9.0/Saki_Achiga_Korean_Patch_v0.9.0-rc7.zip",
           "downloadAsset": "Saki_Achiga_Korean_Patch_v0.9.0-rc7.zip",
-          "downloadCount": 296
+          "downloadCount": 297
         }
       ],
       "description": "아치가 여학원의 소녀들이 전국 무대를 향해 나아가는 이야기를 바탕으로 한 대전 마작 게임",
@@ -2728,13 +2728,13 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/GOC6-v0.9.0/Noctil_Patchworks_Offline_GOC6_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_GOC6_v0.9.0.zip",
-      "downloadCount": 727,
+      "downloadCount": 728,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/GOC6-v0.9.0",
       "releaseName": "[PSP] 제네레이션 오브 카오스 6 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-03T07:45:14Z",
       "updated": "2026-10-03",
       "publicBuilds": 1,
-      "totalDownloads": 727,
+      "totalDownloads": 728,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -2746,7 +2746,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/GOC6-v0.9.0/Noctil_Patchworks_Offline_GOC6_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_GOC6_v0.9.0.zip",
-          "downloadCount": 727
+          "downloadCount": 728
         }
       ],
       "description": "대륙 제패를 목표로 내정·부대 운용·전투를 병행하는 판타지 전략 RPG",
@@ -2789,13 +2789,13 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/SuikodenTHT-v0.9.0/Noctil_Patchworks_Offline_SuikodenTHT_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_SuikodenTHT_v0.9.0.zip",
-      "downloadCount": 948,
+      "downloadCount": 949,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/SuikodenTHT-v0.9.0",
       "releaseName": "[PSP] 환상수호전 이어지는 백 년의 시간 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-03T07:27:19Z",
       "updated": "2026-10-03",
       "publicBuilds": 1,
-      "totalDownloads": 948,
+      "totalDownloads": 949,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -2807,7 +2807,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/SuikodenTHT-v0.9.0/Noctil_Patchworks_Offline_SuikodenTHT_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_SuikodenTHT_v0.9.0.zip",
-          "downloadCount": 948
+          "downloadCount": 949
         }
       ],
       "description": "요구하는 것은 질서인가, 자유인가. 시간을 넘어 방어되는 새로운 백만 세계의 이야기.",
