@@ -8,6 +8,14 @@
   <updated>2026-12-01T00:00:00+09:00</updated>
   <author><name>Noctil</name></author>
   <entry>
+    <title>[바케모노가타리 포터블] 그림 마무리와 1.0.0 꾸러미</title>
+    <link href="https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-12-01.html"/>
+    <id>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-12-01.html</id>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="바케모노가타리 포터블"/>
+    <summary>남은 그림 지적을 고치고 감사를 통과해 v1.0.0 배포 꾸러미를 만들었습니다.</summary>
+  </entry>
+  <entry>
     <title>[구루 로직 챔프] 그림 전수 검사와 v1.0.0 첫 공개</title>
     <link href="https://ievy3.github.io/projects/guru-logi-champ/updates/2026-12-01.html"/>
     <id>https://ievy3.github.io/projects/guru-logi-champ/updates/2026-12-01.html</id>
@@ -22,6 +30,14 @@
     <updated>2026-12-01T00:00:00+09:00</updated>
     <category term="학생회의 일존 Lv.2 포터블"/>
     <summary>실기 시험 플레이와 배포 감사를 마치고 1.0.0 배포 꾸러미를 만들었습니다.</summary>
+  </entry>
+  <entry>
+    <title>[바케모노가타리 포터블] 안내 그림 다시 그리기</title>
+    <link href="https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-30.html"/>
+    <id>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-30.html</id>
+    <updated>2026-11-30T00:00:00+09:00</updated>
+    <category term="바케모노가타리 포터블"/>
+    <summary>「주의」 안내문 그림을 다시 그리고 그림 지적을 고치기 시작했습니다.</summary>
   </entry>
   <entry>
     <title>[구루 로직 챔프] QA 반영과 컷신 글자 다듬기</title>
@@ -48,12 +64,12 @@
     <summary>화면 확인과 감사를 마치고 v1.0.0을 프리릴리즈로 공개했습니다.</summary>
   </entry>
   <entry>
-    <title>[바케모노가타리 포터블] 실기 결함 수정판(rc10)</title>
+    <title>[바케모노가타리 포터블] 영상 방식 적용과 142분 점검</title>
     <link href="https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-29.html"/>
     <id>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-29.html</id>
     <updated>2026-11-29T00:00:00+09:00</updated>
     <category term="바케모노가타리 포터블"/>
-    <summary>실기에서 나온 두 결함을 고친 10차 후보를 만들었습니다.</summary>
+    <summary>실기에서 영상이 나오는 방식을 영상 50편에 적용하고, 해금 세이브로 긴 점검을 했습니다.</summary>
   </entry>
   <entry>
     <title>[.hack//Link] 필살기 그림과 화면 결함 수정</title>
@@ -310,21 +326,5 @@
     <updated>2026-11-26T00:00:00+09:00</updated>
     <category term="솔페쥬 ~Sweet harmony~"/>
     <summary>글자를 지운 배경과 직접 디자인한 그림을 판정하고 다시 그렸습니다.</summary>
-  </entry>
-  <entry>
-    <title>[.hack//Link] 작업 시작</title>
-    <link href="https://ievy3.github.io/projects/hack-link/updates/2026-11-25.html"/>
-    <id>https://ievy3.github.io/projects/hack-link/updates/2026-11-25.html</id>
-    <updated>2026-11-25T00:00:00+09:00</updated>
-    <category term=".hack//Link"/>
-    <summary>게임 데이터를 넘겨받아 다시 확인하고 정본 초안을 만들었습니다.</summary>
-  </entry>
-  <entry>
-    <title>[싸움대장 4 ~일년전쟁~] 작업 시작</title>
-    <link href="https://ievy3.github.io/projects/kenka-banchou-4/updates/2026-11-25.html"/>
-    <id>https://ievy3.github.io/projects/kenka-banchou-4/updates/2026-11-25.html</id>
-    <updated>2026-11-25T00:00:00+09:00</updated>
-    <category term="싸움대장 4 ~일년전쟁~"/>
-    <summary>게임 데이터를 넘겨받아 데이터 구조를 풀었습니다.</summary>
   </entry>
 </feed>
