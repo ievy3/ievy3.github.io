@@ -8,12 +8,36 @@
   <updated>2026-12-01T00:00:00+09:00</updated>
   <author><name>Noctil</name></author>
   <entry>
+    <title>[바케모노가타리 포터블] 그림 마무리와 v1.0.0 첫 공개</title>
+    <link href="https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-12-01.html"/>
+    <id>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-12-01.html</id>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="바케모노가타리 포터블"/>
+    <summary>남은 그림 지적을 고치고 감사를 통과해 v1.0.0을 프리릴리즈로 공개했습니다.</summary>
+  </entry>
+  <entry>
     <title>[구루 로직 챔프] 그림 전수 검사와 v1.0.0 첫 공개</title>
     <link href="https://ievy3.github.io/projects/guru-logi-champ/updates/2026-12-01.html"/>
     <id>https://ievy3.github.io/projects/guru-logi-champ/updates/2026-12-01.html</id>
     <updated>2026-12-01T00:00:00+09:00</updated>
     <category term="구루 로직 챔프"/>
     <summary>넣은 그림 글자를 원본과 나란히 놓고 전수 검사한 뒤 v1.0.0을 프리릴리즈로 공개했습니다.</summary>
+  </entry>
+  <entry>
+    <title>[학생회의 일존 Lv.2 포터블] 시험 플레이·감사와 1.0.0 꾸러미</title>
+    <link href="https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-12-01.html"/>
+    <id>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-12-01.html</id>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="학생회의 일존 Lv.2 포터블"/>
+    <summary>실기 시험 플레이와 배포 감사를 마치고 1.0.0 배포 꾸러미를 만들었습니다.</summary>
+  </entry>
+  <entry>
+    <title>[바케모노가타리 포터블] 안내 그림 다시 그리기</title>
+    <link href="https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-30.html"/>
+    <id>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-30.html</id>
+    <updated>2026-11-30T00:00:00+09:00</updated>
+    <category term="바케모노가타리 포터블"/>
+    <summary>「주의」 안내문 그림을 다시 그리고 그림 지적을 고치기 시작했습니다.</summary>
   </entry>
   <entry>
     <title>[구루 로직 챔프] QA 반영과 컷신 글자 다듬기</title>
@@ -24,6 +48,14 @@
     <summary>QA에서 나온 문제를 고치고, 컷신 글자에 원문 같은 테두리를 넣었습니다.</summary>
   </entry>
   <entry>
+    <title>[학생회의 일존 Lv.2 포터블] 컷인 선택 문구와 마지막 화면 확인</title>
+    <link href="https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-30.html"/>
+    <id>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-30.html</id>
+    <updated>2026-11-30T00:00:00+09:00</updated>
+    <category term="학생회의 일존 Lv.2 포터블"/>
+    <summary>시간 제한 컷인 선택 문구를 다듬고 새 빌드로 화면을 확인했습니다.</summary>
+  </entry>
+  <entry>
     <title>[12RIVEN -the Ψcliminal of integral-] 마무리와 v1.0.0 첫 공개</title>
     <link href="https://ievy3.github.io/projects/12riven/updates/2026-11-29.html"/>
     <id>https://ievy3.github.io/projects/12riven/updates/2026-11-29.html</id>
@@ -32,12 +64,12 @@
     <summary>화면 확인과 감사를 마치고 v1.0.0을 프리릴리즈로 공개했습니다.</summary>
   </entry>
   <entry>
-    <title>[바케모노가타리 포터블] 실기 결함 수정판(rc10)</title>
+    <title>[바케모노가타리 포터블] 영상 방식 적용과 142분 점검</title>
     <link href="https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-29.html"/>
     <id>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-29.html</id>
     <updated>2026-11-29T00:00:00+09:00</updated>
     <category term="바케모노가타리 포터블"/>
-    <summary>실기에서 나온 두 결함을 고친 10차 후보를 만들었습니다.</summary>
+    <summary>실기에서 영상이 나오는 방식을 영상 50편에 적용하고, 해금 세이브로 긴 점검을 했습니다.</summary>
   </entry>
   <entry>
     <title>[.hack//Link] 필살기 그림과 화면 결함 수정</title>
@@ -80,12 +112,12 @@
     <summary>최종 롬을 확인하고 v1.0.2를 프리릴리즈로 공개했습니다.</summary>
   </entry>
   <entry>
-    <title>[학생회의 일존 Lv.2 포터블] 잘림 수정과 배포 빌드</title>
+    <title>[학생회의 일존 Lv.2 포터블] 화면 확인과 화자 이름</title>
     <link href="https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-29.html"/>
     <id>https://ievy3.github.io/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-29.html</id>
     <updated>2026-11-29T00:00:00+09:00</updated>
     <category term="학생회의 일존 Lv.2 포터블"/>
-    <summary>컷인·라벨 잘림을 고치고 게임 제목과 XMB 로고를 한글화한 뒤 배포용 빌드를 만들었습니다.</summary>
+    <summary>잘림을 고치고 게임 제목·로고를 한글화했으며, 대화 기록의 화자 이름 잘림을 고쳤습니다.</summary>
   </entry>
   <entry>
     <title>[솔페쥬 ~Sweet harmony~] 스태프 롤과 Free Play 화면</title>
@@ -294,37 +326,5 @@
     <updated>2026-11-26T00:00:00+09:00</updated>
     <category term="솔페쥬 ~Sweet harmony~"/>
     <summary>글자를 지운 배경과 직접 디자인한 그림을 판정하고 다시 그렸습니다.</summary>
-  </entry>
-  <entry>
-    <title>[.hack//Link] 작업 시작</title>
-    <link href="https://ievy3.github.io/projects/hack-link/updates/2026-11-25.html"/>
-    <id>https://ievy3.github.io/projects/hack-link/updates/2026-11-25.html</id>
-    <updated>2026-11-25T00:00:00+09:00</updated>
-    <category term=".hack//Link"/>
-    <summary>게임 데이터를 넘겨받아 다시 확인하고 정본 초안을 만들었습니다.</summary>
-  </entry>
-  <entry>
-    <title>[싸움대장 4 ~일년전쟁~] 작업 시작</title>
-    <link href="https://ievy3.github.io/projects/kenka-banchou-4/updates/2026-11-25.html"/>
-    <id>https://ievy3.github.io/projects/kenka-banchou-4/updates/2026-11-25.html</id>
-    <updated>2026-11-25T00:00:00+09:00</updated>
-    <category term="싸움대장 4 ~일년전쟁~"/>
-    <summary>게임 데이터를 넘겨받아 데이터 구조를 풀었습니다.</summary>
-  </entry>
-  <entry>
-    <title>[싸움대장 5 ~사나이의 법칙~] 작업 시작</title>
-    <link href="https://ievy3.github.io/projects/kenka-banchou-5/updates/2026-11-25.html"/>
-    <id>https://ievy3.github.io/projects/kenka-banchou-5/updates/2026-11-25.html</id>
-    <updated>2026-11-25T00:00:00+09:00</updated>
-    <category term="싸움대장 5 ~사나이의 법칙~"/>
-    <summary>게임 데이터를 넘겨받아 대사 17,242행을 뽑았습니다.</summary>
-  </entry>
-  <entry>
-    <title>[라이트 판타지] 1차 플레이 검수와 조사 자동 선택</title>
-    <link href="https://ievy3.github.io/projects/light-fantasy/updates/2026-11-25.html"/>
-    <id>https://ievy3.github.io/projects/light-fantasy/updates/2026-11-25.html</id>
-    <updated>2026-11-25T00:00:00+09:00</updated>
-    <category term="라이트 판타지"/>
-    <summary>처음부터 엔딩까지 진행한 1차 플레이 검수를 반영하고, 이름 뒤 조사를 자동으로 고르게 했습니다.</summary>
   </entry>
 </feed>
