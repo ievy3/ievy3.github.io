@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:29:56.594Z",
+  "generatedAt": "2026-12-01T05:38:25.719Z",
   "projects": [
     {
       "title": "라이트 판타지 II",
@@ -68,8 +68,8 @@
       "repositoryUrl": null,
       "issuesUrl": null,
       "releaseRepository": "ievy3/ievy3.github.io",
-      "image": "/assets/images/bakemonogatari-portable/title-screen.webp",
-      "imageAlt": "바케모노가타리 포터블 PSP 타이틀 화면",
+      "image": "/assets/images/bakemonogatari-portable/2026-12-01-title-ko.webp",
+      "imageAlt": "바케모노가타리 포터블 한글 타이틀 화면",
       "imageFit": "cover",
       "platform": "PSP",
       "genre": "어드벤처",

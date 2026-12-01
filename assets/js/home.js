@@ -71,8 +71,8 @@ const fallbackProjects = [
   {
     "title": "바케모노가타리 포터블",
     "href": "/projects/bakemonogatari-portable/",
-    "image": "/assets/images/bakemonogatari-portable/title-screen.webp",
-    "imageAlt": "바케모노가타리 포터블 PSP 타이틀 화면",
+    "image": "/assets/images/bakemonogatari-portable/2026-12-01-title-ko.webp",
+    "imageAlt": "바케모노가타리 포터블 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "PSP",
     "genre": "어드벤처",
