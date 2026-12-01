@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:28:21.619Z",
+  "generatedAt": "2026-12-01T05:29:56.594Z",
   "projects": [
     {
       "title": "라이트 판타지 II",
@@ -77,7 +77,7 @@
       "type": "한국어 패치",
       "status": "public",
       "statusLabel": "베타 공개",
-      "stage": 5,
+      "stage": 6,
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/bakemono-v1.0.0/Noctil_Patchworks_Offline_Bakemonogatari_Portable_KO_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Bakemonogatari_Portable_KO_v1.0.0.zip",
@@ -113,13 +113,12 @@
         "어드벤처"
       ],
       "verification": [
-        "PPSSPP",
-        "PSP 실기"
+        "PPSSPP"
       ],
       "latestWorklog": {
-        "date": "2026-11-29",
-        "title": "실기 결함 수정판(rc10)",
-        "href": "/projects/bakemonogatari-portable/updates/2026-11-29.html"
+        "date": "2026-12-01",
+        "title": "그림 마무리와 v1.0.0 첫 공개",
+        "href": "/projects/bakemonogatari-portable/updates/2026-12-01.html"
       },
       "latestReleaseTag": "bakemono-v1.0.0"
     },
@@ -183,6 +182,50 @@
         "href": "/projects/guru-logi-champ/updates/2026-12-01.html"
       },
       "latestReleaseTag": "gurulogic-v1.0.0"
+    },
+    {
+      "title": "학생회의 일존 Lv.2 포터블",
+      "href": "/projects/seitokai-no-ichizon-lv2-portable/",
+      "repository": null,
+      "repositoryUrl": null,
+      "issuesUrl": null,
+      "releaseRepository": "ievy3/ievy3.github.io",
+      "image": "/assets/images/seitokai-no-ichizon-lv2-portable/official-cover.webp",
+      "imageAlt": "生徒会の一存 Lv.2 PORTABLE 일본판 PSP 패키지",
+      "imageFit": "cover",
+      "platform": "PSP",
+      "genre": "어드벤처",
+      "subgenre": "코미디",
+      "type": "한국어 패치",
+      "status": "development",
+      "statusLabel": "작업 중",
+      "stage": 5,
+      "version": "첫 공개 전",
+      "updated": "2026-12-01",
+      "publicBuilds": 0,
+      "totalDownloads": 0,
+      "releaseHistory": [],
+      "description": "학생회 임원들의 회의 수다를 그린 코미디 어드벤처",
+      "keywords": [
+        "학생회의 일존",
+        "학생회의일존",
+        "생도회의 일존",
+        "seitokai no ichizon",
+        "生徒会の一存",
+        "가도카와",
+        "psp",
+        "어드벤처"
+      ],
+      "verification": [
+        "PPSSPP",
+        "PSP 실기"
+      ],
+      "latestWorklog": {
+        "date": "2026-12-01",
+        "title": "시험 플레이·감사와 1.0.0 꾸러미",
+        "href": "/projects/seitokai-no-ichizon-lv2-portable/updates/2026-12-01.html"
+      },
+      "latestReleaseTag": null
     },
     {
       "title": "사무라이 에볼루션 앵국 가이스트",
@@ -568,49 +611,6 @@
         "date": "2026-11-29",
         "title": "문장 부호 마무리와 실행 파일 번역",
         "href": "/projects/kenka-banchou-5/updates/2026-11-29.html"
-      },
-      "latestReleaseTag": null
-    },
-    {
-      "title": "학생회의 일존 Lv.2 포터블",
-      "href": "/projects/seitokai-no-ichizon-lv2-portable/",
-      "repository": null,
-      "repositoryUrl": null,
-      "issuesUrl": null,
-      "releaseRepository": "ievy3/ievy3.github.io",
-      "image": "/assets/images/seitokai-no-ichizon-lv2-portable/official-cover.webp",
-      "imageAlt": "生徒会の一存 Lv.2 PORTABLE 일본판 PSP 패키지",
-      "imageFit": "cover",
-      "platform": "PSP",
-      "genre": "어드벤처",
-      "subgenre": "코미디",
-      "type": "한국어 패치",
-      "status": "development",
-      "statusLabel": "작업 중",
-      "stage": 5,
-      "version": "첫 공개 전",
-      "updated": "2026-11-29",
-      "publicBuilds": 0,
-      "totalDownloads": 0,
-      "releaseHistory": [],
-      "description": "학생회 임원들의 회의 수다를 그린 코미디 어드벤처",
-      "keywords": [
-        "학생회의 일존",
-        "학생회의일존",
-        "생도회의 일존",
-        "seitokai no ichizon",
-        "生徒会の一存",
-        "가도카와",
-        "psp",
-        "어드벤처"
-      ],
-      "verification": [
-        "PPSSPP"
-      ],
-      "latestWorklog": {
-        "date": "2026-11-29",
-        "title": "잘림 수정과 배포 빌드",
-        "href": "/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-29.html"
       },
       "latestReleaseTag": null
     },
