@@ -71,8 +71,8 @@ const fallbackProjects = [
   {
     "title": "학생회의 일존 Lv.2 포터블",
     "href": "/projects/seitokai-no-ichizon-lv2-portable/",
-    "image": "/assets/images/seitokai-no-ichizon-lv2-portable/official-cover.webp",
-    "imageAlt": "生徒会の一存 Lv.2 PORTABLE 일본판 PSP 패키지",
+    "image": "/assets/images/seitokai-no-ichizon-lv2-portable/2026-12-01-title-ko.webp",
+    "imageAlt": "학생회의 일존 Lv.2 포터블 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "PSP",
     "genre": "어드벤처",
@@ -80,7 +80,7 @@ const fallbackProjects = [
     "type": "한국어 패치",
     "status": "public",
     "statusLabel": "베타 공개",
-    "stage": 5,
+    "stage": 6,
     "version": "v1.0.0",
     "updated": "2026-12-01",
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/ichizon-v1.0.0/Noctil_Patchworks_Offline_Seitokai_no_Ichizon_Lv2_v1.0.0.zip",
@@ -104,7 +104,7 @@ const fallbackProjects = [
     ],
     "latestWorklog": {
       "date": "2026-12-01",
-      "title": "시험 플레이·감사와 1.0.0 꾸러미",
+      "title": "시험 플레이·감사와 v1.0.0 첫 공개",
       "href": "/projects/seitokai-no-ichizon-lv2-portable/updates/2026-12-01.html"
     }
   },
@@ -163,7 +163,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/gurulogic-v1.0.0/GuruLogicChamp_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/gurulogic-v1.0.0",
     "releasePublishedAt": "2026-12-01T00:48:32Z",
-    "totalDownloads": 125,
+    "totalDownloads": 126,
     "description": "오리 대포로 색 블록을 쏘아 그림을 맞추는 컴파일의 퍼즐 게임",
     "keywords": [
       "구루 로직 챔프",
