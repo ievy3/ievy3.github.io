@@ -69,6 +69,46 @@ const fallbackProjects = [
     "updated": ""
   },
   {
+    "title": "학생회의 일존 Lv.2 포터블",
+    "href": "/projects/seitokai-no-ichizon-lv2-portable/",
+    "image": "/assets/images/seitokai-no-ichizon-lv2-portable/official-cover.webp",
+    "imageAlt": "生徒会の一存 Lv.2 PORTABLE 일본판 PSP 패키지",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "어드벤처",
+    "subgenre": "코미디",
+    "type": "한국어 패치",
+    "status": "public",
+    "statusLabel": "베타 공개",
+    "stage": 5,
+    "version": "v1.0.0",
+    "updated": "2026-12-01",
+    "download": "https://github.com/ievy3/ievy3.github.io/releases/download/ichizon-v1.0.0/Noctil_Patchworks_Offline_Seitokai_no_Ichizon_Lv2_v1.0.0.zip",
+    "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/ichizon-v1.0.0",
+    "releasePublishedAt": "2026-12-01T13:07:06Z",
+    "totalDownloads": 0,
+    "description": "학생회 임원들의 회의 수다를 그린 코미디 어드벤처",
+    "keywords": [
+      "학생회의 일존",
+      "학생회의일존",
+      "생도회의 일존",
+      "seitokai no ichizon",
+      "生徒会の一存",
+      "가도카와",
+      "psp",
+      "어드벤처"
+    ],
+    "verification": [
+      "PPSSPP",
+      "PSP 실기"
+    ],
+    "latestWorklog": {
+      "date": "2026-12-01",
+      "title": "시험 플레이·감사와 1.0.0 꾸러미",
+      "href": "/projects/seitokai-no-ichizon-lv2-portable/updates/2026-12-01.html"
+    }
+  },
+  {
     "title": "바케모노가타리 포터블",
     "href": "/projects/bakemonogatari-portable/",
     "image": "/assets/images/bakemonogatari-portable/2026-12-01-title-ko.webp",
@@ -86,7 +126,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/bakemono-v1.0.0/Noctil_Patchworks_Offline_Bakemonogatari_Portable_KO_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/bakemono-v1.0.0",
     "releasePublishedAt": "2026-12-01T05:28:12Z",
-    "totalDownloads": 51,
+    "totalDownloads": 111,
     "description": "니시오 이신의 소설 『바케모노가타리』를 바탕으로 한 PSP 어드벤처 게임",
     "keywords": [
       "바케모노가타리",
@@ -123,7 +163,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/gurulogic-v1.0.0/GuruLogicChamp_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/gurulogic-v1.0.0",
     "releasePublishedAt": "2026-12-01T00:48:32Z",
-    "totalDownloads": 86,
+    "totalDownloads": 125,
     "description": "오리 대포로 색 블록을 쏘아 그림을 맞추는 컴파일의 퍼즐 게임",
     "keywords": [
       "구루 로직 챔프",
@@ -145,43 +185,6 @@ const fallbackProjects = [
     }
   },
   {
-    "title": "학생회의 일존 Lv.2 포터블",
-    "href": "/projects/seitokai-no-ichizon-lv2-portable/",
-    "image": "/assets/images/seitokai-no-ichizon-lv2-portable/official-cover.webp",
-    "imageAlt": "生徒会の一存 Lv.2 PORTABLE 일본판 PSP 패키지",
-    "imageFit": "cover",
-    "platform": "PSP",
-    "genre": "어드벤처",
-    "subgenre": "코미디",
-    "type": "한국어 패치",
-    "status": "development",
-    "statusLabel": "작업 중",
-    "stage": 5,
-    "version": "첫 공개 전",
-    "updated": "2026-12-01",
-    "totalDownloads": 0,
-    "description": "학생회 임원들의 회의 수다를 그린 코미디 어드벤처",
-    "keywords": [
-      "학생회의 일존",
-      "학생회의일존",
-      "생도회의 일존",
-      "seitokai no ichizon",
-      "生徒会の一存",
-      "가도카와",
-      "psp",
-      "어드벤처"
-    ],
-    "verification": [
-      "PPSSPP",
-      "PSP 실기"
-    ],
-    "latestWorklog": {
-      "date": "2026-12-01",
-      "title": "시험 플레이·감사와 1.0.0 꾸러미",
-      "href": "/projects/seitokai-no-ichizon-lv2-portable/updates/2026-12-01.html"
-    }
-  },
-  {
     "title": "사무라이 에볼루션 앵국 가이스트",
     "href": "/projects/samurai-evolution-oukoku-geist/",
     "image": "/assets/images/samurai-evolution-oukoku-geist/2026-11-29-title-ko.webp",
@@ -199,7 +202,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/samuraievo-v1.0.0/SamuraiEvolutionOukokuGeist_KrPatcher_v1.0.2.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/samuraievo-v1.0.0",
     "releasePublishedAt": "2026-11-29T05:27:52Z",
-    "totalDownloads": 228,
+    "totalDownloads": 231,
     "description": "「엑스」를 무기 삼아 앵국을 모험하는 에닉스의 GBA RPG",
     "keywords": [
       "사무라이 에볼루션",
@@ -239,7 +242,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/12riven-v1.0.0/Noctil_Patchworks_Offline_12RIVEN_KO_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/12riven-v1.0.0",
     "releasePublishedAt": "2026-11-29T02:44:53Z",
-    "totalDownloads": 186,
+    "totalDownloads": 191,
     "description": "사이버프론트의 SF 서스펜스 어드벤처",
     "keywords": [
       "12riven",
@@ -498,7 +501,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/lightfantasy-v0.9.1/Noctil_Patchworks_Offline_Light_Fantasy_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/lightfantasy-v0.9.1",
     "releasePublishedAt": "2026-11-28T09:37:41Z",
-    "totalDownloads": 287,
+    "totalDownloads": 289,
     "description": "빛의 탑과 어둠의 탑을 오가는 톤킨하우스의 판타지 RPG",
     "keywords": [
       "라이트 판타지",
@@ -538,7 +541,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/unchained-v1.0.0/Noctil_Patchworks_Offline_UnchainBladesReXX_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/unchained-v1.0.0",
     "releasePublishedAt": "2026-11-25T13:51:11Z",
-    "totalDownloads": 282,
+    "totalDownloads": 283,
     "description": "몬스터를 동료로 삼는 언체인 시스템의 1인칭 던전 RPG",
     "keywords": [
       "언체인 블레이즈",
@@ -703,7 +706,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/fzero-v1.0.0/FZeroClimax_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/fzero-v1.0.0",
     "releasePublishedAt": "2026-11-18T07:55:36Z",
-    "totalDownloads": 452,
+    "totalDownloads": 453,
     "description": "애니메이션 「F-ZERO 팔콘 전설」 이야기를 레이스로 따라가는 GBA용 SF 레이싱",
     "keywords": [
       "f-zero",
@@ -1149,7 +1152,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningark-v0.9.0/Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shiningark-v0.9.0",
     "releasePublishedAt": "2026-11-01T05:39:03Z",
-    "totalDownloads": 793,
+    "totalDownloads": 795,
     "description": "세가 『샤이닝』 시리즈의 PSP 롤플레잉 게임",
     "keywords": [
       "샤이닝 아크",
@@ -1436,7 +1439,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/orochi2-v0.9.1/Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/orochi2-v0.9.1",
     "releasePublishedAt": "2026-11-23T13:20:59Z",
-    "totalDownloads": 966,
+    "totalDownloads": 967,
     "description": "삼국지·전국 무장과 신화 속 영웅이 함께 싸우는 코에이 테크모의 PSP 무쌍 액션",
     "keywords": [
       "무쌍 오로치",
@@ -1476,7 +1479,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/som-v0.9.1/Noctil_Patchworks_Offline_SoM_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/som-v0.9.1",
     "releasePublishedAt": "2026-10-14T11:50:48Z",
-    "totalDownloads": 759,
+    "totalDownloads": 762,
     "description": "살해당한 주인공이 시간을 거슬러 자신의 죽음을 막으려 하는 시간 여행 어드벤처",
     "keywords": [
       "섀도우 오브 메모리즈",
@@ -1514,7 +1517,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/dura-v0.9.0/Noctil_Patchworks_Offline_Durarara_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/dura-v0.9.0",
     "releasePublishedAt": "2026-10-12T15:30:13Z",
-    "totalDownloads": 528,
+    "totalDownloads": 529,
     "description": "이케부쿠로로 전학 온 주인공의 시점에서 펼쳐지는 『듀라라라!!』 PSP 어드벤처 게임",
     "keywords": [
       "듀라라라",
@@ -1555,7 +1558,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/never7-v0.9.0/Noctil_Patchworks_Offline_Never7_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/never7-v0.9.0",
     "releasePublishedAt": "2026-10-11T00:19:13Z",
-    "totalDownloads": 657,
+    "totalDownloads": 658,
     "description": "섬에서 보내는 합숙의 날들과 반복되는 시간의 수수께끼를 그린 인피니티 시리즈 첫 작품",
     "keywords": [
       "네버7",
@@ -1631,7 +1634,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/JingujiAD-v0.9.0/TJS_HaiToDiamond_Korean_Patcher_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/JingujiAD-v0.9.0",
     "releasePublishedAt": "2026-10-09T03:02:35Z",
-    "totalDownloads": 1004,
+    "totalDownloads": 1006,
     "description": "가부키초를 무대로 여러 의뢰와 인물의 이해관계가 교차하는 하드보일드 추리 어드벤처",
     "keywords": [
       "탐정 진구지 사부로",
@@ -1671,7 +1674,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/oreimo2-v1.0.0/OreImoDisc2KrPatcher.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/oreimo2-v1.0.0",
     "releasePublishedAt": "2026-10-09T01:10:57Z",
-    "totalDownloads": 727,
+    "totalDownloads": 729,
     "description": "전작의 이야기를 이어가는 PSP용 연애 어드벤처 게임",
     "keywords": [
       "내 여동생이 이렇게 귀여울 리가 없어",
@@ -1940,7 +1943,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/gungnir-v0.9.0/Noctil_Patchworks_Gungnir_Offline_v0.9.0.exe",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/gungnir-v0.9.0",
     "releasePublishedAt": "2026-09-22T20:02:45Z",
-    "totalDownloads": 1250,
+    "totalDownloads": 1251,
     "description": "신화의 창 ‘궁그닐’을 손에 넣은 소년과 반란군의 전쟁을 그린 전술 RPG",
     "keywords": [
       "궁그닐",
