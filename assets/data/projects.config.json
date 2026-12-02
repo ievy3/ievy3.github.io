@@ -1307,13 +1307,32 @@
   },
   {
     "slug": "arcana",
-    "title": "카드 마스터: 림살리아의 봉인",
-    "status": "planned",
-    "image": "/assets/images/arcana/official-cover.webp",
-    "imageAlt": "カードマスター リムサリアの封印(북미판 Arcana) 일본판 SFC 패키지",
+    "title": "카드 마스터: 림사리아의 봉인",
     "platform": "SFC",
     "genre": "RPG",
-    "subgenre": "던전 탐험"
+    "subgenre": "던전 탐험",
+    "image": "/assets/images/arcana/official-cover.webp",
+    "imageAlt": "カードマスター リムサリアの封印(북미판 Arcana) 일본판 SFC 패키지",
+    "type": "한국어 패치",
+    "releasePrefix": "cardmaster-",
+    "description": "카드로 정령을 부르는 HAL 연구소의 1인칭 던전 RPG",
+    "keywords": [
+      "카드 마스터",
+      "카드마스터",
+      "림사리아의 봉인",
+      "arcana",
+      "card master",
+      "カードマスター",
+      "hal",
+      "sfc",
+      "rpg"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 5,
+    "updated": "2026-12-02",
+    "verification": [
+      "Mesen 2"
+    ]
   },
   {
     "slug": "seitokai-no-ichizon-lv2-portable",
