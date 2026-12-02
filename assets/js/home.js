@@ -45,18 +45,6 @@ const fallbackProjects = [
     "updated": ""
   },
   {
-    "title": "카드 마스터: 림살리아의 봉인",
-    "slug": "arcana",
-    "image": "/assets/images/arcana/official-cover.webp",
-    "imageAlt": "カードマスター リムサリアの封印(북미판 Arcana) 일본판 SFC 패키지",
-    "platform": "SFC",
-    "genre": "RPG",
-    "subgenre": "던전 탐험",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
     "title": "하트커넥트: 예지랜덤",
     "slug": "kokoro-connect-yochi-random",
     "image": "/assets/images/kokoro-connect-yochi-random/official-cover.webp",
@@ -67,6 +55,46 @@ const fallbackProjects = [
     "status": "planned",
     "statusLabel": "작업 예정",
     "updated": ""
+  },
+  {
+    "title": "카드 마스터: 림사리아의 봉인",
+    "href": "/projects/arcana/",
+    "image": "/assets/images/arcana/official-cover.webp",
+    "imageAlt": "カードマスター リムサリアの封印(북미판 Arcana) 일본판 SFC 패키지",
+    "imageFit": "cover",
+    "platform": "SFC",
+    "genre": "RPG",
+    "subgenre": "던전 탐험",
+    "type": "한국어 패치",
+    "status": "public",
+    "statusLabel": "베타 공개",
+    "stage": 6,
+    "version": "v1.0.0",
+    "updated": "2026-12-02",
+    "download": "https://github.com/ievy3/ievy3.github.io/releases/download/cardmaster-v1.0.0/Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
+    "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/cardmaster-v1.0.0",
+    "releasePublishedAt": "2026-12-02T14:24:16Z",
+    "totalDownloads": 0,
+    "description": "카드로 정령을 부르는 HAL 연구소의 1인칭 던전 RPG",
+    "keywords": [
+      "카드 마스터",
+      "카드마스터",
+      "림사리아의 봉인",
+      "arcana",
+      "card master",
+      "カードマスター",
+      "hal",
+      "sfc",
+      "rpg"
+    ],
+    "verification": [
+      "Mesen 2"
+    ],
+    "latestWorklog": {
+      "date": "2026-12-02",
+      "title": "2차 확인과 v1.0.0 첫 공개",
+      "href": "/projects/arcana/updates/2026-12-02.html"
+    }
   },
   {
     "title": "학생회의 일존 Lv.2 포터블",
@@ -163,7 +191,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/gurulogic-v1.0.0/GuruLogicChamp_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/gurulogic-v1.0.0",
     "releasePublishedAt": "2026-12-01T00:48:32Z",
-    "totalDownloads": 177,
+    "totalDownloads": 178,
     "description": "오리 대포로 색 블록을 쏘아 그림을 맞추는 컴파일의 퍼즐 게임",
     "keywords": [
       "구루 로직 챔프",
@@ -583,7 +611,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/mirai-v1.0.3/Noctil_Patchworks_Offline_MiraiNikki_REWRITE_KO_v1.0.3.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/mirai-v1.0.3",
     "releasePublishedAt": "2026-11-22T16:27:24Z",
-    "totalDownloads": 322,
+    "totalDownloads": 323,
     "description": "애니메이션 「미래일기」를 바탕으로 한 PSP용 어드벤처",
     "keywords": [
       "미래일기",
