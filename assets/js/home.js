@@ -59,8 +59,8 @@ const fallbackProjects = [
   {
     "title": "카드 마스터: 림사리아의 봉인",
     "href": "/projects/arcana/",
-    "image": "/assets/images/arcana/official-cover.webp",
-    "imageAlt": "カードマスター リムサリアの封印(북미판 Arcana) 일본판 SFC 패키지",
+    "image": "/assets/images/arcana/2026-12-02-title-card.webp",
+    "imageAlt": "카드 마스터 타이틀 화면(한글 부제)",
     "imageFit": "cover",
     "platform": "SFC",
     "genre": "RPG",
@@ -74,7 +74,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/cardmaster-v1.0.0/Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/cardmaster-v1.0.0",
     "releasePublishedAt": "2026-12-02T14:24:16Z",
-    "totalDownloads": 0,
+    "totalDownloads": 1,
     "description": "카드로 정령을 부르는 HAL 연구소의 1인칭 던전 RPG",
     "keywords": [
       "카드 마스터",
@@ -114,7 +114,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/ichizon-v1.0.0/Noctil_Patchworks_Offline_Seitokai_no_Ichizon_Lv2_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/ichizon-v1.0.0",
     "releasePublishedAt": "2026-12-01T13:07:06Z",
-    "totalDownloads": 122,
+    "totalDownloads": 124,
     "description": "학생회 임원들의 회의 수다를 그린 코미디 어드벤처",
     "keywords": [
       "학생회의 일존",
@@ -1346,7 +1346,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/mua-v0.9.0/Noctil_Patchworks_Offline_MUA_KO_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/mua-v0.9.0",
     "releasePublishedAt": "2026-10-25T03:47:32Z",
-    "totalDownloads": 409,
+    "totalDownloads": 410,
     "description": "마블의 영웅들로 팀을 짜 우주적 위협에 맞서는 액션 RPG",
     "keywords": [
       "마블 얼티밋 얼라이언스",

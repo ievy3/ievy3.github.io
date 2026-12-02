@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:31:13.439Z",
+  "generatedAt": "2026-12-02T14:42:56.501Z",
   "projects": [
     {
       "title": "라이트 판타지 II",
@@ -56,8 +56,8 @@
       "repositoryUrl": null,
       "issuesUrl": null,
       "releaseRepository": "ievy3/ievy3.github.io",
-      "image": "/assets/images/arcana/official-cover.webp",
-      "imageAlt": "カードマスター リムサリアの封印(북미판 Arcana) 일본판 SFC 패키지",
+      "image": "/assets/images/arcana/2026-12-02-title-card.webp",
+      "imageAlt": "카드 마스터 타이틀 화면(한글 부제)",
       "imageFit": "cover",
       "platform": "SFC",
       "genre": "RPG",
@@ -69,13 +69,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/cardmaster-v1.0.0/Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/cardmaster-v1.0.0",
       "releaseName": "[SFC] 카드마스터 림사리아의 봉인 (Arcana) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-02T14:24:16Z",
       "updated": "2026-12-02",
       "publicBuilds": 1,
-      "totalDownloads": 0,
+      "totalDownloads": 1,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -87,7 +87,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/cardmaster-v1.0.0/Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ],
       "description": "카드로 정령을 부르는 HAL 연구소의 1인칭 던전 RPG",
@@ -132,13 +132,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/ichizon-v1.0.0/Noctil_Patchworks_Offline_Seitokai_no_Ichizon_Lv2_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Seitokai_no_Ichizon_Lv2_v1.0.0.zip",
-      "downloadCount": 122,
+      "downloadCount": 124,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/ichizon-v1.0.0",
       "releaseName": "학생회의 일존 Lv.2 (生徒会の一存 Lv.2 PORTABLE) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-01T13:07:06Z",
       "updated": "2026-12-01",
       "publicBuilds": 1,
-      "totalDownloads": 122,
+      "totalDownloads": 124,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -150,7 +150,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/ichizon-v1.0.0/Noctil_Patchworks_Offline_Seitokai_no_Ichizon_Lv2_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Seitokai_no_Ichizon_Lv2_v1.0.0.zip",
-          "downloadCount": 122
+          "downloadCount": 124
         }
       ],
       "description": "학생회 임원들의 회의 수다를 그린 코미디 어드벤처",
@@ -2013,13 +2013,13 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/mua-v0.9.0/Noctil_Patchworks_Offline_MUA_KO_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_MUA_KO_v0.9.0.zip",
-      "downloadCount": 409,
+      "downloadCount": 410,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/mua-v0.9.0",
       "releaseName": "[PSP] 마블 얼티밋 얼라이언스 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-25T03:47:32Z",
       "updated": "2026-10-25",
       "publicBuilds": 1,
-      "totalDownloads": 409,
+      "totalDownloads": 410,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -2031,7 +2031,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/mua-v0.9.0/Noctil_Patchworks_Offline_MUA_KO_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_MUA_KO_v0.9.0.zip",
-          "downloadCount": 409
+          "downloadCount": 410
         }
       ],
       "description": "마블의 영웅들로 팀을 짜 우주적 위협에 맞서는 액션 RPG",
