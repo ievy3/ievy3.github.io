@@ -17,10 +17,11 @@
 ## Projects
 
 <!-- BEGIN projects (scripts/build-site-files.mjs가 projects.generated.json으로 자동 갱신합니다) -->
-현재 공개 허브에서 관리하는 프로젝트는 **50개**입니다(공개 43 · 작업 중 7). 버전은 공개된 최신 배포본 기준입니다.
+현재 공개 허브에서 관리하는 프로젝트는 **50개**입니다(공개 44 · 작업 중 6). 버전은 공개된 최신 배포본 기준입니다.
 
 ### 공개
 
+- [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/projects/solfege-sweet-harmony/) (PSP) — **v1.0.0** · 베타 공개
 - [카드 마스터: 림사리아의 봉인](https://ievy3.github.io/projects/arcana/) (SFC) — **v1.0.0** · 베타 공개
 - [구루 로직 챔프](https://ievy3.github.io/projects/guru-logi-champ/) (GBA) — **v1.0.0** · 베타 공개
 - [바케모노가타리 포터블](https://ievy3.github.io/projects/bakemonogatari-portable/) (PSP) — **v1.0.0** · 베타 공개
@@ -69,7 +70,6 @@
 
 - [마크로스 에이스 프론티어](https://ievy3.github.io/projects/macross-ace-frontier/) (PSP) — 작업 중 · 5단계 실행 검수
 - [소울 이터: 배틀 레조넌스](https://ievy3.github.io/projects/soul-eater-battle-resonance/) (PSP) — 작업 중 · 5단계 실행 검수
-- [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/projects/solfege-sweet-harmony/) (PSP) — 작업 중 · 5단계 실행 검수
 - [컨셉션 II: 일곱 별의 인도와 마수의 미궁](https://ievy3.github.io/projects/conception-2/) (PS Vita) — 작업 중 · 5단계 실행 검수
 - [.hack//Link](https://ievy3.github.io/projects/hack-link/) (PSP) — 작업 중 · 4단계 화면 한글화
 - [싸움대장 4 ~일년전쟁~](https://ievy3.github.io/projects/kenka-banchou-4/) (PSP) — 작업 중 · 4단계 화면 한글화
