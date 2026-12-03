@@ -16,6 +16,14 @@
     <summary>외부 검수 2차 수정 확인을 마치고, 시스템 문구를 다시 대조해 v1.0.0을 프리릴리즈로 공개했습니다.</summary>
   </entry>
   <entry>
+    <title>[솔페쥬 ~Sweet harmony~] 1.0.0 배포 꾸러미</title>
+    <link href="https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-12-02.html"/>
+    <id>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-12-02.html</id>
+    <updated>2026-12-02T00:00:00+09:00</updated>
+    <category term="솔페쥬 ~Sweet harmony~"/>
+    <summary>1.0.0 배포 꾸러미를 만들고 패처 시험을 통과했습니다.</summary>
+  </entry>
+  <entry>
     <title>[카드 마스터: 림사리아의 봉인] 1차 검수 반영</title>
     <link href="https://ievy3.github.io/projects/arcana/updates/2026-12-01.html"/>
     <id>https://ievy3.github.io/projects/arcana/updates/2026-12-01.html</id>
@@ -48,6 +56,14 @@
     <summary>실기 시험 플레이와 배포 감사를 마치고 v1.0.0을 프리릴리즈로 공개했습니다.</summary>
   </entry>
   <entry>
+    <title>[솔페쥬 ~Sweet harmony~] XMB 한글화와 배포 전 점검</title>
+    <link href="https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-12-01.html"/>
+    <id>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-12-01.html</id>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <category term="솔페쥬 ~Sweet harmony~"/>
+    <summary>실기 확인 결과를 반영해 XMB 아이콘·배경을 한글화하고, 말투 검사와 배포 감사를 마쳤습니다.</summary>
+  </entry>
+  <entry>
     <title>[바케모노가타리 포터블] 안내 그림 다시 그리기</title>
     <link href="https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-30.html"/>
     <id>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-30.html</id>
@@ -70,6 +86,14 @@
     <updated>2026-11-30T00:00:00+09:00</updated>
     <category term="학생회의 일존 Lv.2 포터블"/>
     <summary>시간 제한 컷인 선택 문구를 다듬고 새 빌드로 화면을 확인했습니다.</summary>
+  </entry>
+  <entry>
+    <title>[솔페쥬 ~Sweet harmony~] 로딩 카드와 시험 플레이 준비</title>
+    <link href="https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-30.html"/>
+    <id>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-30.html</id>
+    <updated>2026-11-30T00:00:00+09:00</updated>
+    <category term="솔페쥬 ~Sweet harmony~"/>
+    <summary>로딩 카드의 일본어 로고를 한글 로고로 바꾸고 시험 플레이를 준비했습니다.</summary>
   </entry>
   <entry>
     <title>[12RIVEN -the Ψcliminal of integral-] 마무리와 v1.0.0 첫 공개</title>
@@ -136,12 +160,12 @@
     <summary>잘림을 고치고 게임 제목·로고를 한글화했으며, 대화 기록의 화자 이름 잘림을 고쳤습니다.</summary>
   </entry>
   <entry>
-    <title>[솔페쥬 ~Sweet harmony~] 스태프 롤과 Free Play 화면</title>
+    <title>[솔페쥬 ~Sweet harmony~] 스태프 롤·Free Play와 타이틀 로고</title>
     <link href="https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-29.html"/>
     <id>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-29.html</id>
     <updated>2026-11-29T00:00:00+09:00</updated>
     <category term="솔페쥬 ~Sweet harmony~"/>
-    <summary>스태프 롤을 한글로 바꾸고, Free Play 곡 정보·이름 칸을 다시 그렸습니다.</summary>
+    <summary>스태프 롤을 한글로 바꾸고, Free Play 화면과 타이틀 로고를 다시 그렸습니다.</summary>
   </entry>
   <entry>
     <title>[소울 이터: 배틀 레조넌스] 실기 확인과 배포 후보</title>
@@ -302,29 +326,5 @@
     <updated>2026-11-26T00:00:00+09:00</updated>
     <category term="카드 마스터: 림사리아의 봉인"/>
     <summary>타이틀 부제를 한글로 넣고, 대사·메시지를 화면에 띄워 확인했습니다.</summary>
-  </entry>
-  <entry>
-    <title>[바케모노가타리 포터블] 영상 자막 말투 수정</title>
-    <link href="https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-26.html"/>
-    <id>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-26.html</id>
-    <updated>2026-11-26T00:00:00+09:00</updated>
-    <category term="바케모노가타리 포터블"/>
-    <summary>영상 자막 2행의 말투를 고쳐 다시 만들었습니다.</summary>
-  </entry>
-  <entry>
-    <title>[.hack//Link] 표시 기반과 정본</title>
-    <link href="https://ievy3.github.io/projects/hack-link/updates/2026-11-26.html"/>
-    <id>https://ievy3.github.io/projects/hack-link/updates/2026-11-26.html</id>
-    <updated>2026-11-26T00:00:00+09:00</updated>
-    <category term=".hack//Link"/>
-    <summary>한글 글꼴을 배정하고 그림을 뽑았으며, 정본을 확정해 번역을 시작했습니다.</summary>
-  </entry>
-  <entry>
-    <title>[싸움대장 4 ~일년전쟁~] 표시 기반과 정본</title>
-    <link href="https://ievy3.github.io/projects/kenka-banchou-4/updates/2026-11-26.html"/>
-    <id>https://ievy3.github.io/projects/kenka-banchou-4/updates/2026-11-26.html</id>
-    <updated>2026-11-26T00:00:00+09:00</updated>
-    <category term="싸움대장 4 ~일년전쟁~"/>
-    <summary>대사·글꼴·그림 형식을 풀고 정본을 확정해 번역 묶음을 내보냈습니다.</summary>
   </entry>
 </feed>

@@ -1205,9 +1205,10 @@
     ],
     "releaseRepository": "ievy3/ievy3.github.io",
     "stage": 5,
-    "updated": "2026-11-29",
+    "updated": "2026-12-02",
     "verification": [
-      "PPSSPP"
+      "PPSSPP",
+      "PSP 실기"
     ]
   },
   {
