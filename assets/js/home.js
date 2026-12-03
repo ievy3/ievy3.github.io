@@ -57,46 +57,6 @@ const fallbackProjects = [
     "updated": ""
   },
   {
-    "title": "솔페쥬 ~Sweet harmony~",
-    "href": "/projects/solfege-sweet-harmony/",
-    "image": "/assets/images/solfege-sweet-harmony/official-cover.webp",
-    "imageAlt": "ソルフェージュ ~Sweet harmony~ 일본판 PSP 패키지",
-    "imageFit": "cover",
-    "platform": "PSP",
-    "genre": "어드벤처",
-    "subgenre": "음악",
-    "type": "한국어 패치",
-    "status": "public",
-    "statusLabel": "베타 공개",
-    "stage": 5,
-    "version": "v1.0.0",
-    "updated": "2026-12-03",
-    "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.0/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.0.zip",
-    "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/solfege-v1.0.0",
-    "releasePublishedAt": "2026-12-03T12:41:46Z",
-    "totalDownloads": 0,
-    "description": "어드벤처와 연주 파트로 이뤄진 음악 어드벤처",
-    "keywords": [
-      "솔페쥬",
-      "솔페주",
-      "solfege",
-      "sweet harmony",
-      "ソルフェージュ",
-      "겅호",
-      "psp",
-      "음악",
-      "어드벤처"
-    ],
-    "verification": [
-      "PPSSPP"
-    ],
-    "latestWorklog": {
-      "date": "2026-11-29",
-      "title": "스태프 롤과 Free Play 화면",
-      "href": "/projects/solfege-sweet-harmony/updates/2026-11-29.html"
-    }
-  },
-  {
     "title": "카드 마스터: 림사리아의 봉인",
     "href": "/projects/arcana/",
     "image": "/assets/images/arcana/2026-12-02-title-card.webp",
@@ -440,6 +400,43 @@ const fallbackProjects = [
       "date": "2026-11-29",
       "title": "실기 확인과 배포 후보",
       "href": "/projects/soul-eater-battle-resonance/updates/2026-11-29.html"
+    }
+  },
+  {
+    "title": "솔페쥬 ~Sweet harmony~",
+    "href": "/projects/solfege-sweet-harmony/",
+    "image": "/assets/images/solfege-sweet-harmony/official-cover.webp",
+    "imageAlt": "ソルフェージュ ~Sweet harmony~ 일본판 PSP 패키지",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "어드벤처",
+    "subgenre": "음악",
+    "type": "한국어 패치",
+    "status": "development",
+    "statusLabel": "작업 중",
+    "stage": 5,
+    "version": "첫 공개 전",
+    "updated": "2026-11-29",
+    "totalDownloads": 0,
+    "description": "어드벤처와 연주 파트로 이뤄진 음악 어드벤처",
+    "keywords": [
+      "솔페쥬",
+      "솔페주",
+      "solfege",
+      "sweet harmony",
+      "ソルフェージュ",
+      "겅호",
+      "psp",
+      "음악",
+      "어드벤처"
+    ],
+    "verification": [
+      "PPSSPP"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "스태프 롤과 Free Play 화면",
+      "href": "/projects/solfege-sweet-harmony/updates/2026-11-29.html"
     }
   },
   {

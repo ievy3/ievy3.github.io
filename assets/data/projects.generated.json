@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:41:57.907Z",
+  "generatedAt": "2026-12-03T12:42:53.191Z",
   "projects": [
     {
       "title": "라이트 판타지 II",
@@ -48,69 +48,6 @@
       "status": "planned",
       "statusLabel": "작업 예정",
       "updated": ""
-    },
-    {
-      "title": "솔페쥬 ~Sweet harmony~",
-      "href": "/projects/solfege-sweet-harmony/",
-      "repository": null,
-      "repositoryUrl": null,
-      "issuesUrl": null,
-      "releaseRepository": "ievy3/ievy3.github.io",
-      "image": "/assets/images/solfege-sweet-harmony/official-cover.webp",
-      "imageAlt": "ソルフェージュ ~Sweet harmony~ 일본판 PSP 패키지",
-      "imageFit": "cover",
-      "platform": "PSP",
-      "genre": "어드벤처",
-      "subgenre": "음악",
-      "type": "한국어 패치",
-      "status": "public",
-      "statusLabel": "베타 공개",
-      "stage": 5,
-      "version": "v1.0.0",
-      "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.0/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.0.zip",
-      "downloadAsset": "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.0.zip",
-      "downloadCount": 0,
-      "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/solfege-v1.0.0",
-      "releaseName": "솔페쥬 ~Sweet harmony~ 한글 패치 v1.0.0",
-      "releasePublishedAt": "2026-12-03T12:41:46Z",
-      "updated": "2026-12-03",
-      "publicBuilds": 1,
-      "totalDownloads": 0,
-      "releaseHistory": [
-        {
-          "version": "v1.0.0",
-          "tag": "solfege-v1.0.0",
-          "releaseName": "솔페쥬 ~Sweet harmony~ 한글 패치 v1.0.0",
-          "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/solfege-v1.0.0",
-          "publishedAt": "2026-12-03T12:41:46Z",
-          "date": "2026-12-03",
-          "prerelease": true,
-          "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.0/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.0.zip",
-          "downloadAsset": "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.0.zip",
-          "downloadCount": 0
-        }
-      ],
-      "description": "어드벤처와 연주 파트로 이뤄진 음악 어드벤처",
-      "keywords": [
-        "솔페쥬",
-        "솔페주",
-        "solfege",
-        "sweet harmony",
-        "ソルフェージュ",
-        "겅호",
-        "psp",
-        "음악",
-        "어드벤처"
-      ],
-      "verification": [
-        "PPSSPP"
-      ],
-      "latestWorklog": {
-        "date": "2026-11-29",
-        "title": "스태프 롤과 Free Play 화면",
-        "href": "/projects/solfege-sweet-harmony/updates/2026-11-29.html"
-      },
-      "latestReleaseTag": "solfege-v1.0.0"
     },
     {
       "title": "카드 마스터: 림사리아의 봉인",
@@ -614,6 +551,50 @@
         "date": "2026-11-29",
         "title": "실기 확인과 배포 후보",
         "href": "/projects/soul-eater-battle-resonance/updates/2026-11-29.html"
+      },
+      "latestReleaseTag": null
+    },
+    {
+      "title": "솔페쥬 ~Sweet harmony~",
+      "href": "/projects/solfege-sweet-harmony/",
+      "repository": null,
+      "repositoryUrl": null,
+      "issuesUrl": null,
+      "releaseRepository": "ievy3/ievy3.github.io",
+      "image": "/assets/images/solfege-sweet-harmony/official-cover.webp",
+      "imageAlt": "ソルフェージュ ~Sweet harmony~ 일본판 PSP 패키지",
+      "imageFit": "cover",
+      "platform": "PSP",
+      "genre": "어드벤처",
+      "subgenre": "음악",
+      "type": "한국어 패치",
+      "status": "development",
+      "statusLabel": "작업 중",
+      "stage": 5,
+      "version": "첫 공개 전",
+      "updated": "2026-11-29",
+      "publicBuilds": 0,
+      "totalDownloads": 0,
+      "releaseHistory": [],
+      "description": "어드벤처와 연주 파트로 이뤄진 음악 어드벤처",
+      "keywords": [
+        "솔페쥬",
+        "솔페주",
+        "solfege",
+        "sweet harmony",
+        "ソルフェージュ",
+        "겅호",
+        "psp",
+        "음악",
+        "어드벤처"
+      ],
+      "verification": [
+        "PPSSPP"
+      ],
+      "latestWorklog": {
+        "date": "2026-11-29",
+        "title": "스태프 롤과 Free Play 화면",
+        "href": "/projects/solfege-sweet-harmony/updates/2026-11-29.html"
       },
       "latestReleaseTag": null
     },
