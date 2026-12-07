@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:56:42.423Z",
+  "generatedAt": "2026-12-07T17:29:47.320Z",
   "projects": [
     {
       "title": "산사라 나가 1·2",
@@ -120,13 +120,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/cardmaster-v1.0.0/Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
-      "downloadCount": 275,
+      "downloadCount": 276,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/cardmaster-v1.0.0",
       "releaseName": "[SFC] 카드마스터 림사리아의 봉인 (Arcana) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-02T14:24:16Z",
       "updated": "2026-12-02",
       "publicBuilds": 1,
-      "totalDownloads": 275,
+      "totalDownloads": 276,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -138,7 +138,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/cardmaster-v1.0.0/Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
-          "downloadCount": 275
+          "downloadCount": 276
         }
       ],
       "description": "카드로 정령을 부르는 HAL 연구소의 1인칭 던전 RPG",
@@ -1868,13 +1868,13 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningblade-v0.9.0/Noctil_Patchworks_Offline_ShiningBlade_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_ShiningBlade_v0.9.0.zip",
-      "downloadCount": 627,
+      "downloadCount": 628,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shiningblade-v0.9.0",
       "releaseName": "[PSP] 샤이닝 블레이드 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-30T13:50:59Z",
       "updated": "2026-10-30",
       "publicBuilds": 1,
-      "totalDownloads": 627,
+      "totalDownloads": 628,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -1886,7 +1886,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningblade-v0.9.0/Noctil_Patchworks_Offline_ShiningBlade_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_ShiningBlade_v0.9.0.zip",
-          "downloadCount": 627
+          "downloadCount": 628
         }
       ],
       "description": "세가 『샤이닝』 시리즈의 PSP 시뮬레이션 RPG",
