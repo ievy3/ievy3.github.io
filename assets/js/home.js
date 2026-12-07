@@ -205,7 +205,7 @@ const fallbackProjects = [
   {
     "title": "구루 로직 챔프",
     "href": "/projects/guru-logi-champ/",
-    "image": "/assets/images/guru-logi-champ/2026-12-01-title-ko.webp",
+    "image": "/assets/images/guru-logi-champ/2026-12-01-title-ko-card.webp",
     "imageAlt": "구루 로직 챔프 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "GBA",
@@ -243,7 +243,7 @@ const fallbackProjects = [
   {
     "title": "사무라이 에볼루션 앵국 가이스트",
     "href": "/projects/samurai-evolution-oukoku-geist/",
-    "image": "/assets/images/samurai-evolution-oukoku-geist/2026-11-29-title-ko.webp",
+    "image": "/assets/images/samurai-evolution-oukoku-geist/2026-11-29-title-ko-card.webp",
     "imageAlt": "사무라이 에볼루션 앵국 가이스트 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "GBA",
@@ -706,7 +706,7 @@ const fallbackProjects = [
   {
     "title": "드래곤 드라이브: 월드 D 브레이크",
     "href": "/projects/dragon-drive-world-d-break/",
-    "image": "/assets/images/dragon-drive-world-d-break/2026-11-20-title-ko.webp",
+    "image": "/assets/images/dragon-drive-world-d-break/2026-11-20-title-ko-card.webp",
     "imageAlt": "드래곤 드라이브 월드 D 브레이크 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "GBA",
@@ -747,7 +747,7 @@ const fallbackProjects = [
   {
     "title": "F-ZERO 클라이맥스",
     "href": "/projects/f-zero-climax/",
-    "image": "/assets/images/f-zero-climax/2026-11-18-title-ko.webp",
+    "image": "/assets/images/f-zero-climax/2026-11-18-title-ko-card.webp",
     "imageAlt": "F-ZERO 클라이맥스 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "GBA",
@@ -952,7 +952,7 @@ const fallbackProjects = [
   {
     "title": "봄버맨 제터스",
     "href": "/projects/bomberman-jetters/",
-    "image": "/assets/images/bomberman-jetters/2026-11-14-title-ko.webp",
+    "image": "/assets/images/bomberman-jetters/2026-11-14-title-ko-card.webp",
     "imageAlt": "봄버맨 제터스 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "GBA",
@@ -993,7 +993,7 @@ const fallbackProjects = [
   {
     "title": "토마토 어드벤처",
     "href": "/projects/tomato-adventure/",
-    "image": "/assets/images/tomato-adventure/2026-11-10-title-ko.webp",
+    "image": "/assets/images/tomato-adventure/2026-11-10-title-ko-card.webp",
     "imageAlt": "토마토 어드벤처 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "GBA",
@@ -1154,7 +1154,7 @@ const fallbackProjects = [
   {
     "title": "매지컬 봉신",
     "href": "/projects/magical-houshin/",
-    "image": "/assets/images/magical-houshin/2026-11-01-title-ko.webp",
+    "image": "/assets/images/magical-houshin/2026-11-01-title-ko-card.webp",
     "imageAlt": "매지컬 봉신 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "GBA",
@@ -1272,7 +1272,7 @@ const fallbackProjects = [
   {
     "title": "신 우리들의 태양: 역습의 사바타",
     "href": "/projects/shin-bokura-no-taiyou/",
-    "image": "/assets/images/shin-bokura-no-taiyou/2026-10-26-title-ko.webp",
+    "image": "/assets/images/shin-bokura-no-taiyou/2026-10-26-title-ko-card.webp",
     "imageAlt": "신 우리들의 태양: 역습의 사바타 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "GBA",
@@ -1440,7 +1440,7 @@ const fallbackProjects = [
   {
     "title": "크로노아 히어로즈: 전설의 스타 메달",
     "href": "/projects/klonoa-heroes/",
-    "image": "/assets/images/klonoa-heroes/2026-10-15-title-ko.webp",
+    "image": "/assets/images/klonoa-heroes/2026-10-15-title-ko-card.webp",
     "imageAlt": "크로노아 히어로즈 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "GBA",
@@ -1639,7 +1639,7 @@ const fallbackProjects = [
   {
     "title": "Magical Vacation",
     "href": "/projects/magical-vacation/",
-    "image": "/assets/images/magical-vacation/2026-10-09-title-ko.webp",
+    "image": "/assets/images/magical-vacation/2026-10-09-title-ko-card.webp",
     "imageAlt": "매지컬 베케이션 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "GBA",
