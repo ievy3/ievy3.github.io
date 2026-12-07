@@ -8,12 +8,20 @@
   <updated>2026-12-07T00:00:00+09:00</updated>
   <author><name>Noctil</name></author>
   <entry>
-    <title>[라이트 판타지 II] 말풍선 그림과 1.0.0 꾸러미</title>
+    <title>[라이트 판타지 II] 말풍선 그림과 v1.0.0 첫 공개</title>
     <link href="https://ievy3.github.io/projects/light-fantasy-2/updates/2026-12-07.html"/>
     <id>https://ievy3.github.io/projects/light-fantasy-2/updates/2026-12-07.html</id>
     <updated>2026-12-07T00:00:00+09:00</updated>
     <category term="라이트 판타지 II"/>
-    <summary>전투 말풍선을 한글로 다시 그리고, 3차 검수와 조사 수정을 거쳐 1.0.0 꾸러미를 만들었습니다.</summary>
+    <summary>전투 말풍선을 한글로 다시 그리고, 3차 검수와 조사 수정을 거쳐 v1.0.0을 프리릴리즈로 공개했습니다.</summary>
+  </entry>
+  <entry>
+    <title>[산사라 나가 1×2] 재검수 반영과 v1.0.0 첫 공개</title>
+    <link href="https://ievy3.github.io/projects/sansara-naga-1-2/updates/2026-12-07.html"/>
+    <id>https://ievy3.github.io/projects/sansara-naga-1-2/updates/2026-12-07.html</id>
+    <updated>2026-12-07T00:00:00+09:00</updated>
+    <category term="산사라 나가 1×2"/>
+    <summary>외부 재검수 결과를 반영하고 v1.0.0을 프리릴리즈로 공개했습니다.</summary>
   </entry>
   <entry>
     <title>[라이트 판타지 II] 2차 검수 정리</title>
@@ -30,6 +38,14 @@
     <updated>2026-12-05T00:00:00+09:00</updated>
     <category term="라이트 판타지 II"/>
     <summary>외부 플레이 검수 1차 74건을 반영하고, 이름 뒤 조사를 자동으로 고르게 했습니다.</summary>
+  </entry>
+  <entry>
+    <title>[산사라 나가 1×2] 1차 외부 검수 반영</title>
+    <link href="https://ievy3.github.io/projects/sansara-naga-1-2/updates/2026-12-05.html"/>
+    <id>https://ievy3.github.io/projects/sansara-naga-1-2/updates/2026-12-05.html</id>
+    <updated>2026-12-05T00:00:00+09:00</updated>
+    <category term="산사라 나가 1×2"/>
+    <summary>외부 검수자가 1편·2편 엔딩까지 진행한 결과를 반영했습니다.</summary>
   </entry>
   <entry>
     <title>[카드 마스터: 림사리아의 봉인] 2차 확인과 v1.0.0 첫 공개</title>
@@ -310,21 +326,5 @@
     <updated>2026-11-27T00:00:00+09:00</updated>
     <category term="학생회의 일존 Lv.2 포터블"/>
     <summary>자막·제목 카드, 카드 앞면, 타이틀 로고, 컷인과 UI 그림을 한글로 바꿨습니다.</summary>
-  </entry>
-  <entry>
-    <title>[솔페쥬 ~Sweet harmony~] 그림 삽입과 첫 화면 확인</title>
-    <link href="https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-27.html"/>
-    <id>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-27.html</id>
-    <updated>2026-11-27T00:00:00+09:00</updated>
-    <category term="솔페쥬 ~Sweet harmony~"/>
-    <summary>한글 그림 178장을 넣고 처음으로 게임 화면을 확인했습니다.</summary>
-  </entry>
-  <entry>
-    <title>[카드 마스터: 림사리아의 봉인] 타이틀 부제와 화면 확인</title>
-    <link href="https://ievy3.github.io/projects/arcana/updates/2026-11-26.html"/>
-    <id>https://ievy3.github.io/projects/arcana/updates/2026-11-26.html</id>
-    <updated>2026-11-26T00:00:00+09:00</updated>
-    <category term="카드 마스터: 림사리아의 봉인"/>
-    <summary>타이틀 부제를 한글로 넣고, 대사·메시지를 화면에 띄워 확인했습니다.</summary>
   </entry>
 </feed>
