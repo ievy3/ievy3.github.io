@@ -9,18 +9,6 @@ let showAllProjects = false;
 // BEGIN fallback projects
 const fallbackProjects = [
   {
-    "title": "산사라 나가 1·2",
-    "slug": "sansara-naga-1-2",
-    "image": "/assets/images/sansara-naga-1-2/official-cover.webp",
-    "imageAlt": "サンサーラ・ナーガ1×2 일본판 GBA 패키지",
-    "platform": "GBA",
-    "genre": "RPG",
-    "subgenre": "판타지",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
     "title": "일상 (우주인)",
     "slug": "nichijou-uchuujin",
     "image": "/assets/images/nichijou-uchuujin/official-cover.webp",
@@ -45,6 +33,44 @@ const fallbackProjects = [
     "updated": ""
   },
   {
+    "title": "산사라 나가 1×2",
+    "href": "/projects/sansara-naga-1-2/",
+    "image": "/assets/images/sansara-naga-1-2/2026-12-08-title-ko-card.webp",
+    "imageAlt": "산사라 나가 1×2 한글 타이틀 화면",
+    "imageFit": "cover",
+    "platform": "GBA",
+    "genre": "RPG",
+    "subgenre": "판타지",
+    "type": "한국어 패치",
+    "status": "public",
+    "statusLabel": "베타 공개",
+    "stage": 6,
+    "version": "v1.0.0",
+    "updated": "2026-12-08",
+    "download": "https://github.com/ievy3/ievy3.github.io/releases/download/sansara-v1.0.0/SansaraNaga1x2_KrPatcher_v1.0.0.zip",
+    "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/sansara-v1.0.0",
+    "releasePublishedAt": "2026-12-07T17:29:36Z",
+    "totalDownloads": 0,
+    "description": "용을 기르며 함께 싸우는 「산사라 나가」 1·2편 합본 RPG",
+    "keywords": [
+      "산사라 나가",
+      "산사라나가",
+      "sansara naga",
+      "サンサーラ・ナーガ",
+      "빅터",
+      "gba",
+      "rpg"
+    ],
+    "verification": [
+      "mGBA"
+    ],
+    "latestWorklog": {
+      "date": "2026-12-07",
+      "title": "재검수 반영과 v1.0.0 첫 공개",
+      "href": "/projects/sansara-naga-1-2/updates/2026-12-07.html"
+    }
+  },
+  {
     "title": "라이트 판타지 II",
     "href": "/projects/light-fantasy-2/",
     "image": "/assets/images/light-fantasy-2/2026-12-07-title-card.webp",
@@ -56,13 +82,13 @@ const fallbackProjects = [
     "type": "한국어 패치",
     "status": "public",
     "statusLabel": "베타 공개",
-    "stage": 5,
+    "stage": 6,
     "version": "v1.0.0",
     "updated": "2026-12-08",
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/lightfantasy2-v1.0.0/Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/lightfantasy2-v1.0.0",
     "releasePublishedAt": "2026-12-07T16:53:05Z",
-    "totalDownloads": 0,
+    "totalDownloads": 2,
     "description": "전작 몇 세기 뒤의 세계에서 몬스터를 동료로 삼는 톤킨하우스의 판타지 RPG",
     "keywords": [
       "라이트 판타지 2",
@@ -80,7 +106,7 @@ const fallbackProjects = [
     ],
     "latestWorklog": {
       "date": "2026-12-07",
-      "title": "말풍선 그림과 1.0.0 꾸러미",
+      "title": "말풍선 그림과 v1.0.0 첫 공개",
       "href": "/projects/light-fantasy-2/updates/2026-12-07.html"
     }
   },

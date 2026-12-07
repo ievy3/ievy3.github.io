@@ -17,11 +17,12 @@
 ## Projects
 
 <!-- BEGIN projects (scripts/build-site-files.mjs가 projects.generated.json으로 자동 갱신합니다) -->
-현재 공개 허브에서 관리하는 프로젝트는 **51개**입니다(공개 44 · 작업 중 7). 버전은 공개된 최신 배포본 기준입니다.
+현재 공개 허브에서 관리하는 프로젝트는 **52개**입니다(공개 45 · 작업 중 7). 버전은 공개된 최신 배포본 기준입니다.
 
 ### 공개
 
 - [라이트 판타지 II](https://ievy3.github.io/projects/light-fantasy-2/) (SFC) — **v1.0.0** · 베타 공개
+- [산사라 나가 1×2](https://ievy3.github.io/projects/sansara-naga-1-2/) (GBA) — **v1.0.0** · 베타 공개
 - [카드 마스터: 림사리아의 봉인](https://ievy3.github.io/projects/arcana/) (SFC) — **v1.0.0** · 베타 공개
 - [구루 로직 챔프](https://ievy3.github.io/projects/guru-logi-champ/) (GBA) — **v1.0.0** · 베타 공개
 - [바케모노가타리 포터블](https://ievy3.github.io/projects/bakemonogatari-portable/) (PSP) — **v1.0.0** · 베타 공개
@@ -78,7 +79,6 @@
 
 ### 작업 예정
 
-- 산사라 나가 1·2 (GBA)
 - 일상 (우주인) (PSP)
 - 하트커넥트: 예지랜덤 (PSP)
 <!-- END projects -->
