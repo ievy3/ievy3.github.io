@@ -1173,13 +1173,30 @@
   },
   {
     "slug": "sansara-naga-1-2",
-    "title": "산사라 나가 1·2",
-    "status": "planned",
-    "image": "/assets/images/sansara-naga-1-2/official-cover.webp",
-    "imageAlt": "サンサーラ・ナーガ1×2 일본판 GBA 패키지",
+    "title": "산사라 나가 1×2",
     "platform": "GBA",
     "genre": "RPG",
-    "subgenre": "판타지"
+    "subgenre": "판타지",
+    "image": "/assets/images/sansara-naga-1-2/2026-12-08-title-ko-card.webp",
+    "imageAlt": "산사라 나가 1×2 한글 타이틀 화면",
+    "type": "한국어 패치",
+    "releasePrefix": "sansara-",
+    "description": "용을 기르며 함께 싸우는 「산사라 나가」 1·2편 합본 RPG",
+    "keywords": [
+      "산사라 나가",
+      "산사라나가",
+      "sansara naga",
+      "サンサーラ・ナーガ",
+      "빅터",
+      "gba",
+      "rpg"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 5,
+    "updated": "2026-12-07",
+    "verification": [
+      "에뮬레이터"
+    ]
   },
   {
     "slug": "solfege-sweet-harmony",
@@ -1318,7 +1335,7 @@
       "rpg"
     ],
     "releaseRepository": "ievy3/ievy3.github.io",
-    "stage": 5,
+    "stage": 6,
     "updated": "2026-12-07",
     "verification": [
       "Mesen 2"
