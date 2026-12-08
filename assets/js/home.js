@@ -44,7 +44,7 @@ const fallbackProjects = [
     "type": "한국어 패치",
     "status": "public",
     "statusLabel": "베타 공개",
-    "stage": 5,
+    "stage": 6,
     "version": "v1.0.2",
     "updated": "2026-12-09",
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.2/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.2.zip",
@@ -69,7 +69,7 @@ const fallbackProjects = [
     ],
     "latestWorklog": {
       "date": "2026-12-05",
-      "title": "대사 수정본 반영과 1.0.2 꾸러미",
+      "title": "대사 수정본 반영과 v1.0.2 첫 공개",
       "href": "/projects/solfege-sweet-harmony/updates/2026-12-05.html"
     }
   },
@@ -751,7 +751,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/dragondrive-v0.9.0/DragonDriveWorldDBreak_KrPatcher_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/dragondrive-v0.9.0",
     "releasePublishedAt": "2026-11-19T16:22:38Z",
-    "totalDownloads": 430,
+    "totalDownloads": 431,
     "description": "애니메이션 「드래곤 드라이브」를 바탕으로 한 GBA용 배틀 RPG",
     "keywords": [
       "드래곤 드라이브",
