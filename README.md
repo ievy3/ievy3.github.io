@@ -23,6 +23,7 @@
 
 - [라이트 판타지 II](https://ievy3.github.io/projects/light-fantasy-2/) (SFC) — **v1.0.0** · 베타 공개
 - [산사라 나가 1×2](https://ievy3.github.io/projects/sansara-naga-1-2/) (GBA) — **v1.0.0** · 베타 공개
+- [샤이닝 블레이드](https://ievy3.github.io/projects/shining-blade/) (PSP) — **v0.9.2** · 베타 공개
 - [카드 마스터: 림사리아의 봉인](https://ievy3.github.io/projects/arcana/) (SFC) — **v1.0.0** · 베타 공개
 - [구루 로직 챔프](https://ievy3.github.io/projects/guru-logi-champ/) (GBA) — **v1.0.0** · 베타 공개
 - [바케모노가타리 포터블](https://ievy3.github.io/projects/bakemonogatari-portable/) (PSP) — **v1.0.0** · 베타 공개
@@ -46,7 +47,6 @@
 - [컨셉션: 내 아이를 낳아줘](https://ievy3.github.io/projects/conception/) (PSP) — **v0.9.0** · 베타 공개
 - [매지컬 봉신](https://ievy3.github.io/projects/magical-houshin/) (GBA) — **v0.9.0** · 베타 공개
 - [샤이닝 아크](https://ievy3.github.io/projects/shining-ark/) (PSP) — **v0.9.0** · 베타 공개
-- [샤이닝 블레이드](https://ievy3.github.io/projects/shining-blade/) (PSP) — **v0.9.0** · 베타 공개
 - [신 우리들의 태양: 역습의 사바타](https://ievy3.github.io/projects/shin-bokura-no-taiyou/) (GBA) — **v0.9.4** · 베타 공개
 - [마블 얼티밋 얼라이언스](https://ievy3.github.io/projects/marvel-ultimate-alliance/) (PSP) — **v0.9.0** · 베타 공개
 - [GTA 신다코 크로니클](https://ievy3.github.io/projects/gta-sindacco-chronicles/) (PSP) — **v0.9.0** · 베타 공개
