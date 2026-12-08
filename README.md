@@ -17,10 +17,11 @@
 ## Projects
 
 <!-- BEGIN projects (scripts/build-site-files.mjs가 projects.generated.json으로 자동 갱신합니다) -->
-현재 공개 허브에서 관리하는 프로젝트는 **52개**입니다(공개 45 · 작업 중 7). 버전은 공개된 최신 배포본 기준입니다.
+현재 공개 허브에서 관리하는 프로젝트는 **52개**입니다(공개 46 · 작업 중 6). 버전은 공개된 최신 배포본 기준입니다.
 
 ### 공개
 
+- [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/projects/solfege-sweet-harmony/) (PSP) — **v1.0.2** · 베타 공개
 - [라이트 판타지 II](https://ievy3.github.io/projects/light-fantasy-2/) (SFC) — **v1.0.0** · 베타 공개
 - [산사라 나가 1×2](https://ievy3.github.io/projects/sansara-naga-1-2/) (GBA) — **v1.0.0** · 베타 공개
 - [샤이닝 블레이드](https://ievy3.github.io/projects/shining-blade/) (PSP) — **v0.9.2** · 베타 공개
@@ -69,7 +70,6 @@
 
 ### 작업 중
 
-- [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/projects/solfege-sweet-harmony/) (PSP) — 작업 중 · 5단계 실행 검수
 - [마크로스 에이스 프론티어](https://ievy3.github.io/projects/macross-ace-frontier/) (PSP) — 작업 중 · 5단계 실행 검수
 - [소울 이터: 배틀 레조넌스](https://ievy3.github.io/projects/soul-eater-battle-resonance/) (PSP) — 작업 중 · 5단계 실행 검수
 - [컨셉션 II: 일곱 별의 인도와 마수의 미궁](https://ievy3.github.io/projects/conception-2/) (PS Vita) — 작업 중 · 5단계 실행 검수

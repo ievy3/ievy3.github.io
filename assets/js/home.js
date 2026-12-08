@@ -33,6 +33,47 @@ const fallbackProjects = [
     "updated": ""
   },
   {
+    "title": "솔페쥬 ~Sweet harmony~",
+    "href": "/projects/solfege-sweet-harmony/",
+    "image": "/assets/images/solfege-sweet-harmony/2026-12-05-title-ko.webp",
+    "imageAlt": "솔페쥬 한글 타이틀 화면",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "어드벤처",
+    "subgenre": "음악",
+    "type": "한국어 패치",
+    "status": "public",
+    "statusLabel": "베타 공개",
+    "stage": 5,
+    "version": "v1.0.2",
+    "updated": "2026-12-09",
+    "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.2/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.2.zip",
+    "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/solfege-v1.0.2",
+    "releasePublishedAt": "2026-12-08T16:32:39Z",
+    "totalDownloads": 0,
+    "description": "어드벤처와 연주 파트로 이뤄진 음악 어드벤처",
+    "keywords": [
+      "솔페쥬",
+      "솔페주",
+      "solfege",
+      "sweet harmony",
+      "ソルフェージュ",
+      "겅호",
+      "psp",
+      "음악",
+      "어드벤처"
+    ],
+    "verification": [
+      "PPSSPP",
+      "PSP 실기"
+    ],
+    "latestWorklog": {
+      "date": "2026-12-05",
+      "title": "대사 수정본 반영과 1.0.2 꾸러미",
+      "href": "/projects/solfege-sweet-harmony/updates/2026-12-05.html"
+    }
+  },
+  {
     "title": "산사라 나가 1×2",
     "href": "/projects/sansara-naga-1-2/",
     "image": "/assets/images/sansara-naga-1-2/2026-12-08-title-ko-card.webp",
@@ -88,7 +129,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/lightfantasy2-v1.0.0/Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/lightfantasy2-v1.0.0",
     "releasePublishedAt": "2026-12-07T16:53:05Z",
-    "totalDownloads": 235,
+    "totalDownloads": 238,
     "description": "전작 몇 세기 뒤의 세계에서 몬스터를 동료로 삼는 톤킨하우스의 판타지 RPG",
     "keywords": [
       "라이트 판타지 2",
@@ -108,44 +149,6 @@ const fallbackProjects = [
       "date": "2026-12-07",
       "title": "말풍선 그림과 v1.0.0 첫 공개",
       "href": "/projects/light-fantasy-2/updates/2026-12-07.html"
-    }
-  },
-  {
-    "title": "솔페쥬 ~Sweet harmony~",
-    "href": "/projects/solfege-sweet-harmony/",
-    "image": "/assets/images/solfege-sweet-harmony/2026-12-05-title-ko.webp",
-    "imageAlt": "솔페쥬 한글 타이틀 화면",
-    "imageFit": "cover",
-    "platform": "PSP",
-    "genre": "어드벤처",
-    "subgenre": "음악",
-    "type": "한국어 패치",
-    "status": "development",
-    "statusLabel": "작업 중",
-    "stage": 5,
-    "version": "첫 공개 전",
-    "updated": "2026-12-05",
-    "totalDownloads": 0,
-    "description": "어드벤처와 연주 파트로 이뤄진 음악 어드벤처",
-    "keywords": [
-      "솔페쥬",
-      "솔페주",
-      "solfege",
-      "sweet harmony",
-      "ソルフェージュ",
-      "겅호",
-      "psp",
-      "음악",
-      "어드벤처"
-    ],
-    "verification": [
-      "PPSSPP",
-      "PSP 실기"
-    ],
-    "latestWorklog": {
-      "date": "2026-12-05",
-      "title": "대사 수정본 반영과 1.0.2 꾸러미",
-      "href": "/projects/solfege-sweet-harmony/updates/2026-12-05.html"
     }
   },
   {
