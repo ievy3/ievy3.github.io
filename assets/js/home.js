@@ -50,7 +50,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/sansara-v1.0.0/SansaraNaga1x2_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/sansara-v1.0.0",
     "releasePublishedAt": "2026-12-07T17:29:36Z",
-    "totalDownloads": 100,
+    "totalDownloads": 102,
     "description": "용을 기르며 함께 싸우는 「산사라 나가」 1·2편 합본 RPG",
     "keywords": [
       "산사라 나가",
@@ -88,7 +88,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/lightfantasy2-v1.0.0/Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/lightfantasy2-v1.0.0",
     "releasePublishedAt": "2026-12-07T16:53:05Z",
-    "totalDownloads": 166,
+    "totalDownloads": 173,
     "description": "전작 몇 세기 뒤의 세계에서 몬스터를 동료로 삼는 톤킨하우스의 판타지 RPG",
     "keywords": [
       "라이트 판타지 2",
@@ -1290,9 +1290,9 @@ const fallbackProjects = [
       "PPSSPP"
     ],
     "latestWorklog": {
-      "date": "2026-10-30",
-      "title": "번역 전수 재검수와 v0.9.0 공개",
-      "href": "/projects/shining-blade/updates/2026-10-30.html"
+      "date": "2026-12-08",
+      "title": "전투 구조물 이름 수정과 v0.9.2",
+      "href": "/projects/shining-blade/updates/2026-12-08.html"
     }
   },
   {
