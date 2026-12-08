@@ -69,9 +69,9 @@
 
 ### 작업 중
 
+- [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/projects/solfege-sweet-harmony/) (PSP) — 작업 중 · 5단계 실행 검수
 - [마크로스 에이스 프론티어](https://ievy3.github.io/projects/macross-ace-frontier/) (PSP) — 작업 중 · 5단계 실행 검수
 - [소울 이터: 배틀 레조넌스](https://ievy3.github.io/projects/soul-eater-battle-resonance/) (PSP) — 작업 중 · 5단계 실행 검수
-- [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/projects/solfege-sweet-harmony/) (PSP) — 작업 중 · 5단계 실행 검수
 - [컨셉션 II: 일곱 별의 인도와 마수의 미궁](https://ievy3.github.io/projects/conception-2/) (PS Vita) — 작업 중 · 5단계 실행 검수
 - [.hack//Link](https://ievy3.github.io/projects/hack-link/) (PSP) — 작업 중 · 4단계 화면 한글화
 - [싸움대장 4 ~일년전쟁~](https://ievy3.github.io/projects/kenka-banchou-4/) (PSP) — 작업 중 · 4단계 화면 한글화
