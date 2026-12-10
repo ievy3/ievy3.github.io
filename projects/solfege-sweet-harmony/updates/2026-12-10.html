@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="2026년 12월 10일 솔페쥬 ~Sweet harmony~ 한국어 패치 작업일지">
+  <title>2026.12.10 작업일지 | 솔페쥬 ~Sweet harmony~</title>
+  <meta name="theme-color" content="#090a0e">
+  <link rel="canonical" href="https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-12-10.html">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" title="Noctil Patchworks 작업일지" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Noctil Patchworks">
+  <meta property="og:title" content="2026.12.10 작업일지 | 솔페쥬 ~Sweet harmony~">
+  <meta property="og:description" content="2026년 12월 10일 솔페쥬 ~Sweet harmony~ 한국어 패치 작업일지">
+  <meta property="og:url" content="https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-12-10.html">
+  <meta property="og:image" content="https://ievy3.github.io/assets/images/solfege-sweet-harmony/official-cover.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026.12.10 작업일지 | 솔페쥬 ~Sweet harmony~">
+  <meta name="twitter:description" content="2026년 12월 10일 솔페쥬 ~Sweet harmony~ 한국어 패치 작업일지">
+  <meta name="twitter:image" content="https://ievy3.github.io/assets/images/solfege-sweet-harmony/official-cover.webp">
+  <link rel="stylesheet" href="/assets/css/project.css?v=30">
+  <link rel="stylesheet" href="/assets/css/site-ui.css?v=2">
+  <script>try{if(localStorage.getItem("np-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script><link rel="stylesheet" href="/assets/css/theme-light.css?v=4">
+</head>
+<body class="project-page log-page">
+<main class="log-entry-page">
+  <a class="back" href="/projects/solfege-sweet-harmony/updates/">← 전체 작업일지</a>
+  <header class="entry-hero">
+    <p class="eyebrow">WORK LOG · 2026.12.10</p>
+    <h1>원본 해시 문제 수정<br>v1.0.3·v1.0.4</h1>
+    <p>원본 ISO 해시가 달라 패치가 적용되지 않던 문제를 고친 v1.0.3과 v1.0.4를 공개했습니다.</p>
+    <div class="badges"><span class="badge badge-live"><i></i>FIX</span></div>
+  </header>
+  <section class="entry-summary">
+    <div><strong>v1.0.4</strong><span>최신 판</span></div><div><strong>2종</strong><span>지원 원본 해시</span></div><div><strong>같음</strong><span>결과 ISO</span></div>
+  </section>
+  <section class="box entry-section">
+    <p class="eyebrow">FIX</p><h2>원본 해시 문제</h2>
+    <ul class="compact-list">
+      <li>기준으로 삼은 원본은 <code>PSP_GAME/SYSDIR</code>의 <code>BOOT.BIN</code>과 업데이트 폴더(<code>UPDATE</code>)가 비어 있는 파일이어서, 두 파일이 들어 있는 원본은 해시가 달라 패처가 적용을 거부했습니다.</li>
+      <li>v1.0.3에서 업데이트 폴더를 처리했지만 <code>BOOT.BIN</code>을 놓쳐, v1.0.4에서 마저 고쳤습니다.</li>
+      <li>두 파일이 들어 있는 실제 ISO로 패처와 xdelta가 적용되는 것을 확인했습니다.</li>
+      <li>제보해 주신 분들께 감사드립니다.</li>
+    </ul>
+  </section>
+  <section class="entry-grid validation-grid">
+    <article class="box entry-section">
+      <p class="eyebrow">CHECKED</p><h2>확인한 것</h2>
+      <ul class="log-checklist">
+        <li><span>✓</span>BOOT.BIN·UPDATE가 든 실제 ISO에 패처·xdelta 적용</li>
+        <li><span>✓</span>결과 ISO가 v1.0.2와 같음</li>
+      </ul>
+    </article>
+    <article class="box entry-section">
+      <p class="eyebrow">NEXT</p><h2>이어서 할 것</h2>
+      <ul class="log-checklist">
+        <li><span>○</span>제보 받아 수정판 만들기</li>
+      </ul>
+    </article>
+  </section>
+  <section class="box entry-section">
+    <p class="eyebrow">NOTES</p><h2>알아 두실 점</h2>
+    <ul class="compact-list">
+      <li>게임 내용과 결과 ISO는 v1.0.2와 같습니다. 이미 패치했다면 다시 할 필요가 없습니다.</li>
+      <li><code>BOOT.BIN</code>·<code>UPDATE</code>만 다른 원본은 원본 해시가 달라도 됩니다. 결과 해시는 같아야 합니다.</li>
+    </ul>
+  </section>
+  <p class="fine-print log-disclaimer">내부 작업 번호와 도구 실행 기록은 제외하고, 실제 패치 사용자에게 의미 있는 분석·확인 결과만 정리했습니다.</p>
+  <footer class="footer-note">SOLFEGE SWEET HARMONY WORK LOG · NOCTIL PATCHWORKS</footer>
+</main>
+  <script src="/assets/js/site-ui.js?v=5" defer></script>
+</body>
+</html>
