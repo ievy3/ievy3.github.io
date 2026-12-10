@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:30:29.411Z",
+  "generatedAt": "2026-12-10T09:40:08.054Z",
   "projects": [
     {
       "title": "일상 (우주인)",
@@ -42,17 +42,29 @@
       "status": "public",
       "statusLabel": "베타 공개",
       "stage": 6,
-      "version": "v1.0.3",
-      "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.3/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.3.zip",
-      "downloadAsset": "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.3.zip",
+      "version": "v1.0.4",
+      "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.4/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.4.zip",
+      "downloadAsset": "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.4.zip",
       "downloadCount": 0,
-      "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/solfege-v1.0.3",
-      "releaseName": "[PSP] 솔페쥬 -Sweet harmony- 한글 패치 v1.0.3",
-      "releasePublishedAt": "2026-12-10T08:30:17Z",
+      "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/solfege-v1.0.4",
+      "releaseName": "[PSP] 솔페쥬 -Sweet harmony- 한글 패치 v1.0.4",
+      "releasePublishedAt": "2026-12-10T09:39:57Z",
       "updated": "2026-12-10",
-      "publicBuilds": 2,
-      "totalDownloads": 49,
+      "publicBuilds": 3,
+      "totalDownloads": 77,
       "releaseHistory": [
+        {
+          "version": "v1.0.4",
+          "tag": "solfege-v1.0.4",
+          "releaseName": "[PSP] 솔페쥬 -Sweet harmony- 한글 패치 v1.0.4",
+          "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/solfege-v1.0.4",
+          "publishedAt": "2026-12-10T09:39:57Z",
+          "date": "2026-12-10",
+          "prerelease": true,
+          "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.4/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.4.zip",
+          "downloadAsset": "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.4.zip",
+          "downloadCount": 0
+        },
         {
           "version": "v1.0.3",
           "tag": "solfege-v1.0.3",
@@ -63,7 +75,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.3/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.3.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.3.zip",
-          "downloadCount": 0
+          "downloadCount": 27
         },
         {
           "version": "v1.0.2",
@@ -75,7 +87,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.2/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.2.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.2.zip",
-          "downloadCount": 49
+          "downloadCount": 50
         }
       ],
       "description": "어드벤처와 연주 파트로 이뤄진 음악 어드벤처",
@@ -99,7 +111,7 @@
         "title": "대사 수정본 반영과 v1.0.2 첫 공개",
         "href": "/projects/solfege-sweet-harmony/updates/2026-12-05.html"
       },
-      "latestReleaseTag": "solfege-v1.0.3"
+      "latestReleaseTag": "solfege-v1.0.4"
     },
     {
       "title": "산사라 나가 1×2",
@@ -121,13 +133,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/sansara-v1.0.0/SansaraNaga1x2_KrPatcher_v1.0.0.zip",
       "downloadAsset": "SansaraNaga1x2_KrPatcher_v1.0.0.zip",
-      "downloadCount": 188,
+      "downloadCount": 191,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/sansara-v1.0.0",
       "releaseName": "[GBA] 산사라 나가 1×2 (サンサーラナーガ 1×2) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-07T17:29:36Z",
       "updated": "2026-12-08",
       "publicBuilds": 1,
-      "totalDownloads": 188,
+      "totalDownloads": 191,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -139,7 +151,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/sansara-v1.0.0/SansaraNaga1x2_KrPatcher_v1.0.0.zip",
           "downloadAsset": "SansaraNaga1x2_KrPatcher_v1.0.0.zip",
-          "downloadCount": 188
+          "downloadCount": 191
         }
       ],
       "description": "용을 기르며 함께 싸우는 「산사라 나가」 1·2편 합본 RPG",
@@ -182,13 +194,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/lightfantasy2-v1.0.0/Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
-      "downloadCount": 329,
+      "downloadCount": 332,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/lightfantasy2-v1.0.0",
       "releaseName": "[SFC] 라이트 판타지 II (Light Fantasy II) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-07T16:53:05Z",
       "updated": "2026-12-08",
       "publicBuilds": 1,
-      "totalDownloads": 329,
+      "totalDownloads": 332,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -200,7 +212,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/lightfantasy2-v1.0.0/Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
-          "downloadCount": 329
+          "downloadCount": 332
         }
       ],
       "description": "전작 몇 세기 뒤의 세계에서 몬스터를 동료로 삼는 톤킨하우스의 판타지 RPG",
@@ -1738,13 +1750,13 @@
       "version": "v0.9.2",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shininghearts-v0.9.2/Noctil_Patchworks_Offline_Shining_Hearts_v0.9.2.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Shining_Hearts_v0.9.2.zip",
-      "downloadCount": 474,
+      "downloadCount": 478,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shininghearts-v0.9.2",
       "releaseName": "[PSP] 샤이닝 하츠 (シャイニング・ハーツ) 한글 패치 v0.9.2",
       "releasePublishedAt": "2026-11-23T13:35:38Z",
       "updated": "2026-11-23",
       "publicBuilds": 3,
-      "totalDownloads": 1313,
+      "totalDownloads": 1317,
       "releaseHistory": [
         {
           "version": "v0.9.2",
@@ -1756,7 +1768,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shininghearts-v0.9.2/Noctil_Patchworks_Offline_Shining_Hearts_v0.9.2.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Shining_Hearts_v0.9.2.zip",
-          "downloadCount": 474
+          "downloadCount": 478
         },
         {
           "version": "v0.9.1",
@@ -1887,13 +1899,13 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningark-v0.9.0/Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
-      "downloadCount": 819,
+      "downloadCount": 820,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shiningark-v0.9.0",
       "releaseName": "[PSP] 샤이닝 아크 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-11-01T05:39:03Z",
       "updated": "2026-11-01",
       "publicBuilds": 1,
-      "totalDownloads": 819,
+      "totalDownloads": 820,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -1905,7 +1917,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningark-v0.9.0/Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
-          "downloadCount": 819
+          "downloadCount": 820
         }
       ],
       "description": "세가 『샤이닝』 시리즈의 PSP 롤플레잉 게임",
@@ -1949,13 +1961,13 @@
       "version": "v0.9.2",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningblade-v0.9.2/Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
-      "downloadCount": 348,
+      "downloadCount": 354,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shiningblade-v0.9.2",
       "releaseName": "[PSP] 샤이닝 블레이드 한글 패치 v0.9.2",
       "releasePublishedAt": "2026-12-08T12:30:23Z",
       "updated": "2026-12-08",
       "publicBuilds": 2,
-      "totalDownloads": 979,
+      "totalDownloads": 985,
       "releaseHistory": [
         {
           "version": "v0.9.2",
@@ -1967,7 +1979,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningblade-v0.9.2/Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
-          "downloadCount": 348
+          "downloadCount": 354
         },
         {
           "version": "v0.9.0",
@@ -2024,13 +2036,13 @@
       "version": "v0.9.4",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/sabata-v0.9.4/Boktai3SabatasCounterattack_KrPatcher_v0.9.4.zip",
       "downloadAsset": "Boktai3SabatasCounterattack_KrPatcher_v0.9.4.zip",
-      "downloadCount": 289,
+      "downloadCount": 290,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/sabata-v0.9.4",
       "releaseName": "[GBA] 신 우리들의 태양: 역습의 사바타 한글 패치 v0.9.4",
       "releasePublishedAt": "2026-10-26T09:47:38Z",
       "updated": "2026-10-26",
       "publicBuilds": 1,
-      "totalDownloads": 289,
+      "totalDownloads": 290,
       "releaseHistory": [
         {
           "version": "v0.9.4",
@@ -2042,7 +2054,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/sabata-v0.9.4/Boktai3SabatasCounterattack_KrPatcher_v0.9.4.zip",
           "downloadAsset": "Boktai3SabatasCounterattack_KrPatcher_v0.9.4.zip",
-          "downloadCount": 289
+          "downloadCount": 290
         }
       ],
       "description": "태양빛으로 싸우는 코나미의 GBA 태양 액션 RPG, 『우리들의 태양』 시리즈 세 번째 작품",
