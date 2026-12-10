@@ -5,8 +5,16 @@
   <link href="https://ievy3.github.io/feed.xml" rel="self"/>
   <link href="https://ievy3.github.io/"/>
   <id>https://ievy3.github.io/</id>
-  <updated>2026-12-08T00:00:00+09:00</updated>
+  <updated>2026-12-10T00:00:00+09:00</updated>
   <author><name>Noctil</name></author>
+  <entry>
+    <title>[솔페쥬 ~Sweet harmony~] 원본 해시 문제 수정 v1.0.3·v1.0.4</title>
+    <link href="https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-12-10.html"/>
+    <id>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-12-10.html</id>
+    <updated>2026-12-10T00:00:00+09:00</updated>
+    <category term="솔페쥬 ~Sweet harmony~"/>
+    <summary>원본 ISO 해시가 달라 패치가 적용되지 않던 문제를 고친 v1.0.3과 v1.0.4를 공개했습니다.</summary>
+  </entry>
   <entry>
     <title>[샤이닝 블레이드] 전투 구조물 이름 수정과 v0.9.2</title>
     <link href="https://ievy3.github.io/projects/shining-blade/updates/2026-12-08.html"/>
@@ -318,13 +326,5 @@
     <updated>2026-11-27T00:00:00+09:00</updated>
     <category term="카드 마스터: 림사리아의 봉인"/>
     <summary>첫 시험판을 만들어 외부 플레이 검수 꾸러미를 전달했습니다.</summary>
-  </entry>
-  <entry>
-    <title>[바케모노가타리 포터블] 이름표 수정과 9차 후보</title>
-    <link href="https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-27.html"/>
-    <id>https://ievy3.github.io/projects/bakemonogatari-portable/updates/2026-11-27.html</id>
-    <updated>2026-11-27T00:00:00+09:00</updated>
-    <category term="바케모노가타리 포터블"/>
-    <summary>「마요이」 이름표 잘림을 고치고, 원본으로 되돌린 그림이 옛 판으로 들어가던 결함을 바로잡았습니다.</summary>
   </entry>
 </feed>
