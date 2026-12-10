@@ -21,7 +21,7 @@
 
 ### 공개
 
-- [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/projects/solfege-sweet-harmony/) (PSP) — **v1.0.2** · 베타 공개
+- [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/projects/solfege-sweet-harmony/) (PSP) — **v1.0.3** · 베타 공개
 - [라이트 판타지 II](https://ievy3.github.io/projects/light-fantasy-2/) (SFC) — **v1.0.0** · 베타 공개
 - [산사라 나가 1×2](https://ievy3.github.io/projects/sansara-naga-1-2/) (GBA) — **v1.0.0** · 베타 공개
 - [샤이닝 블레이드](https://ievy3.github.io/projects/shining-blade/) (PSP) — **v0.9.2** · 베타 공개
