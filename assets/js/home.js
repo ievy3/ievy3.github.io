@@ -35,8 +35,8 @@ const fallbackProjects = [
   {
     "title": "소울 이터: 배틀 레조넌스",
     "href": "/projects/soul-eater-battle-resonance/",
-    "image": "/assets/images/soul-eater-battle-resonance/official-cover.webp",
-    "imageAlt": "ソウルイーター バトルレゾナンス 일본판 PSP 패키지",
+    "image": "/assets/images/soul-eater-battle-resonance/2026-12-17-title-ko.webp",
+    "imageAlt": "소울 이터: 배틀 레조넌스 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "PSP",
     "genre": "액션",
@@ -44,13 +44,13 @@ const fallbackProjects = [
     "type": "한국어 패치",
     "status": "public",
     "statusLabel": "베타 공개",
-    "stage": 5,
+    "stage": 6,
     "version": "v1.0.0",
     "updated": "2026-12-17",
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/souleater-v1.0.0/Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/souleater-v1.0.0",
     "releasePublishedAt": "2026-12-16T16:32:23Z",
-    "totalDownloads": 0,
+    "totalDownloads": 1,
     "description": "「소울 이터」 원작의 2.5D 대전 격투",
     "keywords": [
       "소울 이터",
@@ -63,13 +63,12 @@ const fallbackProjects = [
       "격투"
     ],
     "verification": [
-      "PPSSPP",
-      "PSP 실기"
+      "PPSSPP"
     ],
     "latestWorklog": {
-      "date": "2026-11-29",
-      "title": "실기 확인과 배포 후보",
-      "href": "/projects/soul-eater-battle-resonance/updates/2026-11-29.html"
+      "date": "2026-12-17",
+      "title": "v1.0.0 첫 공개",
+      "href": "/projects/soul-eater-battle-resonance/updates/2026-12-17.html"
     }
   },
   {
@@ -90,7 +89,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/macrossace-v1.0.0/Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/macrossace-v1.0.0",
     "releasePublishedAt": "2026-12-16T02:29:35Z",
-    "totalDownloads": 1,
+    "totalDownloads": 2,
     "description": "「마크로스」 시리즈의 3D 비행 슈팅",
     "keywords": [
       "마크로스 에이스 프론티어",
