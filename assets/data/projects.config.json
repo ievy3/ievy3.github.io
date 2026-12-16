@@ -1490,10 +1490,10 @@
     "platform": "PSP",
     "genre": "액션",
     "subgenre": "메카",
-    "image": "/assets/images/macross-ace-frontier/official-cover.webp",
-    "imageAlt": "マクロス エースフロンティア 일본판 PSP 패키지",
+    "image": "/assets/images/macross-ace-frontier/2026-12-16-title-ko.webp",
+    "imageAlt": "마크로스 에이스 프론티어 한글 타이틀 화면",
     "type": "한국어 패치",
-    "releasePrefix": "macrossaf-",
+    "releasePrefix": "macrossace-",
     "description": "「마크로스」 시리즈의 3D 비행 슈팅",
     "keywords": [
       "마크로스 에이스 프론티어",
@@ -1505,8 +1505,8 @@
       "메카"
     ],
     "releaseRepository": "ievy3/ievy3.github.io",
-    "stage": 5,
-    "updated": "2026-11-29",
+    "stage": 6,
+    "updated": "2026-12-16",
     "verification": [
       "PPSSPP"
     ]

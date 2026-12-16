@@ -5,8 +5,16 @@
   <link href="https://ievy3.github.io/feed.xml" rel="self"/>
   <link href="https://ievy3.github.io/"/>
   <id>https://ievy3.github.io/</id>
-  <updated>2026-12-10T00:00:00+09:00</updated>
+  <updated>2026-12-16T00:00:00+09:00</updated>
   <author><name>Noctil</name></author>
+  <entry>
+    <title>[마크로스 에이스 프론티어] v1.0.0 첫 공개</title>
+    <link href="https://ievy3.github.io/projects/macross-ace-frontier/updates/2026-12-16.html"/>
+    <id>https://ievy3.github.io/projects/macross-ace-frontier/updates/2026-12-16.html</id>
+    <updated>2026-12-16T00:00:00+09:00</updated>
+    <category term="마크로스 에이스 프론티어"/>
+    <summary>마크로스 에이스 프론티어 한글 패치 v1.0.0을 프리릴리즈로 공개했습니다.</summary>
+  </entry>
   <entry>
     <title>[솔페쥬 ~Sweet harmony~] 원본 해시 문제 수정 v1.0.3·v1.0.4</title>
     <link href="https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-12-10.html"/>
@@ -318,13 +326,5 @@
     <updated>2026-11-28T00:00:00+09:00</updated>
     <category term="소울 이터: 배틀 레조넌스"/>
     <summary>실기에서 보고된 타격 버그를 고치고, 음성만 나오던 도입 장면에 자막을 넣었습니다.</summary>
-  </entry>
-  <entry>
-    <title>[카드 마스터: 림사리아의 봉인] 시험판과 검수 꾸러미</title>
-    <link href="https://ievy3.github.io/projects/arcana/updates/2026-11-27.html"/>
-    <id>https://ievy3.github.io/projects/arcana/updates/2026-11-27.html</id>
-    <updated>2026-11-27T00:00:00+09:00</updated>
-    <category term="카드 마스터: 림사리아의 봉인"/>
-    <summary>첫 시험판을 만들어 외부 플레이 검수 꾸러미를 전달했습니다.</summary>
   </entry>
 </feed>
