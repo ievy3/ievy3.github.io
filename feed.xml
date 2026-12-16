@@ -5,8 +5,16 @@
   <link href="https://ievy3.github.io/feed.xml" rel="self"/>
   <link href="https://ievy3.github.io/"/>
   <id>https://ievy3.github.io/</id>
-  <updated>2026-12-16T00:00:00+09:00</updated>
+  <updated>2026-12-17T00:00:00+09:00</updated>
   <author><name>Noctil</name></author>
+  <entry>
+    <title>[소울 이터: 배틀 레조넌스] v1.0.0 첫 공개</title>
+    <link href="https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/2026-12-17.html"/>
+    <id>https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/2026-12-17.html</id>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <category term="소울 이터: 배틀 레조넌스"/>
+    <summary>소울 이터: 배틀 레조넌스 한글 패치 v1.0.0을 프리릴리즈로 공개했습니다.</summary>
+  </entry>
   <entry>
     <title>[마크로스 에이스 프론티어] v1.0.0 첫 공개</title>
     <link href="https://ievy3.github.io/projects/macross-ace-frontier/updates/2026-12-16.html"/>
@@ -318,13 +326,5 @@
     <updated>2026-11-28T00:00:00+09:00</updated>
     <category term="솔페쥬 ~Sweet harmony~"/>
     <summary>첫 화면 확인에서 나온 결함을 고쳤습니다. 프롤로그 건너뛰기에서 멈추던 문제도 해결했습니다.</summary>
-  </entry>
-  <entry>
-    <title>[소울 이터: 배틀 레조넌스] 타격 버그와 도입 장면 자막</title>
-    <link href="https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/2026-11-28.html"/>
-    <id>https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/2026-11-28.html</id>
-    <updated>2026-11-28T00:00:00+09:00</updated>
-    <category term="소울 이터: 배틀 레조넌스"/>
-    <summary>실기에서 보고된 타격 버그를 고치고, 음성만 나오던 도입 장면에 자막을 넣었습니다.</summary>
   </entry>
 </feed>

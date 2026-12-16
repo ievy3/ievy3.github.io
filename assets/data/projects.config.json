@@ -1234,8 +1234,8 @@
     "platform": "PSP",
     "genre": "액션",
     "subgenre": "격투",
-    "image": "/assets/images/soul-eater-battle-resonance/official-cover.webp",
-    "imageAlt": "ソウルイーター バトルレゾナンス 일본판 PSP 패키지",
+    "image": "/assets/images/soul-eater-battle-resonance/2026-12-17-title-ko.webp",
+    "imageAlt": "소울 이터: 배틀 레조넌스 한글 타이틀 화면",
     "type": "한국어 패치",
     "releasePrefix": "souleater-",
     "description": "「소울 이터」 원작의 2.5D 대전 격투",
@@ -1250,11 +1250,10 @@
       "격투"
     ],
     "releaseRepository": "ievy3/ievy3.github.io",
-    "stage": 5,
-    "updated": "2026-11-29",
+    "stage": 6,
+    "updated": "2026-12-17",
     "verification": [
-      "PPSSPP",
-      "PSP 실기"
+      "PPSSPP"
     ]
   },
   {
