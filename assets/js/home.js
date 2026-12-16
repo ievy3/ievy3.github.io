@@ -33,6 +33,46 @@ const fallbackProjects = [
     "updated": ""
   },
   {
+    "title": "소울 이터: 배틀 레조넌스",
+    "href": "/projects/soul-eater-battle-resonance/",
+    "image": "/assets/images/soul-eater-battle-resonance/official-cover.webp",
+    "imageAlt": "ソウルイーター バトルレゾナンス 일본판 PSP 패키지",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "액션",
+    "subgenre": "격투",
+    "type": "한국어 패치",
+    "status": "public",
+    "statusLabel": "베타 공개",
+    "stage": 5,
+    "version": "v1.0.0",
+    "updated": "2026-12-17",
+    "download": "https://github.com/ievy3/ievy3.github.io/releases/download/souleater-v1.0.0/Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
+    "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/souleater-v1.0.0",
+    "releasePublishedAt": "2026-12-16T16:32:23Z",
+    "totalDownloads": 0,
+    "description": "「소울 이터」 원작의 2.5D 대전 격투",
+    "keywords": [
+      "소울 이터",
+      "소울이터",
+      "soul eater",
+      "battle resonance",
+      "ソウルイーター",
+      "반다이남코",
+      "psp",
+      "격투"
+    ],
+    "verification": [
+      "PPSSPP",
+      "PSP 실기"
+    ],
+    "latestWorklog": {
+      "date": "2026-11-29",
+      "title": "실기 확인과 배포 후보",
+      "href": "/projects/soul-eater-battle-resonance/updates/2026-11-29.html"
+    }
+  },
+  {
     "title": "마크로스 에이스 프론티어",
     "href": "/projects/macross-ace-frontier/",
     "image": "/assets/images/macross-ace-frontier/2026-12-16-title-ko.webp",
@@ -88,7 +128,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.4/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.4.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/solfege-v1.0.4",
     "releasePublishedAt": "2026-12-10T09:39:57Z",
-    "totalDownloads": 233,
+    "totalDownloads": 236,
     "description": "어드벤처와 연주 파트로 이뤄진 음악 어드벤처",
     "keywords": [
       "솔페쥬",
@@ -363,7 +403,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/samuraievo-v1.0.0/SamuraiEvolutionOukokuGeist_KrPatcher_v1.0.2.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/samuraievo-v1.0.0",
     "releasePublishedAt": "2026-11-29T05:27:52Z",
-    "totalDownloads": 291,
+    "totalDownloads": 292,
     "description": "「엑스」를 무기 삼아 앵국을 모험하는 에닉스의 GBA RPG",
     "keywords": [
       "사무라이 에볼루션",
@@ -461,43 +501,6 @@ const fallbackProjects = [
       "date": "2026-11-29",
       "title": "필살기 그림과 화면 결함 수정",
       "href": "/projects/hack-link/updates/2026-11-29.html"
-    }
-  },
-  {
-    "title": "소울 이터: 배틀 레조넌스",
-    "href": "/projects/soul-eater-battle-resonance/",
-    "image": "/assets/images/soul-eater-battle-resonance/official-cover.webp",
-    "imageAlt": "ソウルイーター バトルレゾナンス 일본판 PSP 패키지",
-    "imageFit": "cover",
-    "platform": "PSP",
-    "genre": "액션",
-    "subgenre": "격투",
-    "type": "한국어 패치",
-    "status": "development",
-    "statusLabel": "작업 중",
-    "stage": 5,
-    "version": "첫 공개 전",
-    "updated": "2026-11-29",
-    "totalDownloads": 0,
-    "description": "「소울 이터」 원작의 2.5D 대전 격투",
-    "keywords": [
-      "소울 이터",
-      "소울이터",
-      "soul eater",
-      "battle resonance",
-      "ソウルイーター",
-      "반다이남코",
-      "psp",
-      "격투"
-    ],
-    "verification": [
-      "PPSSPP",
-      "PSP 실기"
-    ],
-    "latestWorklog": {
-      "date": "2026-11-29",
-      "title": "실기 확인과 배포 후보",
-      "href": "/projects/soul-eater-battle-resonance/updates/2026-11-29.html"
     }
   },
   {
@@ -836,7 +839,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/dunamis15-v1.0.1/Noctil_Patchworks_Offline_DUNAMIS15_KO_v1.0.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/dunamis15-v1.0.1",
     "releasePublishedAt": "2026-11-17T11:54:02Z",
-    "totalDownloads": 333,
+    "totalDownloads": 334,
     "description": "5pb의 서스펜스 어드벤처 노벨",
     "keywords": [
       "듀나미스 15",
@@ -915,7 +918,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/viorate-v1.0.1/Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/viorate-v1.0.1",
     "releasePublishedAt": "2026-11-16T15:25:03Z",
-    "totalDownloads": 594,
+    "totalDownloads": 595,
     "description": "연금술사 비오라트가 채집·조합·전투로 모험하는 PSP용 아틀리에 시리즈 RPG",
     "keywords": [
       "비오라트의 아틀리에",
@@ -958,7 +961,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/judie-v1.0.0/Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/judie-v1.0.0",
     "releasePublishedAt": "2026-11-15T12:11:37Z",
-    "totalDownloads": 419,
+    "totalDownloads": 422,
     "description": "연금술사 유디트의 채집·조합·전투 모험을 그린 PSP용 아틀리에 시리즈 RPG",
     "keywords": [
       "유디의 아틀리에",
@@ -1041,7 +1044,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/tomato-v1.0.0/TomatoAdventure_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/tomato-v1.0.0",
     "releasePublishedAt": "2026-11-10T12:10:58Z",
-    "totalDownloads": 300,
+    "totalDownloads": 302,
     "description": "토마토 왕국을 노리는 악당에 맞서는 GBA용 RPG",
     "keywords": [
       "토마토 어드벤처",
@@ -1202,7 +1205,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/houshin-v0.9.0/MagicalHoushin_KrPatcher_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/houshin-v0.9.0",
     "releasePublishedAt": "2026-11-01T15:26:38Z",
-    "totalDownloads": 560,
+    "totalDownloads": 561,
     "description": "『봉신연의』를 바탕으로 한 코에이의 GBA 롤플레잉 게임",
     "keywords": [
       "매지컬 봉신",
@@ -1241,7 +1244,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningark-v0.9.0/Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shiningark-v0.9.0",
     "releasePublishedAt": "2026-11-01T05:39:03Z",
-    "totalDownloads": 830,
+    "totalDownloads": 831,
     "description": "세가 『샤이닝』 시리즈의 PSP 롤플레잉 게임",
     "keywords": [
       "샤이닝 아크",
@@ -1280,7 +1283,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/shiningblade-v0.9.2/Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/shiningblade-v0.9.2",
     "releasePublishedAt": "2026-12-08T12:30:23Z",
-    "totalDownloads": 1070,
+    "totalDownloads": 1072,
     "description": "세가 『샤이닝』 시리즈의 PSP 시뮬레이션 RPG",
     "keywords": [
       "샤이닝 블레이드",
@@ -1488,7 +1491,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/kh-v1.0.1/KlonoaHeroes_KO_v1.0.1.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/kh-v1.0.1",
     "releasePublishedAt": "2026-10-17T00:25:56Z",
-    "totalDownloads": 680,
+    "totalDownloads": 681,
     "description": "『바람의 크로노아』 시리즈의 캐릭터들이 등장하는 남코의 GBA 액션 RPG",
     "keywords": [
       "크로노아 히어로즈",
@@ -1880,7 +1883,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/GOC6-v0.9.0/Noctil_Patchworks_Offline_GOC6_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/GOC6-v0.9.0",
     "releasePublishedAt": "2026-10-03T07:45:14Z",
-    "totalDownloads": 740,
+    "totalDownloads": 741,
     "description": "대륙 제패를 목표로 내정·부대 운용·전투를 병행하는 판타지 전략 RPG",
     "keywords": [
       "제네레이션 오브 카오스 6",
@@ -1918,7 +1921,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/SuikodenTHT-v0.9.0/Noctil_Patchworks_Offline_SuikodenTHT_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/SuikodenTHT-v0.9.0",
     "releasePublishedAt": "2026-10-03T07:27:19Z",
-    "totalDownloads": 976,
+    "totalDownloads": 978,
     "description": "요구하는 것은 질서인가, 자유인가. 시간을 넘어 방어되는 새로운 백만 세계의 이야기.",
     "keywords": [
       "환상수호전 이어지는 백 년의 시간",
@@ -1994,7 +1997,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/ievy3.github.io/releases/download/SN5-v0.9.0/Noctil_Patchworks_Offline_SN5_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/SN5-v0.9.0",
     "releasePublishedAt": "2026-10-01T15:02:39Z",
-    "totalDownloads": 1334,
+    "totalDownloads": 1335,
     "description": "소환술과 파트너 시스템을 중심으로 전개되는 판타지 전략 RPG",
     "keywords": [
       "서몬 나이트 5",
