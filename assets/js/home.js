@@ -33,6 +33,44 @@ const fallbackProjects = [
     "updated": ""
   },
   {
+    "title": "마크로스 에이스 프론티어",
+    "href": "/projects/macross-ace-frontier/",
+    "image": "/assets/images/macross-ace-frontier/2026-12-16-title-ko.webp",
+    "imageAlt": "마크로스 에이스 프론티어 한글 타이틀 화면",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "액션",
+    "subgenre": "메카",
+    "type": "한국어 패치",
+    "status": "public",
+    "statusLabel": "베타 공개",
+    "stage": 6,
+    "version": "v1.0.0",
+    "updated": "2026-12-16",
+    "download": "https://github.com/ievy3/ievy3.github.io/releases/download/macrossace-v1.0.0/Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
+    "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/macrossace-v1.0.0",
+    "releasePublishedAt": "2026-12-16T02:29:35Z",
+    "totalDownloads": 0,
+    "description": "「마크로스」 시리즈의 3D 비행 슈팅",
+    "keywords": [
+      "마크로스 에이스 프론티어",
+      "마크로스",
+      "macross ace frontier",
+      "マクロス",
+      "반다이남코",
+      "psp",
+      "메카"
+    ],
+    "verification": [
+      "PPSSPP"
+    ],
+    "latestWorklog": {
+      "date": "2026-12-16",
+      "title": "v1.0.0 첫 공개",
+      "href": "/projects/macross-ace-frontier/updates/2026-12-16.html"
+    }
+  },
+  {
     "title": "솔페쥬 ~Sweet harmony~",
     "href": "/projects/solfege-sweet-harmony/",
     "image": "/assets/images/solfege-sweet-harmony/2026-12-05-title-ko.webp",
@@ -423,41 +461,6 @@ const fallbackProjects = [
       "date": "2026-11-29",
       "title": "필살기 그림과 화면 결함 수정",
       "href": "/projects/hack-link/updates/2026-11-29.html"
-    }
-  },
-  {
-    "title": "마크로스 에이스 프론티어",
-    "href": "/projects/macross-ace-frontier/",
-    "image": "/assets/images/macross-ace-frontier/official-cover.webp",
-    "imageAlt": "マクロス エースフロンティア 일본판 PSP 패키지",
-    "imageFit": "cover",
-    "platform": "PSP",
-    "genre": "액션",
-    "subgenre": "메카",
-    "type": "한국어 패치",
-    "status": "development",
-    "statusLabel": "작업 중",
-    "stage": 5,
-    "version": "첫 공개 전",
-    "updated": "2026-11-29",
-    "totalDownloads": 0,
-    "description": "「마크로스」 시리즈의 3D 비행 슈팅",
-    "keywords": [
-      "마크로스 에이스 프론티어",
-      "마크로스",
-      "macross ace frontier",
-      "マクロス",
-      "반다이남코",
-      "psp",
-      "메카"
-    ],
-    "verification": [
-      "PPSSPP"
-    ],
-    "latestWorklog": {
-      "date": "2026-11-29",
-      "title": "화면 결함 수정과 배포 전 검사",
-      "href": "/projects/macross-ace-frontier/updates/2026-11-29.html"
     }
   },
   {
