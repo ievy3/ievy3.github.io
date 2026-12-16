@@ -208,14 +208,16 @@ if (listed.length) {
     .map(project => `- ${projectLink(project)} — 작업 중${project.stage ? ` · ${project.stage}단계 ${stageNames[project.stage - 1]}` : ""}`);
   const plannedList = (generatedIndex.projects || []).filter(project => project.status === "planned")
     .map(project => `- ${project.title} (${project.platform})`);
+  const fold = (label, items) => items.length
+    ? ["", "<details>", `<summary><b>${label}</b></summary>`, "", ...items, "", "</details>"]
+    : [];
   const readmeBlock = [
     `현재 공개 허브에서 관리하는 프로젝트는 **${listed.length}개**입니다(공개 ${publicList.length} · 작업 중 ${workingList.length}). 버전은 공개된 최신 배포본 기준입니다.`,
     "",
-    "### 공개",
-    "",
-    ...publicList,
-    ...(workingList.length ? ["", "### 작업 중", "", ...workingList] : []),
-    ...(plannedList.length ? ["", "### 작업 예정", "", ...plannedList] : [])
+    // 목록이 길어 GitHub에서 접었다 펼 수 있게 <details>로 감쌉니다(빈 줄이 있어야 안쪽 마크다운 목록이 그려집니다).
+    ...fold(`공개 ${publicList.length}개`, publicList),
+    ...fold(`작업 중 ${workingList.length}개`, workingList),
+    ...fold(`작업 예정 ${plannedList.length}개`, plannedList)
   ].join("\n");
   const readmePath = path.join(root, "README.md");
   const readme = await readFile(readmePath, "utf8").catch(() => "");

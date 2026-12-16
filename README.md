@@ -19,7 +19,9 @@
 <!-- BEGIN projects (scripts/build-site-files.mjs가 projects.generated.json으로 자동 갱신합니다) -->
 현재 공개 허브에서 관리하는 프로젝트는 **52개**입니다(공개 47 · 작업 중 5). 버전은 공개된 최신 배포본 기준입니다.
 
-### 공개
+
+<details>
+<summary><b>공개 47개</b></summary>
 
 - [마크로스 에이스 프론티어](https://ievy3.github.io/projects/macross-ace-frontier/) (PSP) — **v1.0.0** · 베타 공개
 - [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/projects/solfege-sweet-harmony/) (PSP) — **v1.0.4** · 베타 공개
@@ -69,7 +71,10 @@
 - [Sol Trigger](https://ievy3.github.io/projects/sol-trigger/) (PSP) — **v0.9.3** · 베타 공개
 - [Gungnir](https://ievy3.github.io/projects/gungnir/) (PSP) — **v0.9.0** · 베타 공개
 
-### 작업 중
+</details>
+
+<details>
+<summary><b>작업 중 5개</b></summary>
 
 - [소울 이터: 배틀 레조넌스](https://ievy3.github.io/projects/soul-eater-battle-resonance/) (PSP) — 작업 중 · 5단계 실행 검수
 - [컨셉션 II: 일곱 별의 인도와 마수의 미궁](https://ievy3.github.io/projects/conception-2/) (PS Vita) — 작업 중 · 5단계 실행 검수
@@ -77,10 +82,15 @@
 - [싸움대장 4 ~일년전쟁~](https://ievy3.github.io/projects/kenka-banchou-4/) (PSP) — 작업 중 · 4단계 화면 한글화
 - [싸움대장 5 ~사나이의 법칙~](https://ievy3.github.io/projects/kenka-banchou-5/) (PSP) — 작업 중 · 4단계 화면 한글화
 
-### 작업 예정
+</details>
+
+<details>
+<summary><b>작업 예정 2개</b></summary>
 
 - 일상 (우주인) (PSP)
 - 하트커넥트: 예지랜덤 (PSP)
+
+</details>
 <!-- END projects -->
 
 최신 다운로드 링크와 패치 이력, 적용 안내, 작업 기록은 각 프로젝트 페이지에서 확인할 수 있습니다.
