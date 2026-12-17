@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:57:06.258Z",
+  "generatedAt": "2026-12-17T21:59:55.579Z",
   "projects": [
     {
       "title": "일상 (우주인)",
@@ -45,13 +45,13 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/aselia-v1.0.0",
       "releaseName": "[PSP] 영원의 아세리아 -이 대지의 끝에서- (永遠のアセリア -この大地の果てで-) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-17T16:37:54Z",
       "updated": "2026-12-18",
       "publicBuilds": 1,
-      "totalDownloads": 1,
+      "totalDownloads": 2,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -63,7 +63,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
-          "downloadCount": 1
+          "downloadCount": 2
         }
       ],
       "description": "지도 위에서 부대를 편성하고 거점을 공략하는 판타지 전략 시뮬레이션 RPG",
@@ -232,13 +232,13 @@
       "version": "v1.0.4",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.4/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.4.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.4.zip",
-      "downloadCount": 149,
+      "downloadCount": 150,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/solfege-v1.0.4",
       "releaseName": "[PSP] 솔페쥬 -Sweet harmony- 한글 패치 v1.0.4",
       "releasePublishedAt": "2026-12-10T09:39:57Z",
       "updated": "2026-12-10",
       "publicBuilds": 3,
-      "totalDownloads": 237,
+      "totalDownloads": 238,
       "releaseHistory": [
         {
           "version": "v1.0.4",
@@ -250,7 +250,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/solfege-v1.0.4/Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.4.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.4.zip",
-          "downloadCount": 149
+          "downloadCount": 150
         },
         {
           "version": "v1.0.3",
@@ -1442,13 +1442,13 @@
       "version": "v1.0.1",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/viorate-v1.0.1/Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
-      "downloadCount": 370,
+      "downloadCount": 371,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/viorate-v1.0.1",
       "releaseName": "[PSP] 비오라트의 아틀리에 ～그람나트의 연금술사 2～ 한글 패치 v1.0.1",
       "releasePublishedAt": "2026-11-16T15:25:03Z",
       "updated": "2026-11-17",
       "publicBuilds": 2,
-      "totalDownloads": 597,
+      "totalDownloads": 598,
       "releaseHistory": [
         {
           "version": "v1.0.1",
@@ -1460,7 +1460,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/viorate-v1.0.1/Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
-          "downloadCount": 370
+          "downloadCount": 371
         },
         {
           "version": "v1.0.0",
@@ -1711,13 +1711,13 @@
       "version": "v0.9.1",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/macrosstf-v0.9.1/Noctil_Patchworks_Offline_Macross_Triangle_Frontier_KOR_v0.9.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Macross_Triangle_Frontier_KOR_v0.9.1.zip",
-      "downloadCount": 303,
+      "downloadCount": 304,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/macrosstf-v0.9.1",
       "releaseName": "[psp] 마크로스 트라이앵글 프론티어 한글 패치 v0.9.1",
       "releasePublishedAt": "2026-11-16T13:12:42Z",
       "updated": "2026-11-16",
       "publicBuilds": 2,
-      "totalDownloads": 680,
+      "totalDownloads": 681,
       "releaseHistory": [
         {
           "version": "v0.9.1",
@@ -1729,7 +1729,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/macrosstf-v0.9.1/Noctil_Patchworks_Offline_Macross_Triangle_Frontier_KOR_v0.9.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Macross_Triangle_Frontier_KOR_v0.9.1.zip",
-          "downloadCount": 303
+          "downloadCount": 304
         },
         {
           "version": "v0.9.0",
@@ -2472,13 +2472,13 @@
       "version": "v0.9.1",
       "download": "https://github.com/ievy3/ievy3.github.io/releases/download/orochi2-v0.9.1/Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
-      "downloadCount": 284,
+      "downloadCount": 285,
       "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/orochi2-v0.9.1",
       "releaseName": "[PSP] 무쌍 오로치 2 스페셜 한글 패치 v0.9.1",
       "releasePublishedAt": "2026-11-23T13:20:59Z",
       "updated": "2026-11-23",
       "publicBuilds": 2,
-      "totalDownloads": 1009,
+      "totalDownloads": 1010,
       "releaseHistory": [
         {
           "version": "v0.9.1",
@@ -2490,7 +2490,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/ievy3.github.io/releases/download/orochi2-v0.9.1/Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
-          "downloadCount": 284
+          "downloadCount": 285
         },
         {
           "version": "v0.9.0",
