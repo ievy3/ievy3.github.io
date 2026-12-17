@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:38:05.938Z",
+  "generatedAt": "2026-12-17T16:57:06.258Z",
   "projects": [
     {
       "title": "일상 (우주인)",
@@ -24,6 +24,70 @@
       "status": "planned",
       "statusLabel": "작업 예정",
       "updated": ""
+    },
+    {
+      "title": "영원의 아세리아 -이 대지의 끝에서-",
+      "href": "/projects/eien-no-aselia/",
+      "repository": null,
+      "repositoryUrl": null,
+      "issuesUrl": null,
+      "releaseRepository": "ievy3/ievy3.github.io",
+      "image": "/assets/images/eien-no-aselia/2026-12-18-title-ko.webp",
+      "imageAlt": "영원의 아세리아 한글 타이틀 화면",
+      "imageFit": "cover",
+      "platform": "PSP",
+      "genre": "SRPG",
+      "subgenre": "판타지",
+      "type": "한국어 패치",
+      "status": "public",
+      "statusLabel": "베타 공개",
+      "stage": 6,
+      "version": "v1.0.0",
+      "download": "https://github.com/ievy3/ievy3.github.io/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
+      "downloadAsset": "Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
+      "downloadCount": 1,
+      "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/aselia-v1.0.0",
+      "releaseName": "[PSP] 영원의 아세리아 -이 대지의 끝에서- (永遠のアセリア -この大地の果てで-) 한글 패치 v1.0.0",
+      "releasePublishedAt": "2026-12-17T16:37:54Z",
+      "updated": "2026-12-18",
+      "publicBuilds": 1,
+      "totalDownloads": 1,
+      "releaseHistory": [
+        {
+          "version": "v1.0.0",
+          "tag": "aselia-v1.0.0",
+          "releaseName": "[PSP] 영원의 아세리아 -이 대지의 끝에서- (永遠のアセリア -この大地の果てで-) 한글 패치 v1.0.0",
+          "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/aselia-v1.0.0",
+          "publishedAt": "2026-12-17T16:37:54Z",
+          "date": "2026-12-18",
+          "prerelease": true,
+          "download": "https://github.com/ievy3/ievy3.github.io/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
+          "downloadAsset": "Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
+          "downloadCount": 1
+        }
+      ],
+      "description": "지도 위에서 부대를 편성하고 거점을 공략하는 판타지 전략 시뮬레이션 RPG",
+      "keywords": [
+        "영원의 아세리아",
+        "아세리아",
+        "eien no aselia",
+        "aselia",
+        "永遠のアセリア",
+        "xuse",
+        "cyberfront",
+        "psp",
+        "srpg"
+      ],
+      "verification": [
+        "PPSSPP",
+        "PSP 실기"
+      ],
+      "latestWorklog": {
+        "date": "2026-12-18",
+        "title": "v1.0.0 첫 공개",
+        "href": "/projects/eien-no-aselia/updates/2026-12-18.html"
+      },
+      "latestReleaseTag": "aselia-v1.0.0"
     },
     {
       "title": "소울 이터: 배틀 레조넌스",

@@ -33,6 +33,47 @@ const fallbackProjects = [
     "updated": ""
   },
   {
+    "title": "영원의 아세리아 -이 대지의 끝에서-",
+    "href": "/projects/eien-no-aselia/",
+    "image": "/assets/images/eien-no-aselia/2026-12-18-title-ko.webp",
+    "imageAlt": "영원의 아세리아 한글 타이틀 화면",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "SRPG",
+    "subgenre": "판타지",
+    "type": "한국어 패치",
+    "status": "public",
+    "statusLabel": "베타 공개",
+    "stage": 6,
+    "version": "v1.0.0",
+    "updated": "2026-12-18",
+    "download": "https://github.com/ievy3/ievy3.github.io/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
+    "releaseUrl": "https://github.com/ievy3/ievy3.github.io/releases/tag/aselia-v1.0.0",
+    "releasePublishedAt": "2026-12-17T16:37:54Z",
+    "totalDownloads": 1,
+    "description": "지도 위에서 부대를 편성하고 거점을 공략하는 판타지 전략 시뮬레이션 RPG",
+    "keywords": [
+      "영원의 아세리아",
+      "아세리아",
+      "eien no aselia",
+      "aselia",
+      "永遠のアセリア",
+      "xuse",
+      "cyberfront",
+      "psp",
+      "srpg"
+    ],
+    "verification": [
+      "PPSSPP",
+      "PSP 실기"
+    ],
+    "latestWorklog": {
+      "date": "2026-12-18",
+      "title": "v1.0.0 첫 공개",
+      "href": "/projects/eien-no-aselia/updates/2026-12-18.html"
+    }
+  },
+  {
     "title": "소울 이터: 배틀 레조넌스",
     "href": "/projects/soul-eater-battle-resonance/",
     "image": "/assets/images/soul-eater-battle-resonance/2026-12-17-title-ko.webp",

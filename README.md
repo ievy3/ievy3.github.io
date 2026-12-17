@@ -17,12 +17,13 @@
 ## Projects
 
 <!-- BEGIN projects (scripts/build-site-files.mjs가 projects.generated.json으로 자동 갱신합니다) -->
-현재 공개 허브에서 관리하는 프로젝트는 **52개**입니다(공개 48 · 작업 중 4). 버전은 공개된 최신 배포본 기준입니다.
+현재 공개 허브에서 관리하는 프로젝트는 **53개**입니다(공개 49 · 작업 중 4). 버전은 공개된 최신 배포본 기준입니다.
 
 
 <details>
-<summary><b>공개 48개</b></summary>
+<summary><b>공개 49개</b></summary>
 
+- [영원의 아세리아 -이 대지의 끝에서-](https://ievy3.github.io/projects/eien-no-aselia/) (PSP) — **v1.0.0** · 베타 공개
 - [소울 이터: 배틀 레조넌스](https://ievy3.github.io/projects/soul-eater-battle-resonance/) (PSP) — **v1.0.0** · 베타 공개
 - [마크로스 에이스 프론티어](https://ievy3.github.io/projects/macross-ace-frontier/) (PSP) — **v1.0.0** · 베타 공개
 - [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/projects/solfege-sweet-harmony/) (PSP) — **v1.0.4** · 베타 공개
