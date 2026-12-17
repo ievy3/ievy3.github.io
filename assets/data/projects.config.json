@@ -1509,5 +1509,35 @@
     "verification": [
       "PPSSPP"
     ]
+  },
+  {
+    "slug": "eien-no-aselia",
+    "title": "영원의 아세리아 -이 대지의 끝에서-",
+    "platform": "PSP",
+    "genre": "SRPG",
+    "subgenre": "판타지",
+    "image": "/assets/images/eien-no-aselia/2026-12-18-title-ko.webp",
+    "imageAlt": "영원의 아세리아 한글 타이틀 화면",
+    "type": "한국어 패치",
+    "releasePrefix": "aselia-",
+    "description": "지도 위에서 부대를 편성하고 거점을 공략하는 판타지 전략 시뮬레이션 RPG",
+    "keywords": [
+      "영원의 아세리아",
+      "아세리아",
+      "eien no aselia",
+      "aselia",
+      "永遠のアセリア",
+      "xuse",
+      "cyberfront",
+      "psp",
+      "srpg"
+    ],
+    "releaseRepository": "ievy3/ievy3.github.io",
+    "stage": 6,
+    "updated": "2026-12-18",
+    "verification": [
+      "PPSSPP",
+      "PSP 실기"
+    ]
   }
 ]

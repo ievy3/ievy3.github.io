@@ -5,8 +5,16 @@
   <link href="https://ievy3.github.io/feed.xml" rel="self"/>
   <link href="https://ievy3.github.io/"/>
   <id>https://ievy3.github.io/</id>
-  <updated>2026-12-17T00:00:00+09:00</updated>
+  <updated>2026-12-18T00:00:00+09:00</updated>
   <author><name>Noctil</name></author>
+  <entry>
+    <title>[영원의 아세리아 -이 대지의 끝에서-] v1.0.0 첫 공개</title>
+    <link href="https://ievy3.github.io/projects/eien-no-aselia/updates/2026-12-18.html"/>
+    <id>https://ievy3.github.io/projects/eien-no-aselia/updates/2026-12-18.html</id>
+    <updated>2026-12-18T00:00:00+09:00</updated>
+    <category term="영원의 아세리아 -이 대지의 끝에서-"/>
+    <summary>영원의 아세리아 -이 대지의 끝에서- 한글 패치 v1.0.0을 프리릴리즈로 공개했습니다.</summary>
+  </entry>
   <entry>
     <title>[소울 이터: 배틀 레조넌스] v1.0.0 첫 공개</title>
     <link href="https://ievy3.github.io/projects/soul-eater-battle-resonance/updates/2026-12-17.html"/>
@@ -318,13 +326,5 @@
     <updated>2026-11-28T00:00:00+09:00</updated>
     <category term="학생회의 일존 Lv.2 포터블"/>
     <summary>번역에서 빠진 선택지를 찾아 넣고, 선택지가 뜨지 않고 멈추던 문제를 고쳤습니다.</summary>
-  </entry>
-  <entry>
-    <title>[솔페쥬 ~Sweet harmony~] 화면 결함 수정</title>
-    <link href="https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-28.html"/>
-    <id>https://ievy3.github.io/projects/solfege-sweet-harmony/updates/2026-11-28.html</id>
-    <updated>2026-11-28T00:00:00+09:00</updated>
-    <category term="솔페쥬 ~Sweet harmony~"/>
-    <summary>첫 화면 확인에서 나온 결함을 고쳤습니다. 프롤로그 건너뛰기에서 멈추던 문제도 해결했습니다.</summary>
   </entry>
 </feed>
