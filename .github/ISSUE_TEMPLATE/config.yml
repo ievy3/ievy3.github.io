@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: 패치 요청 · 오류 제보
+    url: https://github.com/ievy3/korean_patches/issues/new/choose
+    about: 한국어 패치 요청과 오류 제보는 korean_patches 저장소에서 받습니다.
   - name: 패치 적용 가이드
     url: https://ievy3.github.io/korean_patches/guide/
     about: 적용 방법과 자주 묻는 질문을 먼저 확인해 주세요.
