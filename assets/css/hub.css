@@ -38,29 +38,14 @@ svg use{pointer-events:none}
 .eyebrow{margin:0 0 10px;color:var(--gold);font:800 12px/1.2 var(--sans);letter-spacing:.18em}
 
 /* 첫 화면 */
-.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:44px 0 56px}
-.hero h1{margin:0;font:700 clamp(38px,6.2vw,68px)/1.12 var(--serif);letter-spacing:-.02em;word-break:keep-all}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.lead{margin:20px 0 0;color:var(--muted);font-size:clamp(15px,1.6vw,17px);max-width:560px;word-break:keep-all}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;transition:transform .2s,box-shadow .2s,background .2s}
-.btn-dark{background:var(--tile);color:var(--gold-soft);box-shadow:0 10px 24px -12px rgba(11,12,16,.6)}
-.btn-dark:hover{transform:translateY(-2px);box-shadow:0 14px 28px -12px rgba(11,12,16,.7)}
-.btn-line{border:1px solid var(--line-strong);background:rgba(255,253,248,.6)}
-.btn-line:hover{background:var(--card)}
-.hero-stats{display:flex;flex-wrap:wrap;gap:0;margin:36px 0 0;padding:0}
+.hero{padding:56px 0 24px}
+.hero h1{margin:0;font:700 clamp(40px,6vw,60px)/1.1 var(--serif);letter-spacing:-.01em}
+.lead{margin:14px 0 0;color:var(--muted);font-size:clamp(15px,1.6vw,17px);word-break:keep-all}
+.hero-stats{display:flex;flex-wrap:wrap;margin:28px 0 0;padding:0}
 .hero-stats div{padding:0 22px;border-left:1px solid var(--line-strong)}
 .hero-stats div:first-child{padding-left:0;border-left:0}
 .hero-stats dt{color:var(--faint);font-size:12.5px;font-weight:500}
-.hero-stats dd{margin:2px 0 0;font:700 26px/1.2 var(--serif);font-variant-numeric:tabular-nums}
-
-.hero-art{position:relative;display:grid;place-items:center;aspect-ratio:1;max-width:340px;justify-self:center;width:100%}
-.hero-ring{position:absolute;inset:4%;border-radius:50%;
-  background:radial-gradient(circle,rgba(217,184,116,.35),rgba(217,184,116,0) 62%);}
-.hero-ring::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(169,132,58,.35);animation:spin 60s linear infinite}
-.hero-logo{position:relative;width:62%;height:62%;filter:drop-shadow(0 26px 40px rgba(11,12,16,.35));animation:float 7s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-8px)}}
-@keyframes spin{to{transform:rotate(360deg)}}
+.hero-stats dd{margin:2px 0 0;font:700 24px/1.2 var(--serif);font-variant-numeric:tabular-nums}
 
 /* 구역 */
 .block{padding-top:40px;scroll-margin-top:16px}
@@ -127,21 +112,19 @@ svg use{pointer-events:none}
 .reveal.is-in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none;transition:none}
-  .hero-logo,.hero-ring::after,.repo-skeleton{animation:none}
+  .repo-skeleton{animation:none}
   html{scroll-behavior:auto}
 }
 
 @media (max-width:860px){
-  .hero{grid-template-columns:1fr;gap:8px;padding-top:24px}
-  .hero-art{order:-1;max-width:200px;justify-self:start;margin-left:-14px}
+  .hero{padding-top:32px}
   .feature{grid-template-columns:1fr;padding:22px}
   .latest-list{grid-template-columns:1fr}
 }
 @media (max-width:560px){
   .hub-header,.hub-main,.hub-footer{padding-left:16px;padding-right:16px}
   .hub-header nav a{padding:6px 9px;font-size:13px}
-  .wide-only{display:none}
   .hero-stats div{padding:0 14px}
-  .hero-stats dd{font-size:22px}
+  .hero-stats dd{font-size:21px}
   .repo-grid{grid-template-columns:1fr}
 }
