@@ -103,6 +103,34 @@
     reveals.forEach(function (n) { n.classList.add('is-in'); });
   }
 
+  // 누적 다운로드 = 한국어 패치(ievy3.github.io 릴리스) + 다른 공개 저장소의 릴리스 다운로드.
+  // 둘 다 받아 온 뒤 한 번에 표시합니다. 다른 저장소 값은 GitHub API 호출 제한 때문에 1시간 동안 브라우저에 저장해 둡니다.
+  var downloads = { patches: null, repos: null };
+  function showDownloads() {
+    if (downloads.patches == null || downloads.repos == null) return;
+    countUp($('stat-downloads'), downloads.patches + downloads.repos);
+  }
+  function fetchReleaseDownloads(names) {
+    var key = 'ievy3-repo-downloads', now = Date.now();
+    try {
+      var cached = JSON.parse(localStorage.getItem(key) || 'null');
+      if (cached && now - cached.at < 3600e3 && cached.names === names.join(',')) return Promise.resolve(cached.total);
+    } catch (e) {}
+    return Promise.all(names.map(function (name) {
+      return fetch('https://api.github.com/repos/' + USER + '/' + name + '/releases?per_page=100', { headers: { Accept: 'application/vnd.github+json' } })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (rels) {
+          return rels.reduce(function (sum, rel) {
+            return sum + (rel.assets || []).reduce(function (s, a) { return s + (Number(a.download_count) || 0); }, 0);
+          }, 0);
+        });
+    })).then(function (counts) {
+      var total = counts.reduce(function (s, n) { return s + n; }, 0);
+      try { localStorage.setItem(key, JSON.stringify({ at: now, names: names.join(','), total: total })); } catch (e) {}
+      return total;
+    });
+  }
+
   // 패치 아카이브 요약
   fetch('/korean_patches/assets/data/projects.generated.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -110,7 +138,8 @@
       var list = (data.projects || []).filter(function (p) { return p.status !== 'planned' && p.href; });
       var pub = list.filter(function (p) { return p.status === 'public'; });
       countUp($('stat-patches'), pub.length);
-      countUp($('stat-downloads'), pub.reduce(function (s, p) { return s + (Number(p.totalDownloads) || 0); }, 0));
+      downloads.patches = pub.reduce(function (s, p) { return s + (Number(p.totalDownloads) || 0); }, 0);
+      showDownloads();
 
       var platforms = {};
       pub.forEach(function (p) { platforms[p.platform] = (platforms[p.platform] || 0) + 1; });
@@ -140,7 +169,7 @@
         a.appendChild(m); li.appendChild(a); ul.appendChild(li);
       });
     })
-    .catch(function () {});
+    .catch(function () { downloads.patches = 0; showDownloads(); });
 
   // GitHub 공개 저장소
   var grid = $('repo-grid');
@@ -152,6 +181,10 @@
     .then(function (repos) {
       countUp($('stat-repos'), repos.filter(function (r) { return !r.fork && !r.archived; }).length);
       repos = repos.filter(function (r) { return !r.fork && !r.archived && HIDDEN.indexOf(r.name) < 0; });
+      // ievy3.github.io 릴리스는 위 패치 합계에 이미 들어 있으므로 나머지 저장소만 더합니다.
+      fetchReleaseDownloads(repos.map(function (r) { return r.name; }))
+        .then(function (n) { downloads.repos = n; showDownloads(); })
+        .catch(function () { downloads.repos = 0; showDownloads(); });
       var rank = function (r) { var i = PINNED.indexOf(r.name); return i < 0 ? PINNED.length : i; };
       repos = repos.map(function (r, i) { return { r: r, i: i }; })
         .sort(function (a, b) { return rank(a.r) - rank(b.r) || a.i - b.i; })
