@@ -3,7 +3,7 @@
   'use strict';
   var projectMatch = location.pathname.match(/^\/projects\/([^/]+)(?:\/|$)/);
   var projectBase = projectMatch ? '/projects/' + projectMatch[1] + '/' : '';
-  var isHome = location.pathname === '/' || location.pathname === '/index.html';
+  var isHome = location.pathname === '/patches/' || location.pathname === '/patches/index.html';
 
   var shapes = {
     home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/>',
@@ -52,11 +52,11 @@
   nav.className = 'np-dock-nav';
   nav.id = 'np-dock-nav';
   nav.setAttribute('aria-label', '페이지 바로가기');
-  dockItem(nav,'home','홈','/');
-  var latestLink = dockItem(nav,'star','최신 패치','/#patches');
+  dockItem(nav,'home','홈','/patches/');
+  var latestLink = dockItem(nav,'star','최신 패치','/patches/#patches');
   latestLink.classList.add('np-dock-featured');
-  dockItem(nav,'game','패치 목록','/#patches');
-  var downloadLink = dockItem(nav,'download','다운로드','/#patches');
+  dockItem(nav,'game','패치 목록','/patches/#patches');
+  var downloadLink = dockItem(nav,'download','다운로드','/patches/#patches');
   downloadLink.hidden = true;
   var reportLink = dockItem(nav,'report','오류 제보',
     projectBase ? projectBase + '#support' : 'https://github.com/ievy3/ievy3.github.io/issues/new');

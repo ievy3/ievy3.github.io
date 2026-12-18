@@ -4,7 +4,7 @@
 
 ## Public Hub
 
-이 저장소와 [Noctil Patchworks](https://ievy3.github.io/) 사이트를 모든 공개 프로젝트의 단일 진입점으로 사용합니다.
+이 저장소와 [Noctil Patchworks](https://ievy3.github.io/patches/) 사이트를 모든 공개 프로젝트의 단일 진입점으로 사용합니다.
 
 - 프로젝트 소개와 진행 현황
 - 날짜별 작업일지

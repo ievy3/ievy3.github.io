@@ -179,7 +179,7 @@ const listed = (generatedIndex.projects || []).filter(project => project.status 
 if (listed.length) {
   const platformCounts = listed.reduce((map, project) => map.set(project.platform, (map.get(project.platform) || 0) + 1), new Map());
   const platformLabel = [...platformCounts.keys()].sort((a, b) => platformCounts.get(b) - platformCounts.get(a)).join(" · ");
-  const home = pages.find(page => page.rel === "index.html");
+  const home = pages.find(page => page.rel === "patches/index.html");
   if (home) {
     let html = home.html
       .replace(/(<span id="hero-summary"[^>]*>)[^<]*(<\/span>)/, `$1${listed.length} Projects · ${platformLabel}$2`)
@@ -275,7 +275,7 @@ const feed = `<?xml version="1.0" encoding="UTF-8"?>
   <title>${siteName} 작업일지</title>
   <subtitle>비공식 한국어 게임 번역 패치 작업일지</subtitle>
   <link href="${siteUrl}/feed.xml" rel="self"/>
-  <link href="${siteUrl}/"/>
+  <link href="${siteUrl}/patches/"/>
   <id>${siteUrl}/</id>
   <updated>${feedUpdated}T00:00:00+09:00</updated>
   <author><name>Noctil</name></author>
