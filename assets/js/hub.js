@@ -1,7 +1,8 @@
 // ievy3 첫 화면: 패치 아카이브 요약(사이트 데이터)과 GitHub 공개 저장소 목록(GitHub API)을 그립니다.
 (function () {
   var USER = 'ievy3';
-  var ARCHIVE_REPO = 'ievy3.github.io';
+  // 이 저장소(허브)와 패치 아카이브 저장소는 위쪽 대표 카드로 따로 보여 주므로 목록에서 뺍니다.
+  var HIDDEN = ['ievy3.github.io', 'korean_patches'];
 
   function el(tag, cls, text) {
     var node = document.createElement(tag);
@@ -18,7 +19,7 @@
   }
 
   // 패치 아카이브 요약
-  fetch('/assets/data/projects.generated.json', { cache: 'no-cache' })
+  fetch('/korean_patches/assets/data/projects.generated.json', { cache: 'no-cache' })
     .then(function (r) { return r.json(); })
     .then(function (data) {
       var list = (data.projects || []).filter(function (p) { return p.status !== 'planned' && p.href; });
@@ -56,7 +57,7 @@
   fetch('https://api.github.com/users/' + USER + '/repos?per_page=100&sort=pushed', { headers: { Accept: 'application/vnd.github+json' } })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (repos) {
-      repos = repos.filter(function (r) { return !r.fork && !r.archived && r.name !== ARCHIVE_REPO; });
+      repos = repos.filter(function (r) { return !r.fork && !r.archived && HIDDEN.indexOf(r.name) < 0; });
       grid.textContent = '';
       if (!repos.length) {
         grid.appendChild(el('p', 'repo-note', '공개 저장소가 아직 없습니다.'));

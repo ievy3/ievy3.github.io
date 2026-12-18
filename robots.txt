@@ -18,3 +18,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ievy3.github.io/sitemap.xml
+Sitemap: https://ievy3.github.io/korean_patches/sitemap.xml
