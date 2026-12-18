@@ -17,6 +17,59 @@
     return node;
   }
   function $(id) { return document.getElementById(id); }
+
+  // 한국어/영어 전환. 우측 상단 버튼으로 고르고, 고른 언어는 이 브라우저에 기억합니다.
+  // 처음 방문이면 브라우저 언어가 한국어일 때 한국어, 아니면 영어로 보여 줍니다(?lang=en 으로도 지정 가능).
+  var TEXT = {
+    ko: {
+      title: 'NP · Projects', home: 'NP 홈', menu: '주요 메뉴', toTop: '맨 위로', platforms: '지원 기종',
+      navProjects: '프로젝트', navRepos: '저장소',
+      lead: '게임 한국어 패치와 관련 도구를 만들어 공개합니다.',
+      statPatches: '공개 한국어 패치', statDownloads: '누적 다운로드', statRepos: '공개 저장소',
+      featuredTitle: '대표 프로젝트',
+      featureDesc: '잊힌 게임을 다시 읽을 수 있게. 비공식 한국어 게임 번역 패치와 제작 기록을 공개하는 아카이브입니다.',
+      featureCta: '패치 아카이브 열기', recent: '최근 공개',
+      reposTitle: 'GitHub 저장소', viewAll: '전체 보기', loading: '저장소 목록을 불러오는 중…',
+      updated: '업데이트', empty: '공개 저장소가 아직 없습니다.', failed: '저장소 목록을 불러오지 못했습니다. ', onGithub: 'GitHub에서 보기 ↗',
+      toggle: 'EN', toggleLabel: 'Switch to English', toggleLang: 'en'
+    },
+    en: {
+      title: 'NP · Projects', home: 'NP home', menu: 'Main menu', toTop: 'Back to top', platforms: 'Platforms',
+      navProjects: 'Projects', navRepos: 'Repositories',
+      lead: 'I make and publish Korean game translation patches and related tools.',
+      statPatches: 'Korean patches', statDownloads: 'Total downloads', statRepos: 'Public repositories',
+      featuredTitle: 'Featured project',
+      featureDesc: 'An archive of unofficial Korean translation patches for games, along with notes on how each one was made.',
+      featureCta: 'Open the patch archive', recent: 'Recent releases',
+      reposTitle: 'GitHub repositories', viewAll: 'View all', loading: 'Loading repositories…',
+      updated: 'Updated', empty: 'No public repositories yet.', failed: 'Could not load the repository list. ', onGithub: 'View on GitHub ↗',
+      toggle: '한국어', toggleLabel: '한국어로 보기', toggleLang: 'ko'
+    }
+  };
+  function pickLang() {
+    var q = (location.search.match(/[?&]lang=(ko|en)\b/) || [])[1];
+    if (q) return q;
+    try { var saved = localStorage.getItem('ievy3-lang'); if (saved === 'ko' || saved === 'en') return saved; } catch (e) {}
+    return /^ko\b/i.test(navigator.language || '') ? 'ko' : 'en';
+  }
+  var lang = pickLang();
+  function t(key) { return TEXT[lang][key]; }
+  function applyLang() {
+    document.documentElement.lang = lang;
+    document.title = t('title');
+    document.querySelectorAll('[data-i18n]').forEach(function (n) { n.textContent = t(n.getAttribute('data-i18n')); });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function (n) { n.setAttribute('aria-label', t(n.getAttribute('data-i18n-aria'))); });
+    var btn = $('lang-toggle');
+    if (btn) { btn.textContent = t('toggle'); btn.setAttribute('aria-label', t('toggleLabel')); btn.lang = t('toggleLang'); }
+    document.querySelectorAll('[data-updated]').forEach(function (n) { n.textContent = t('updated') + ' ' + n.getAttribute('data-updated'); });
+  }
+  applyLang();
+  $('lang-toggle').addEventListener('click', function () {
+    lang = lang === 'ko' ? 'en' : 'ko';
+    try { localStorage.setItem('ievy3-lang', lang); } catch (e) {}
+    applyLang();
+  });
+
   var num = new Intl.NumberFormat('ko-KR');
 
   // 사이트 다른 곳과 같이 한국 시간 기준으로 날짜를 표시합니다.
@@ -104,7 +157,7 @@
         .sort(function (a, b) { return rank(a.r) - rank(b.r) || a.i - b.i; })
         .map(function (x) { return x.r; });
       grid.textContent = '';
-      if (!repos.length) { grid.appendChild(el('p', 'repo-note', '공개 저장소가 아직 없습니다.')); return; }
+      if (!repos.length) { grid.appendChild(el('p', 'repo-note', t('empty'))); return; }
       repos.forEach(function (r) {
         var a = el('a', 'repo-card'); a.href = r.homepage || r.html_url; a.target = '_blank'; a.rel = 'noopener';
         var top = el('div', 'repo-top');
@@ -123,7 +176,7 @@
           lang.appendChild(dot); lang.appendChild(document.createTextNode(r.language)); meta.appendChild(lang);
         }
         if (r.stargazers_count) meta.appendChild(el('span', '', '★ ' + num.format(r.stargazers_count)));
-        meta.appendChild(el('span', '', '업데이트 ' + fmtDate(r.pushed_at)));
+        var up = el('span', '', t('updated') + ' ' + fmtDate(r.pushed_at)); up.setAttribute('data-updated', fmtDate(r.pushed_at)); meta.appendChild(up);
         a.appendChild(meta);
         grid.appendChild(a);
       });
@@ -131,8 +184,8 @@
     .catch(function () {
       grid.textContent = '';
       var p = el('p', 'repo-note');
-      p.appendChild(document.createTextNode('저장소 목록을 불러오지 못했습니다. '));
-      var a = el('a', '', 'GitHub에서 보기 ↗'); a.href = 'https://github.com/' + USER + '?tab=repositories'; a.target = '_blank'; a.rel = 'noopener';
+      p.appendChild(document.createTextNode(t('failed')));
+      var a = el('a', '', t('onGithub')); a.href = 'https://github.com/' + USER + '?tab=repositories'; a.target = '_blank'; a.rel = 'noopener';
       p.appendChild(a); grid.appendChild(p);
     });
 })();
