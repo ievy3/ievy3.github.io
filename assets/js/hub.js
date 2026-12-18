@@ -17,6 +17,8 @@
     return node;
   }
   function $(id) { return document.getElementById(id); }
+  // 언어를 바꿀 때 다시 번역되도록 data-i18n을 단 요소를 만듭니다.
+  function i18nEl(tag, cls, key) { var n = el(tag, cls, TEXT[lang][key]); n.setAttribute('data-i18n', key); return n; }
 
   // 한국어/영어 전환. 우측 상단 버튼으로 고르고, 고른 언어는 이 브라우저에 기억합니다.
   // 처음 방문이면 브라우저 언어가 한국어일 때 한국어, 아니면 영어로 보여 줍니다(?lang=en 으로도 지정 가능).
@@ -67,6 +69,11 @@
   $('lang-toggle').addEventListener('click', function () {
     lang = lang === 'ko' ? 'en' : 'ko';
     try { localStorage.setItem('ievy3-lang', lang); } catch (e) {}
+    // 주소의 ?lang= 이 방금 고른 언어를 덮어쓰지 않도록 지웁니다.
+    if (/[?&]lang=/.test(location.search) && history.replaceState) {
+      var q = location.search.replace(/([?&])lang=[^&]*&?/, '$1').replace(/[?&]$/, '');
+      history.replaceState(null, '', location.pathname + q + location.hash);
+    }
     applyLang();
   });
 
@@ -110,12 +117,15 @@
     if (downloads.patches == null || downloads.repos == null) return;
     countUp($('stat-downloads'), downloads.patches + downloads.repos);
   }
+  var CACHE_KEY = 'ievy3-repo-downloads';
+  function readCache() {
+    try { return JSON.parse(localStorage.getItem(CACHE_KEY) || 'null'); } catch (e) { return null; }
+  }
   function fetchReleaseDownloads(names) {
-    var key = 'ievy3-repo-downloads', now = Date.now();
-    try {
-      var cached = JSON.parse(localStorage.getItem(key) || 'null');
-      if (cached && now - cached.at < 3600e3 && cached.names === names.join(',')) return Promise.resolve(cached.total);
-    } catch (e) {}
+    var key = names.slice().sort().join(','), now = Date.now(), cached = readCache();
+    if (cached && cached.names === key && now - cached.at < 3600e3) return Promise.resolve(cached.total);
+    var allOk = true;
+    // 저장소 하나가 실패해도(호출 제한 등) 나머지 합계는 살립니다. 모두 성공했을 때만 저장합니다.
     return Promise.all(names.map(function (name) {
       return fetch('https://api.github.com/repos/' + USER + '/' + name + '/releases?per_page=100', { headers: { Accept: 'application/vnd.github+json' } })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -123,10 +133,12 @@
           return rels.reduce(function (sum, rel) {
             return sum + (rel.assets || []).reduce(function (s, a) { return s + (Number(a.download_count) || 0); }, 0);
           }, 0);
-        });
+        })
+        .catch(function () { allOk = false; return 0; });
     })).then(function (counts) {
       var total = counts.reduce(function (s, n) { return s + n; }, 0);
-      try { localStorage.setItem(key, JSON.stringify({ at: now, names: names.join(','), total: total })); } catch (e) {}
+      if (!allOk && cached && cached.total > total) return cached.total; // 일부 실패면 예전 값이 더 정확합니다.
+      if (allOk) { try { localStorage.setItem(CACHE_KEY, JSON.stringify({ at: now, names: key, total: total })); } catch (e) {} }
       return total;
     });
   }
@@ -169,7 +181,7 @@
         a.appendChild(m); li.appendChild(a); ul.appendChild(li);
       });
     })
-    .catch(function () { downloads.patches = 0; showDownloads(); });
+    .catch(function () {}); // 패치 데이터가 없으면 누적 다운로드는 '—'로 둡니다(일부 합계만 보여 주지 않음).
 
   // GitHub 공개 저장소
   var grid = $('repo-grid');
@@ -190,7 +202,7 @@
         .sort(function (a, b) { return rank(a.r) - rank(b.r) || a.i - b.i; })
         .map(function (x) { return x.r; });
       grid.textContent = '';
-      if (!repos.length) { grid.appendChild(el('p', 'repo-note', t('empty'))); return; }
+      if (!repos.length) { grid.appendChild(i18nEl('p', 'repo-note', 'empty')); return; }
       repos.forEach(function (r) {
         var a = el('a', 'repo-card'); a.href = r.homepage || r.html_url; a.target = '_blank'; a.rel = 'noopener';
         var top = el('div', 'repo-top');
@@ -216,11 +228,12 @@
     })
     .catch(function () {
       // 저장소 목록을 못 받으면(예: GitHub API 호출 제한) 누적 다운로드는 패치 합계만 보여 줍니다.
-      if (downloads.repos == null) { downloads.repos = 0; showDownloads(); }
+      // 저장해 둔 다른 저장소 합계가 있으면 그것을 씁니다.
+      if (downloads.repos == null) { var c = readCache(); downloads.repos = c ? c.total : 0; showDownloads(); }
       grid.textContent = '';
       var p = el('p', 'repo-note');
-      p.appendChild(document.createTextNode(t('failed')));
-      var a = el('a', '', t('onGithub')); a.href = 'https://github.com/' + USER + '?tab=repositories'; a.target = '_blank'; a.rel = 'noopener';
+      p.appendChild(i18nEl('span', '', 'failed'));
+      var a = i18nEl('a', '', 'onGithub'); a.href = 'https://github.com/' + USER + '?tab=repositories'; a.target = '_blank'; a.rel = 'noopener';
       p.appendChild(a); grid.appendChild(p);
     });
 })();

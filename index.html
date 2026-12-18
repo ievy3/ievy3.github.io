@@ -20,6 +20,7 @@
   <meta property="og:image" content="https://ievy3.github.io/korean_patches/assets/images/genso-suikoden-100-years/2026-10-03-title.webp">
   <meta name="twitter:card" content="summary_large_image">
   <script>
+    document.documentElement.classList.add('js');
     // 예전 대문 주소(ievy3.github.io/#patches 등)로 들어오면 패치 아카이브로 보냅니다.
     (function(){
       var own=['top','featured','repos'];
@@ -27,8 +28,8 @@
       go();addEventListener('hashchange',go);
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/hub.css?v=6">
-  <script src="/assets/js/hub.js?v=7" defer></script>
+  <link rel="stylesheet" href="/assets/css/hub.css?v=7">
+  <script src="/assets/js/hub.js?v=8" defer></script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -46,7 +47,7 @@
     </a>
     <nav aria-label="주요 메뉴" data-i18n-aria="menu">
       <a href="#featured" data-i18n="navProjects">프로젝트</a>
-      <a href="#repos" data-i18n="navRepos">저장소</a>
+      <a class="nav-repos" href="#repos" data-i18n="navRepos">저장소</a>
       <a href="https://github.com/ievy3" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
       <button class="lang-toggle" id="lang-toggle" type="button" lang="en" aria-label="Switch to English">EN</button>
     </nav>
