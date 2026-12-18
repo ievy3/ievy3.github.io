@@ -4,41 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex">
-  <title>페이지를 찾을 수 없습니다 | Noctil Patchworks</title>
-  <meta name="theme-color" content="#090a0e">
+  <title>페이지를 찾을 수 없음 · ievy3</title>
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/css/home.css?v=37">
-  <link rel="stylesheet" href="/assets/css/site-ui.css?v=2">
-  <script>try{if(localStorage.getItem("np-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script><link rel="stylesheet" href="/assets/css/theme-light.css?v=4">
+  <script>
+    // 패치 아카이브는 /korean_patches/로 옮겼습니다. 예전 주소로 들어오면 새 주소로 보냅니다.
+    (function () {
+      var p = location.pathname, rest = location.search + location.hash;
+      var m = p.match(/^\/patches(\/.*)?$/);
+      if (m) { location.replace('/korean_patches' + (m[1] || '/') + rest); return; }
+      if (/^\/(projects|guestbook|requests|guide|assets)(\/|$)|^\/(feed|sitemap)\.xml$/.test(p)) {
+        location.replace('/korean_patches' + p + rest);
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/hub.css?v=1">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="/">
-      <span class="brand-mark">NP</span>
-      <span class="brand-name">Noctil Patchworks</span>
-    </a>
-    <nav class="site-nav" aria-label="주요 메뉴">
-      <a href="/#patches">패치</a>
-      <a href="/requests/">패치 요청</a>
-      <a href="/guestbook/">방명록</a>
-      <a class="nav-github" href="https://github.com/ievy3/ievy3.github.io" target="_blank" rel="noopener">GitHub ↗</a>
-    </nav>
+  <header class="hub-header">
+    <a class="hub-mark" href="/" style="text-decoration:none">ievy3</a>
+    <nav aria-label="주요 메뉴"><a href="/korean_patches/">패치 아카이브</a></nav>
   </header>
-
-  <main class="guestbook-main">
-    <a class="back-link" href="/">← 패치 목록으로 돌아가기</a>
-
-    <header class="guestbook-page-head">
-      <p class="eyebrow">404 · PAGE NOT FOUND</p>
+  <main class="hub-main">
+    <section class="hub-hero">
+      <p class="hub-eyebrow">404</p>
       <h1>페이지를 찾을 수 없습니다</h1>
-      <p>주소가 바뀌었거나 삭제된 페이지입니다. 패치 목록에서 프로젝트를 다시 찾아 주세요. 링크 오류라면 GitHub Issues로 알려 주시면 고치겠습니다.</p>
-    </header>
+      <p class="hub-lead">주소가 바뀌었거나 삭제된 페이지입니다. 한국어 패치는 <a href="/korean_patches/">패치 아카이브</a>로 옮겼습니다.</p>
+    </section>
   </main>
-
-  <footer>
-    <span>© 2026 NOCTIL PATCHWORKS</span>
-    <span><a href="https://github.com/ievy3/ievy3.github.io/issues/new/choose" target="_blank" rel="noopener">오류 제보 ↗</a> · NOT AFFILIATED WITH THE ORIGINAL DEVELOPERS OR PUBLISHERS</span>
-  </footer>
-  <script src="/assets/js/site-ui.js?v=5" defer></script>
 </body>
 </html>
