@@ -12,8 +12,9 @@
 
   function fmtDate(iso) {
     if (!iso) return '';
-    var d = new Date(iso);
-    return d.getFullYear() + '.' + String(d.getMonth() + 1).padStart(2, '0') + '.' + String(d.getDate()).padStart(2, '0');
+    // 사이트 다른 곳과 같이 한국 시간 기준으로 날짜를 표시합니다.
+    var parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(iso));
+    return parts.replace(/-/g, '.');
   }
 
   // 패치 아카이브 요약

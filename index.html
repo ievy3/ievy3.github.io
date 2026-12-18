@@ -19,10 +19,13 @@
   <meta property="og:url" content="https://ievy3.github.io/">
   <meta property="og:image" content="https://ievy3.github.io/assets/images/genso-suikoden-100-years/2026-10-03-title.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <!-- 이 페이지는 theme-light.css 대신 시스템 밝기 설정(prefers-color-scheme)을 따릅니다. -->
   <script>
     // 예전 대문 주소(ievy3.github.io/#patches 등)로 들어오면 패치 아카이브로 보냅니다.
-    (function(){var h=location.hash;if(/^#(patches|latest-update|planned|support|patch-workflow)$/.test(h))location.replace('/patches/'+h);})();
+    (function(){
+      var own=['featured-title','repos-title'];
+      function go(){var h=location.hash;if(h.length>1&&own.indexOf(h.slice(1))<0)location.replace('/patches/'+h);}
+      go();addEventListener('hashchange',go);
+    })();
   </script>
   <link rel="stylesheet" href="/assets/css/hub.css?v=1">
   <script src="/assets/js/hub.js?v=1" defer></script>
