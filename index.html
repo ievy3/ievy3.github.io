@@ -3,74 +3,113 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ievy3의 프로젝트 소개 — 비공식 한국어 게임 번역 패치 아카이브 Noctil Patchworks와 GitHub 저장소 목록">
-  <title>ievy3 · Projects</title>
-  <meta name="theme-color" content="#090a0e">
+  <meta name="description" content="NP 프로젝트 소개 — 비공식 한국어 게임 번역 패치 아카이브 Noctil Patchworks와 GitHub 저장소 목록">
+  <title>NP · Projects</title>
+  <meta name="theme-color" content="#f5f1e8">
   <link rel="canonical" href="https://ievy3.github.io/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/atom+xml" title="Noctil Patchworks 작업일지" href="/korean_patches/feed.xml">
-  <meta name="twitter:title" content="ievy3 · Projects">
-  <meta name="twitter:description" content="ievy3의 프로젝트 소개 — 비공식 한국어 게임 번역 패치 아카이브 Noctil Patchworks와 GitHub 저장소 목록">
+  <meta name="twitter:title" content="NP · Projects">
+  <meta name="twitter:description" content="NP 프로젝트 소개 — 비공식 한국어 게임 번역 패치 아카이브 Noctil Patchworks와 GitHub 저장소 목록">
   <meta name="twitter:image" content="https://ievy3.github.io/korean_patches/assets/images/genso-suikoden-100-years/2026-10-03-title.webp">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="ievy3">
-  <meta property="og:title" content="ievy3 · Projects">
-  <meta property="og:description" content="ievy3의 프로젝트 소개 — 비공식 한국어 게임 번역 패치 아카이브 Noctil Patchworks와 GitHub 저장소 목록">
+  <meta property="og:site_name" content="NP">
+  <meta property="og:title" content="NP · Projects">
+  <meta property="og:description" content="NP 프로젝트 소개 — 비공식 한국어 게임 번역 패치 아카이브 Noctil Patchworks와 GitHub 저장소 목록">
   <meta property="og:url" content="https://ievy3.github.io/">
   <meta property="og:image" content="https://ievy3.github.io/korean_patches/assets/images/genso-suikoden-100-years/2026-10-03-title.webp">
   <meta name="twitter:card" content="summary_large_image">
   <script>
+    document.documentElement.classList.add('js');
     // 예전 대문 주소(ievy3.github.io/#patches 등)로 들어오면 패치 아카이브로 보냅니다.
     (function(){
-      var own=['featured-title','repos-title'];
+      var own=['top','featured','repos'];
       function go(){var h=location.hash;if(h.length>1&&own.indexOf(h.slice(1))<0)location.replace('/korean_patches/'+h);}
       go();addEventListener('hashchange',go);
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/hub.css?v=1">
-  <script src="/assets/js/hub.js?v=3" defer></script>
+  <link rel="stylesheet" href="/assets/css/hub.css?v=7">
+  <script src="/assets/js/hub.js?v=9" defer></script>
 </head>
 <body>
-  <header class="hub-header">
-    <span class="hub-mark">ievy3</span>
-    <nav aria-label="주요 메뉴">
-      <a href="/korean_patches/">패치 아카이브</a>
-      <a href="https://github.com/ievy3" target="_blank" rel="noopener">GitHub ↗</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="np-logo" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="15" fill="#08090c"/>
+      <rect x="1.5" y="1.5" width="61" height="61" rx="13.6" fill="none" stroke="#d9b874" stroke-opacity=".5" stroke-width="1.4"/>
+      <text x="32" y="41.6" text-anchor="middle" fill="#dcbf6c" font-family="'Noto Serif KR',Georgia,'Times New Roman',serif" font-size="25" font-weight="800" letter-spacing="-.4">NP</text>
+    </symbol>
+  </svg>
+
+  <header class="hub-header" id="top">
+    <a class="brand" href="/" aria-label="NP 홈" data-i18n-aria="home">
+      <svg class="brand-logo" aria-hidden="true"><use href="#np-logo"/></svg>
+
+    </a>
+    <nav aria-label="주요 메뉴" data-i18n-aria="menu">
+      <a href="#featured" data-i18n="navProjects">프로젝트</a>
+      <a class="nav-repos" href="#repos" data-i18n="navRepos">저장소</a>
+      <a href="https://github.com/ievy3" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      <button class="lang-toggle" id="lang-toggle" type="button" lang="en" aria-label="Switch to English">EN</button>
     </nav>
   </header>
 
   <main class="hub-main">
-    <section class="hub-hero">
-      <p class="hub-eyebrow">PROJECTS</p>
-      <h1>ievy3</h1>
-      <p class="hub-lead">공개 중인 프로젝트와 GitHub 저장소를 한곳에 모았습니다.</p>
+    <section class="hero reveal">
+      <h1>NP</h1>
+      <p class="lead" data-i18n="lead">게임 한국어 패치와 관련 도구를 만들어 공개합니다.</p>
+      <dl class="hero-stats">
+        <div><dt data-i18n="statPatches">공개 한국어 패치</dt><dd id="stat-patches">—</dd></div>
+        <div><dt data-i18n="statRepos">공개 저장소</dt><dd id="stat-repos">—</dd></div>
+        <div><dt data-i18n="statDownloads">누적 다운로드</dt><dd id="stat-downloads">—</dd></div>
+      </dl>
     </section>
 
-    <section class="hub-featured" aria-labelledby="featured-title">
-      <a class="feature-card" href="/korean_patches/">
-        <div class="feature-copy">
-          <p class="hub-eyebrow">FEATURED · UNOFFICIAL KOREAN GAME TRANSLATION</p>
-          <h2 id="featured-title">Noctil Patchworks</h2>
-          <p>비공식 한국어 게임 번역 패치와 제작 기록을 공개하는 아카이브입니다.</p>
-          <p class="feature-stats" id="patch-stats">PSP · GBA · SFC 한글 패치</p>
-          <span class="feature-cta">패치 아카이브로 가기 <span aria-hidden="true">→</span></span>
+    <section class="block reveal" id="featured" aria-labelledby="featured-title">
+      <div class="section-head">
+        <p class="eyebrow">FEATURED</p>
+        <h2 id="featured-title" data-i18n="featuredTitle">대표 프로젝트</h2>
+      </div>
+      <article class="feature">
+        <div class="feature-main">
+          <div class="feature-title">
+            <svg class="feature-logo" aria-hidden="true"><use href="#np-logo"/></svg>
+            <div>
+              <h3>Noctil Patchworks</h3>
+              <p class="feature-sub">UNOFFICIAL KOREAN GAME TRANSLATION</p>
+            </div>
+          </div>
+          <p class="feature-desc" data-i18n="featureDesc">잊힌 게임을 다시 읽을 수 있게. 비공식 한국어 게임 번역 패치와 제작 기록을 공개하는 아카이브입니다.</p>
+          <ul class="chips" id="platform-chips" aria-label="지원 기종" data-i18n-aria="platforms"></ul>
+          <a class="feature-cta" href="/korean_patches/"><span data-i18n="featureCta">패치 아카이브 열기</span> <span aria-hidden="true">→</span></a>
         </div>
         <div class="feature-thumbs" id="feature-thumbs" aria-hidden="true"></div>
-      </a>
-      <ul class="latest-list" id="latest-list" aria-label="최근 공개한 패치"></ul>
+        <div class="feature-latest">
+          <p class="mini-label" data-i18n="recent">최근 공개</p>
+          <ul class="latest-list" id="latest-list"></ul>
+        </div>
+      </article>
     </section>
 
-    <section class="hub-repos" aria-labelledby="repos-title">
-      <div class="hub-section-head">
-        <h2 id="repos-title">GitHub 저장소</h2>
-        <a href="https://github.com/ievy3?tab=repositories" target="_blank" rel="noopener">전체 보기 ↗</a>
+    <section class="block reveal" id="repos" aria-labelledby="repos-title">
+      <div class="section-head split">
+        <div>
+          <p class="eyebrow">REPOSITORIES</p>
+          <h2 id="repos-title" data-i18n="reposTitle">GitHub 저장소</h2>
+        </div>
+        <a class="text-link" href="https://github.com/ievy3?tab=repositories" target="_blank" rel="noopener"><span data-i18n="viewAll">전체 보기</span> <span aria-hidden="true">↗</span></a>
       </div>
       <div class="repo-grid" id="repo-grid" aria-live="polite">
-        <p class="repo-note">저장소 목록을 불러오는 중…</p>
+        <p class="repo-note" data-i18n="loading">저장소 목록을 불러오는 중…</p>
       </div>
     </section>
   </main>
 
-  <footer class="hub-footer">© ievy3 · <a href="/korean_patches/">Noctil Patchworks</a></footer>
+  <footer class="hub-footer">
+    <a class="brand" href="#top" aria-label="맨 위로" data-i18n-aria="toTop">
+      <svg class="brand-logo" aria-hidden="true"><use href="#np-logo"/></svg>
+
+    </a>
+    <p>© 2026 NP · <a href="/korean_patches/">Noctil Patchworks</a> · <a href="https://github.com/ievy3" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
 </body>
 </html>
