@@ -18,6 +18,17 @@
     return parts.replace(/-/g, '.');
   }
 
+  // 저장소 카드가 갈 곳: 홈페이지가 적혀 있으면 그쪽, 아니면 GitHub 저장소.
+  // 홈페이지에 https:// 없이 주소만 적힌 경우 이 사이트 안의 경로로 잘못 열리지 않게 붙여 주고,
+  // http(s)가 아닌 값(javascript: 등)은 쓰지 않습니다.
+  function repoLink(repo) {
+    var home = (repo.homepage || '').trim();
+    if (!home) return repo.html_url;
+    if (/^https?:\/\//i.test(home)) return home;
+    if (/^[a-z][a-z0-9+.-]*:/i.test(home) || home.charAt(0) === '/') return repo.html_url;
+    return 'https://' + home;
+  }
+
   // 패치 아카이브 요약
   fetch('/korean_patches/assets/data/projects.generated.json', { cache: 'no-cache' })
     .then(function (r) { return r.json(); })
@@ -64,7 +75,7 @@
         return;
       }
       repos.forEach(function (r) {
-        var a = el('a', 'repo-card'); a.href = r.homepage || r.html_url; a.target = '_blank'; a.rel = 'noopener';
+        var a = el('a', 'repo-card'); a.href = repoLink(r); a.target = '_blank'; a.rel = 'noopener';
         a.appendChild(el('h3', '', r.name));
         if (r.description) a.appendChild(el('p', '', r.description));
         var meta = el('div', 'repo-meta');
