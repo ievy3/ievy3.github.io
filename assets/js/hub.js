@@ -86,6 +86,17 @@
       .format(new Date(iso)).replace(/-/g, '.');
   }
 
+  // 저장소 카드가 갈 곳: 홈페이지가 적혀 있으면 그쪽, 아니면 GitHub 저장소.
+  // 홈페이지에 https:// 없이 주소만 적힌 경우 이 사이트 안의 경로로 잘못 열리지 않게 붙여 주고,
+  // http(s)가 아닌 값(javascript: 등)은 쓰지 않습니다.
+  function repoLink(repo) {
+    var home = (repo.homepage || '').trim();
+    if (!home) return repo.html_url;
+    if (/^https?:\/\//i.test(home)) return home;
+    if (/^[a-z][a-z0-9+.-]*:/i.test(home) || home.charAt(0) === '/') return repo.html_url;
+    return 'https://' + home;
+  }
+
   // 숫자가 0부터 천천히 올라가게 보여 줍니다.
   function countUp(node, value) {
     if (!node) return;
@@ -204,7 +215,7 @@
       grid.textContent = '';
       if (!repos.length) { grid.appendChild(i18nEl('p', 'repo-note', 'empty')); return; }
       repos.forEach(function (r) {
-        var a = el('a', 'repo-card'); a.href = r.homepage || r.html_url; a.target = '_blank'; a.rel = 'noopener';
+        var a = el('a', 'repo-card'); a.href = repoLink(r); a.target = '_blank'; a.rel = 'noopener';
         var top = el('div', 'repo-top');
         top.appendChild(el('h3', '', r.name));
         var arrow = el('span', 'repo-arrow', '↗'); arrow.setAttribute('aria-hidden', 'true'); top.appendChild(arrow);
