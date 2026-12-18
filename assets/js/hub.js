@@ -3,6 +3,8 @@
   var USER = 'ievy3';
   // 이 저장소(허브)와 패치 아카이브 저장소는 위쪽 대표 카드로 따로 보여 주므로 목록에서 뺍니다.
   var HIDDEN = ['ievy3.github.io', 'korean_patches'];
+  // 저장소 목록 맨 앞에 고정할 저장소(순서대로). 나머지는 최근 업데이트 순입니다.
+  var PINNED = ['Peel-3DS'];
   var LANG_COLORS = {
     'C++': '#f34b7d', C: '#555555', Python: '#3572a5', JavaScript: '#e9d44c', TypeScript: '#3178c6',
     Rust: '#dea584', HTML: '#e34c26', CSS: '#563d7c', Shell: '#89e051', 'C#': '#178600', Go: '#00add8', Lua: '#000080'
@@ -97,6 +99,10 @@
     .then(function (repos) {
       countUp($('stat-repos'), repos.filter(function (r) { return !r.fork && !r.archived; }).length);
       repos = repos.filter(function (r) { return !r.fork && !r.archived && HIDDEN.indexOf(r.name) < 0; });
+      var rank = function (r) { var i = PINNED.indexOf(r.name); return i < 0 ? PINNED.length : i; };
+      repos = repos.map(function (r, i) { return { r: r, i: i }; })
+        .sort(function (a, b) { return rank(a.r) - rank(b.r) || a.i - b.i; })
+        .map(function (x) { return x.r; });
       grid.textContent = '';
       if (!repos.length) { grid.appendChild(el('p', 'repo-note', '공개 저장소가 아직 없습니다.')); return; }
       repos.forEach(function (r) {
