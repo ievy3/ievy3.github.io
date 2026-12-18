@@ -215,6 +215,8 @@
       });
     })
     .catch(function () {
+      // 저장소 목록을 못 받으면(예: GitHub API 호출 제한) 누적 다운로드는 패치 합계만 보여 줍니다.
+      if (downloads.repos == null) { downloads.repos = 0; showDownloads(); }
       grid.textContent = '';
       var p = el('p', 'repo-note');
       p.appendChild(document.createTextNode(t('failed')));
