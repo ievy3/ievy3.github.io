@@ -3,8 +3,9 @@
   var USER = 'ievy3';
   // 이 저장소(허브)와 패치 아카이브 저장소는 위쪽 대표 카드로 따로 보여 주므로 목록에서 뺍니다.
   var HIDDEN = ['ievy3.github.io', 'korean_patches'];
-  // 저장소 목록 맨 앞에 고정할 저장소(순서대로). 나머지는 최근 업데이트 순입니다.
-  var PINNED = ['Peel-3DS'];
+  // 첫 화면 저장소 목록에 보여 줄 저장소(이 순서대로). 여기 없는 저장소는 목록에 나오지 않습니다.
+  // 통계(공개 저장소 수, 누적 다운로드)는 모든 공개 저장소를 기준으로 셉니다.
+  var SHOWN = ['Peel-3DS', 'psp-reverse-analysis-kit', 'game-image-localize-kit'];
   var LANG_COLORS = {
     'C++': '#f34b7d', C: '#555555', Python: '#3572a5', JavaScript: '#e9d44c', TypeScript: '#3178c6',
     Rust: '#dea584', HTML: '#e34c26', CSS: '#563d7c', Shell: '#89e051', 'C#': '#178600', Go: '#00add8', Lua: '#000080'
@@ -208,13 +209,12 @@
       fetchReleaseDownloads(repos.map(function (r) { return r.name; }))
         .then(function (n) { downloads.repos = n; showDownloads(); })
         .catch(function () { downloads.repos = 0; showDownloads(); });
-      var rank = function (r) { var i = PINNED.indexOf(r.name); return i < 0 ? PINNED.length : i; };
-      repos = repos.map(function (r, i) { return { r: r, i: i }; })
-        .sort(function (a, b) { return rank(a.r) - rank(b.r) || a.i - b.i; })
-        .map(function (x) { return x.r; });
+      var shown = SHOWN.map(function (name) {
+        return repos.filter(function (r) { return r.name.toLowerCase() === name.toLowerCase(); })[0];
+      }).filter(Boolean);
       grid.textContent = '';
-      if (!repos.length) { grid.appendChild(i18nEl('p', 'repo-note', 'empty')); return; }
-      repos.forEach(function (r) {
+      if (!shown.length) { grid.appendChild(i18nEl('p', 'repo-note', 'empty')); return; }
+      shown.forEach(function (r) {
         var a = el('a', 'repo-card'); a.href = repoLink(r); a.target = '_blank'; a.rel = 'noopener';
         var top = el('div', 'repo-top');
         top.appendChild(el('h3', '', r.name));
